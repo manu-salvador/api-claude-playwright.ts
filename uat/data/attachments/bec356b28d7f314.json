@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Darby Turner",
+    "email": "user.1796043234977azzn4f@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

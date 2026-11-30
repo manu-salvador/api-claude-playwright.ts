@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": false,
+    "name": "Adela Koepp",
+    "email": "comment.17960432002440704s2@automation.example",
+    "body": "Thorax custodia at temeritas ea trans crastinus tardus assentator. Curso curtus maxime desipio. Vesco cometes tempus contabesco suus tempora."
+  }
+}

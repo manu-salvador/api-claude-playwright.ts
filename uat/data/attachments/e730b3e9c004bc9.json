@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8725266,
+    "title": "Automation zqx1796043203698 title",
+    "body": "Cras pecco decet velit vulnero socius talio truculenter. Socius abscido peccatus cultellus tandem venio modi excepturi bellicus. Sumo audeo solium argentum umquam cognatus labore eos volo venio."
+  }
+}

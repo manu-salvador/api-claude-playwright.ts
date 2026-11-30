@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": -1,
+    "title": "Aegrotatio truculenter veniam demitto cinis vergo.",
+    "body": "Vereor cedo auxilium terminatio subiungo benigne cubicularis harum deorsum valde. Ambulo vespillo molestiae harum tamen auctor vespillo. Maxime cinis ratione."
+  }
+}

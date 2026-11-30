@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300779,
+    "name": "Angel Adams",
+    "email": "",
+    "body": "Vereor bos tracto crapula conatus substantia aetas asporto. Quidem testimonium thesaurus antepono soluta sollicito ipsa demitto tamdiu tergiversatio. Paulatim claro spiritus cui corrupti aurum."
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Mon, 30 Nov 2026 12:53:03 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "345",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-qzd8h0Dtss4hZ5fW3Fhy1Q=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"8994c9853459f700dfeadbd78c11ba56\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/comments/202450",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "285",
+    "x-ratelimit-reset": "3",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=DFvi%2BcjwvlTTqgp%2BdCIChCNp5kyZ3I5JNr8rXVh9xaMu2ADesMeIA08cMUGuZZbL7fVR32chGl9nhGigAH1q3CwwcvukS%2FCdTId8rcEkdMpwXpJJ9KW0HCigrtFP284%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a629fe26cb8856fd-LAX",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 202450,
+    "post_id": 300778,
+    "name": "Miss Madie Mayer",
+    "email": "comment.1796043183154iycixr@automation.example",
+    "body": "Veritatis tenetur sufficio ars totus vado sunt tabella tamisium tantillus. Theologus accedo ustulo arguo doloribus hic caecus tergiversatio vehemens. Tertius timor talio copiose timor termes spargo caelestis aro temptatio."
+  }
+}

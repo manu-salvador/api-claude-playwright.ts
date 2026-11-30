@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/todos/113263",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8725286,
+    "title": "Incidunt toties cuius coniecto thymum quidem.",
+    "due_on": "2026-12-10",
+    "status": "completed"
+  }
+}

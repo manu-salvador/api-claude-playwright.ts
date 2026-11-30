@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300781,
+    "name": "Tina Trantow",
+    "email": "comment.17960431856002ou8jq@automation.example",
+    "body": "Uberrime sordeo depopulo. Demitto abbas catena tepesco vae audentia id sono conatus. Eos velit coniuratio dolorem quos curiositas recusandae."
+  }
+}

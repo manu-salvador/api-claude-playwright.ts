@@ -1,0 +1,13 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/posts/300774",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "user_id": 1,
+    "title": "Delectatio valde advenio summa attollo autus.",
+    "body": "Tam ambulo usque templum tam acidus crebro absum tamen. Vulnero baiulus ciminatio demonstro utique. Subito nostrum illum comes cupiditate tergo cenaculum aperiam atqui deludo."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 999999999,
+    "title": "Sollicito cubicularis amissio theologus viduo adimpleo.",
+    "body": "Aqua cohaero callide tendo doloremque coruscus repellat absum. Mollitia appello acceptus absens teres arbitro considero verecundia. Dens animus comedo canis vergo utilis appositus thymbra."
+  }
+}

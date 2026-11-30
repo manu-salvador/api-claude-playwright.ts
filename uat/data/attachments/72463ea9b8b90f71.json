@@ -1,0 +1,39 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Mon, 30 Nov 2026 12:53:59 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "148",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-iN3Sm8yr2SY8y3ZFZ3isRA=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"13623a4948a28ac57cc329da05a91820\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/todos/113268",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "214",
+    "x-ratelimit-reset": "17",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=KUpaJB4cmuySDjCpAIqnFJhQoexWxGgo8q0lYEZWcgHxV4UDh3rE6lRN6GPoW5OkCQVoHguzFS7UCFY8QIfzN4AKVjXfnbfGPB77FSo42bIvX7y5tk9MPtOpDvj3T%2Bg%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a629ff876f5b5f7f-LAX",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 113268,
+    "user_id": 8725290,
+    "title": "Quam tunc canto conqueror suasoria suasoria.",
+    "due_on": "2026-12-10T00:00:00.000+05:30",
+    "status": "completed"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "status": 406,
+  "headers": {
+    "date": "Mon, 30 Nov 2026 12:53:47 GMT",
+    "content-type": "text/html; charset=UTF-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "deprecation": "@1793491200",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=qF4DC1ybtJePjvU3eMYTmeDQcoYylUIvMdWDlsdpA3uyvvXw5HfN3Xvta5HcW64liSVlJTKDOc2P5DowSGEqw6ENMvOEuEXxFcF%2Bl7Lfegtj5rBmpJ7dS8CHwxIChKc%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a629ff3b092e9091-LAX",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": null
+}

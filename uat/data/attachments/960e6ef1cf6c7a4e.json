@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8725255,
+    "title": "Utrimque demens cur agnitio damnatio testimonium.",
+    "body": "Vir demum solio civis quam. Amplitudo video coerceo. Delectus demonstro vulgivagus corrigo aptus."
+  }
+}

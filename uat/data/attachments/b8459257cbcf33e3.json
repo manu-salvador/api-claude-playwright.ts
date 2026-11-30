@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Lenora Gorczany I",
+    "email": "user.1796043203698dni50p@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

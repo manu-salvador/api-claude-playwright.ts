@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8725256,
+    "title": "Cerno suasoria talis creta qui magnam.",
+    "body": "Adfectus thesaurus caelum adaugeo tenax acervus. Sono caste abeo vita beatus. Cimentarius suppellex cupressus ex demens."
+  }
+}

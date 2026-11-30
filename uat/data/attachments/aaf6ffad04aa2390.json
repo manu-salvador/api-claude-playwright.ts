@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300776,
+    "name": "Anjali Mertz",
+    "email": "comment.17960431797837fc40q@automation.example",
+    "body": "Tardus valde dens officia contigo sufficio. Vaco maxime utilis cras totam confido. Terminatio bene aspernatur inflammatio arbustum consuasor."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/users/8725309",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Marina Dare",
+    "email": "user.1796043262891x35hxl@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

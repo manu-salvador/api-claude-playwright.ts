@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300778,
+    "name": "Dr. Devon Bartell",
+    "email": 98765,
+    "body": "Quaerat repudiandae ut civitas aptus astrum. Tutis inflammatio sit tandem aer vinco paens stips. Alter valetudo deleo."
+  }
+}

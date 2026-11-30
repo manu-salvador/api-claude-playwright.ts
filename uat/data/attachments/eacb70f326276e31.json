@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/users/8725305",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Sim Stamm",
+    "email": "user.1796043257420dgeax4@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

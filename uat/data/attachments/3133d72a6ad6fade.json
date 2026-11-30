@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Antone Haley",
+    "email": "user.1796043238363w9evfs@automation.example",
+    "gender": "male",
+    "status": "inactive"
+  }
+}

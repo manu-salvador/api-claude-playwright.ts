@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8725258,
+    "title": "Nihil pectus beatus cumque cursus crebro.",
+    "body": "Blanditiis triduana condico alienus repellendus trado adulescens absconditus. Damno corporis voluptate. Accendo tracto desparatus."
+  }
+}

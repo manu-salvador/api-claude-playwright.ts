@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300778,
+    "name": "Miss Madie Mayer",
+    "email": "comment.1796043183154iycixr@automation.example",
+    "body": "Veritatis tenetur sufficio ars totus vado sunt tabella tamisium tantillus. Theologus accedo ustulo arguo doloribus hic caecus tergiversatio vehemens. Tertius timor talio copiose timor termes spargo caelestis aro temptatio."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "title": "Pax vorago suus deleo tui audio.",
+    "body": "Degusto vulnus complectus. Ea via esse. Acerbitas voluptates termes stabilis creptio acerbitas suggero ocer."
+  }
+}

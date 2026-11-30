@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8725269,
+    "title": "Bestia similique bellicus damnatio cum theca.",
+    "body": "Claro tredecim temperantia statim assentator solitudo attonbitus trans urbs varius. Sto deporto volutabrum conscendo saepe vomito thymum. Sit eum possimus minima numquam absque sumo."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8725262,
+    "title": "Vindico contego incidunt bestia corrigo maiores.",
+    "body": "Quis caries victus absum abstergo. Cotidie illum terminatio vilitas vorax nemo defungo demoror. Synagoga vapulus defendo caveo adeptio verecundia."
+  }
+}

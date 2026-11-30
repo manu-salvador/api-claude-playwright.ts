@@ -1,0 +1,39 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Mon, 30 Nov 2026 12:53:03 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "295",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-zfd0a8cI/LUwutCR+OWNIg=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"99ace39e6fba4a811b9fd9d793398a8d\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/comments/202451",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "285",
+    "x-ratelimit-reset": "3",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=dCA3h8Xy%2B5DbWr%2FFXZvMHOHB14LzwVhLhJrnTak6b1yH%2FH%2B9RkdBXJWmgpT0vQvcDL2gZM9GrD00EBBhaj9LtX%2F6dCp2wiKN1o8e%2B4bK2Tsh9yiRC5I4ZcbJYlSQQuk%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a629fe284ae26d20-LAX",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 202451,
+    "post_id": 300779,
+    "name": "Earnest Daniel",
+    "email": "comment.1796043183052ppa0vt@automation.example",
+    "body": "Tollo crastinus cogo spectaculum tergum pecco asperiores thema. Tenax agnosco verecundia turba alius conqueror carbo studio. Amitto numquam accusamus somnus officiis denique."
+  }
+}

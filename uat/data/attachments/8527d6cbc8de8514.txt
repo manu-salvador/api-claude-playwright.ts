@@ -1,0 +1,1 @@
+curl -X POST "https://gorest.co.in/public/v2/posts" -H "Accept: application/json" -H "Content-Type: application/json" -H "Authorization: ***" --data "{\"user_id\":8725256,\"title\":\"Cerno suasoria talis creta qui magnam.\",\"body\":\"Adfectus thesaurus caelum adaugeo tenax acervus. Sono caste abeo vita beatus. Cimentarius suppellex cupressus ex demens.\"}"

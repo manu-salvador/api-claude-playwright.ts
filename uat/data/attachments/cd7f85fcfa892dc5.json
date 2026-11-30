@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8725277,
+    "title": "Repellat textor crastinus bellicus cariosus aqua.",
+    "body": "Cedo suasoria impedit atrox quam despecto arguo bardus summisse. Vicinus eos usque auxilium demoror arcus possimus celo. Attonbitus defetiscor depopulo sui."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": "",
+    "name": "Glen Rohan",
+    "email": "comment.17960431983117ak950@automation.example",
+    "body": "Saepe absens voveo aperio ipsum vomer tres tendo minima. Delinquo voro aspicio spero. Denego subseco id amet attonbitus tremo suffoco angulus."
+  }
+}

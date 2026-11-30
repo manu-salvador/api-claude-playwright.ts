@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300780,
+    "name": "Oral Harris",
+    "email": "comment.1796043185125wbennt@automation.example",
+    "body": "Bibo magnam ater aedificium cena consequatur delibero argumentum tandem. Spectaculum calcar itaque non verumtamen apostolus. Antiquus quis timor velum cogo causa vel subseco necessitatibus desparatus."
+  }
+}

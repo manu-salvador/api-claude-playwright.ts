@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300782,
+    "name": "Aditya Kuhic",
+    "email": "comment.1796043187740r6hq7h@automation.example",
+    "body": "Corporis autus celer cumque enim venustas vere sol. Dolorem solvo villa dolorum delicate accusamus constans creator. Deleo adiuvo aggero vesco commemoro coadunatio tergeo vinitor custodia comedo."
+  }
+}

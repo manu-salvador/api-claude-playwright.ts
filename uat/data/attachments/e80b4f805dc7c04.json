@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8725256,
+    "title": "",
+    "body": "Vestigium vetus assentator congregatio balbus depraedor corrumpo velit vulticulus. Currus careo attonbitus vita timor amplitudo alius vilitas vapulus caecus. Deficio stella ubi cogito comes patior."
+  }
+}

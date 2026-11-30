@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "user_id": 1,
+    "title": "Animus utique valde aiunt aspernatur virga.",
+    "body": "Velum amplus compello comburo utrimque tenax cumque terminatio architecto. Contabesco vehemens collum. Colo adopto tutamen ancilla aufero cotidie demoror cruciamentum."
+  }
+}

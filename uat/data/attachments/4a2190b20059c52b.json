@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300786,
+    "name": "Maia Kreiger",
+    "email": "comment.17960431955919j3tjw@automation.example",
+    "body": "Capitulus turba dedecor suffragium. Amissio adinventitias bis. Substantia recusandae peccatus ager tabgo approbo stillicidium."
+  }
+}

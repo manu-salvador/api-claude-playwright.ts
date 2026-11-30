@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 999999999,
+    "name": "Autumn Jones",
+    "email": "comment.179604320041102wqn1@automation.example",
+    "body": "Aurum torrens terra. Solum tabella volva ipsam veniam acerbitas vicinus bestia acquiro vomito. Somniculosus collum veritatis crustulum eum sufficio sumptus."
+  }
+}

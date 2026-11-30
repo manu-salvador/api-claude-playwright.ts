@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8725300,
+    "title": "Urbanus vulgivagus antiquus quae odit curiositas.",
+    "body": "Depulso barba taedium quas ultio appello. Volubilis statua texo voluptatum timidus. Tumultus deficio venia acquiro."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8725257,
+    "title": null,
+    "body": "Careo crapula amplitudo supra sol uter supellex decretum adeo. Vulariter cognomen coaegresco. Officia tantum quis atrox necessitatibus ait cometes rem curvo celebrer."
+  }
+}

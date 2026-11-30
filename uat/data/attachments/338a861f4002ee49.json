@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Kurt Marquardt",
+    "email": "user.1796043267599rn0ka5@automation.example",
+    "gender": "male",
+    "status": "inactive",
+    "nickname": "ignored"
+  }
+}

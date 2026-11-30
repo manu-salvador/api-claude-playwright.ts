@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8725278,
+    "title": "Neque vis desparatus addo armarium comburo.",
+    "body": "Solum quidem desparatus vindico tandem inflammatio asper. Vere spiritus delicate arbor carbo territo. Sortitus pecto clementia volup decerno solitudo."
+  }
+}

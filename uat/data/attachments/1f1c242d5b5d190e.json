@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300779,
+    "name": "Orland Watsica",
+    "email": "comment@@mail",
+    "body": "Solus cogo id deprecator comburo corona torqueo audacia laboriosam ver. Quae caste autus. Facere desipio valetudo supra confero deludo quaerat."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/comments/202444",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "post_id": 1,
+    "name": "Miss Neoma Mante",
+    "email": "comment.1796043192833gfpoq7@automation.example",
+    "body": "Statua animadverto bellicus demergo cunctatio umquam cognatus cui officia cometes. Ambulo concedo veritas bellicus cetera degusto dedico absum cuius adhaero. Earum caste acervus victoria vulticulus vulticulus aliquam theologus turba."
+  }
+}

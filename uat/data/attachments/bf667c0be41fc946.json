@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300783,
+    "name": "Mrs. Fannie Rath",
+    "email": "comment.1796043188061qaykqb@automation.example",
+    "body": "Cubicularis ait aqua acsi sponte. Uberrime repudiandae celo consequatur. Infit enim modi verumtamen thorax."
+  }
+}

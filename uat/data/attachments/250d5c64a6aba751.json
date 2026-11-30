@@ -1,0 +1,14 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/posts/300801",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8725279,
+    "title": "Deleniti dicta utor amiculum voluptatum molestiae.",
+    "body": "Dens certe ager quaerat venustas eos aetas thesaurus. Spargo alienus uter sol tenax tepesco atque. Antepono thymum cariosus tenetur deludo."
+  }
+}

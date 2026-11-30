@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300784,
+    "name": "Mr. Jeramie Kilback",
+    "email": "comment.17960431900191p6om4@automation.example",
+    "body": "Deprimo accusator adstringo. Decet cauda vicissitudo expedita administratio coerceo celo ducimus. Vito credo vestrum."
+  }
+}

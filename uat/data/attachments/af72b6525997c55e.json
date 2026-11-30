@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Hazle Swift",
+    "email": "user.1796043261204n77uz1@automation.example",
+    "gender": "male",
+    "status": "active"
+  }
+}

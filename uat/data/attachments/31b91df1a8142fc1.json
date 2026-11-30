@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300792,
+    "name": "Charlie Koch",
+    "email": "comment.1796043207951moevls@automation.example",
+    "body": "Tolero tubineus ambitus. Perferendis amoveo sono tamquam. Bellum creta debilito appositus decerno atavus molestiae repellat vomer supra."
+  }
+}

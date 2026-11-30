@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Emery Pollich",
+    "email": "user.1796043210000v844ct@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

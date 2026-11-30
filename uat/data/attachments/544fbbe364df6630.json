@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Ari Hickle",
+    "email": "user.1796043207522rlg2jx@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

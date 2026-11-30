@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300778,
+    "name": "Dr. Ed Glover",
+    "email": "comment.1796043193759412v3p@automation.example",
+    "body": "Consequuntur tibi abscido nisi subnecto quas vitium vinco. Amplus sol charisma vilitas odit. Tepesco vomito statim terebro placeat rem harum arbor blandior strues."
+  }
+}

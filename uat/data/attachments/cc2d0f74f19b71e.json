@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8725263,
+    "title": "Aperte volutabrum ocer taceo thema civitas.",
+    "body": "Amor aegrus benigne dicta bardus quos barba. Facilis adinventitias uxor spes atrocitas contra abutor. Pecto blanditiis thorax voluptate solio quos capio creta autus tero."
+  }
+}

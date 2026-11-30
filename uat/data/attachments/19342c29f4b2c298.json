@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Kayla Hirthe III",
+    "email": "user.17960431870644vo39y@automation.example",
+    "gender": "male",
+    "status": "inactive"
+  }
+}

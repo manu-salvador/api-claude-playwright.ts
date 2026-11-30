@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Jakayla Dietrich",
+    "email": "user.1796043265510zzvcs6@automation.example",
+    "gender": "",
+    "status": "active"
+  }
+}

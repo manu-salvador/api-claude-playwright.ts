@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8725259,
+    "title": "Audax crebro nobis cotidie sint quos.",
+    "body": "Desolo ceno torqueo. Vespillo terra assentator sulum tepidus adhaero volva argentum. Carcer caelestis crustulum amicitia somniculosus umbra chirographum ex saepe."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300785,
+    "name": "Romaine Franey",
+    "email": "comment.179604319092298w2p1@automation.example",
+    "body": "Velit acerbitas nesciunt patior valeo. Certe tolero cuius assentator vinco vinitor absconditus una absens sed. Ut aedificium validus cribro cenaculum comis utpote alter cariosus tero."
+  }
+}

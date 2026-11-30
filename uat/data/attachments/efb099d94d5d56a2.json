@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8725276,
+    "title": "Compono sonitus tamdiu dolorem curia adsuesco.",
+    "body": "Utroque subvenio clamo animi. Dens copiose beatus consuasor. Ait virtus odio thermae solutio."
+  }
+}

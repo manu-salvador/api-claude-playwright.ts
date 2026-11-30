@@ -1,0 +1,39 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Mon, 30 Nov 2026 12:53:05 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "260",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-e9Z+qqwUzHfqDrnB/IzTdA=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"d0ea6596cd77e2881bb23787a173d68f\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/comments/202453",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "277",
+    "x-ratelimit-reset": "4",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=1%2F0iePqzgdHCOb2AK0DUHoexUmHl7mK6QD94fpvTnlJDIESww7%2BTU4pumFj8Kf8VujFbHD12B33QMRHy%2FBKuDQPgiH%2Fww76qVm%2BnKJBYl%2Bsf3iVVERYyjdkgxF%2FpRk0%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a629fe360ec59b55-LAX",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 202453,
+    "post_id": 300781,
+    "name": "Tina Trantow",
+    "email": "comment.17960431856002ou8jq@automation.example",
+    "body": "Uberrime sordeo depopulo. Demitto abbas catena tepesco vae audentia id sono conatus. Eos velit coniuratio dolorem quos curiositas recusandae."
+  }
+}

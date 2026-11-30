@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300778,
+    "name": "Alize Will",
+    "email": "comment.1796043200940297k9b@automation.example",
+    "body": null
+  }
+}

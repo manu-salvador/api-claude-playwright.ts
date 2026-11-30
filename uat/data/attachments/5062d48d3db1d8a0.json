@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300777,
+    "name": "Donato Prohaska",
+    "email": "comment.1796043180259m34526@automation.example",
+    "body": "Tactus tui thymum odio. Dedico catena ullus volutabrum comburo amicitia. Timidus tutis aggredior quae."
+  }
+}

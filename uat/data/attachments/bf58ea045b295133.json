@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Nicole Hills",
+    "email": "user.1796043257075s0tcgl@automation.example",
+    "gender": "male",
+    "status": "active"
+  }
+}

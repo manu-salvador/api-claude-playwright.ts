@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/comments/202459",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300786,
+    "name": "Willis Mosciski",
+    "email": "comment.1796043195936emx9sm@automation.example",
+    "body": "Capto cursim iure. Adsidue canis aeternus tersus absens. Cogo vacuus nulla."
+  }
+}

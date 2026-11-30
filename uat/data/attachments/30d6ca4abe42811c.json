@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300779,
+    "name": "Earnest Daniel",
+    "email": "comment.1796043183052ppa0vt@automation.example",
+    "body": "Tollo crastinus cogo spectaculum tergum pecco asperiores thema. Tenax agnosco verecundia turba alius conqueror carbo studio. Amitto numquam accusamus somnus officiis denique."
+  }
+}

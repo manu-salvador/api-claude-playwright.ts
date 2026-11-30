@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Jamison Lebsack",
+    "email": "comment.1796043199170ktd8al@automation.example",
+    "body": "Tamquam caritas totus. Vapulus termes caput qui bis. Consequuntur appello cupressus dolorum vox depono taceo adipisci supra utilis."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "text/plain",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Todd Lang",
+    "email": "user.17960432647766shw39@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}
