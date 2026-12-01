@@ -1,0 +1,39 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Tue, 01 Dec 2026 20:21:36 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "260",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-7J8aYYpei0/SCdSU6lZyNg=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"af95c550d29f30ed1a19621886de33e0\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/comments/202467",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "295",
+    "x-ratelimit-reset": "1",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=%2BY9UVcna9qyzEBguRvYzZ55C7MqzCmFLBCFhByPXb4SGbd474PL%2B1q2Jws1uM3mQlVBo5ftUxRAX%2FRVKLaFk0JLati9E%2B7FyJ5p0VmpaWaPXftb9YxDNeHD9KdQoB9Y%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a634cc981b9d0223-STL",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 202467,
+    "post_id": 300810,
+    "name": "Sharon Lueilwitz PhD",
+    "email": "comment.1796156496591gsm443@automation.example",
+    "body": "Cupiditate incidunt triumphus utor stabilis. Cinis confugo cinis vomica verbera tunc autus audentia. Carus vespillo doloribus aufero."
+  }
+}

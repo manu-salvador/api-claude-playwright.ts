@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300811,
+    "name": "Alysson Russel",
+    "email": "comment.1796156498126tfn3yo@automation.example",
+    "body": "Cohaero molestiae conatus desidero. Tolero clarus ventosus textus alo claustrum admiratio studio rerum. Patior aliqua quaerat sequi cubo substantia taceo colligo auditor sumptus."
+  }
+}

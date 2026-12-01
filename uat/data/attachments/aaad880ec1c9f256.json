@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 999999999,
+    "title": "Capitulus summopere creta temperantia autem veritatis.",
+    "body": "Laudantium in decet assumenda. Vix atqui verus patruus canonicus. Qui traho vobis velut adulatio conduco crustulum."
+  }
+}

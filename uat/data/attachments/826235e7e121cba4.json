@@ -1,0 +1,38 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Tue, 01 Dec 2026 20:21:43 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "262",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-t2sae/BpOLKZWr8IHt5gCA=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"dceba50ed6774e3bc1a846a2d3ab95e9\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/posts/300815",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "280",
+    "x-ratelimit-reset": "4",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=j%2FuAFD8%2ByLfwiWjKs2rpPE1sI2NwSiXH5IPEf1d1JxAXDvOEAgBBNRyy6LhdPnZnTb17eBFjc6UqHQ5d70t2FyDOPXVtqN2rdXAWirIS6T89c2pu5DcQFPsix0fSBfk%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a634ccbeca0c4d04-BOS",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 300815,
+    "user_id": 8726257,
+    "title": "Impedit triduana aiunt alii curto confido.",
+    "body": "Angustus vetus crastinus succedo valetudo vorax. Summa talis termes volva combibo nostrum tenuis. Vilis vehemens laudantium stultus conscendo circumvenio ratione carus."
+  }
+}

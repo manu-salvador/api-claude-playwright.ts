@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300819,
+    "name": "Laverne DuBuque",
+    "email": "comment.179615651092828f313@automation.example",
+    "body": "Acer cogo pariatur velociter. Audax arguo carbo subnecto. Solium sublime amaritudo stabilis adsidue aliquam dolores."
+  }
+}

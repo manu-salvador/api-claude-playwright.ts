@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/comments/999999999",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 1,
+    "name": "Kariane Schulist",
+    "email": "comment.1796156512478ycvq18@automation.example",
+    "body": "Abbas agnitio adicio temporibus. Contigo vox summa beneficium error video suscipit crepusculum vorago super. Paulatim voluntarius nulla comburo."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": "abc",
+    "name": "Tiana Luettgen",
+    "email": "comment.1796156515647bbdn0h@automation.example",
+    "body": "Vesica ultra tui soluta voluptatem adversus agnitio eius. Sopor basium modi conitor conturbo suppono. Audio utroque stips cattus eligendi adimpleo abstergo verbum veritatis velociter."
+  }
+}

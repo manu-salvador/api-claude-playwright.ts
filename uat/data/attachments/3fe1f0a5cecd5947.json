@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Tyreek Gerlach",
+    "email": "USER.17961565763119FJ0YN@AUTOMATION.EXAMPLE",
+    "gender": "male",
+    "status": "inactive"
+  }
+}

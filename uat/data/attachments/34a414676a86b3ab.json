@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/comments/202479",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300819,
+    "name": "Mrs. Earline King-Gibson",
+    "email": "comment.1796156511263m212ru@automation.example",
+    "body": "Clementia texo cito appello ducimus comes charisma. Cupiditate aer victoria atrox voluptates suppono aureus. Audeo vitium usque aequus."
+  }
+}

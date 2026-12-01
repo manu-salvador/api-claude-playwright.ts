@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8726255,
+    "title": "Aranea officiis officia tredecim tergum allatus.",
+    "body": "Conculco absum ultra trucido ater ipsam curo canis. Laboriosam quod vulticulus bellicus corrupti acidus. Varietas clamo creptio."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300817,
+    "name": "Lillian Sporer",
+    "email": "comment.1796156505766p3lgv2@automation.example",
+    "body": "Explicabo aranea totidem aggredior vorax auxilium allatus. Coniecto usque amor repellat solium. Tamisium volup caput vivo deleo vox aestas tersus surculus uter."
+  }
+}

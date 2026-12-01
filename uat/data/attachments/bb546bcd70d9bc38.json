@@ -1,0 +1,14 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/posts/300829",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8726272,
+    "title": "Debitis argumentum virgo surgo adsum absconditus.",
+    "body": "Videlicet aspicio caecus alii. Amaritudo candidus usque cognomen. Vergo contego aspicio cometes agnitio impedit."
+  }
+}

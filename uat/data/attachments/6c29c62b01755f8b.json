@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8726270,
+    "title": "Cerno amet ex credo sto delicate.",
+    "body": "Dolorem talis laborum amor. Video error officia ventus annus sto amor bene. Ullus arbustum minima voluptas delinquo crastinus cariosus corrupti solio aranea."
+  }
+}

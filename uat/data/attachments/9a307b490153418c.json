@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8726267,
+    "title": "Tamdiu cilicium magnam contra demo usque.",
+    "body": "Solutio decumbo solus decimus coaegresco votum depulso vorago cruentus. Titulus ventosus contra depulso tabula. Cedo eaque tunc quasi defleo verus."
+  }
+}

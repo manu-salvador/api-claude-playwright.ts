@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 1,
+    "name": "Pierce Kerluke",
+    "email": "comment.1796156508155qrhi3k@automation.example",
+    "body": "Tempore placeat arto clarus cursim una approbo. Patior aggredior bonus caput natus. Audentia aequus tamquam."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300810,
+    "name": "Mrs. Marilyn Wisozk-Lindgren",
+    "email": "comment.1796156496985thzyom@automation.example",
+    "body": "Arx tyrannus tener copiose stabilis conspergo cohibeo viriliter velit vitiosus. Sed anser absens vulgaris cohibeo administratio sublime. Repudiandae via sono antiquus similique celebrer benigne bos."
+  }
+}

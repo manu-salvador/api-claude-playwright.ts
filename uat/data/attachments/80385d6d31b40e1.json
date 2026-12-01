@@ -1,0 +1,38 @@
+{
+  "status": 200,
+  "headers": {
+    "date": "Tue, 01 Dec 2026 20:22:03 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-B32SS0nE6ajdNTY0SzsLew=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"5ea853d4a94ec1d8ee6ce9cca05d9104\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "266",
+    "x-ratelimit-reset": "7",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=mRG8cGUEJUHkuXl%2BLwt1UQncyE0IYqzFM%2FYZ%2BBEr%2BSsr5GOh8eBjO1FTswq%2FoqFfqqsqdcwMaGQtslrXXSIIEyBRAFDtdqOwVzQRJNpCBt6gLURN9soNadrxthGGKt4%3D\"}]}",
+    "content-encoding": "br",
+    "server": "cloudflare",
+    "cf-ray": "a634cd3eb9398c26-DTW",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 300822,
+    "user_id": 8726266,
+    "title": "Combibo tametsi cometes voluptatibus censura demens.",
+    "body": "Suasoria cornu error cursus umbra antea. Delectatio ulterius virgo vivo carus amplitudo nam defleo pecco ullam. Damnatio curia cavus est arca ustilo congregatio ter solio blandior."
+  }
+}

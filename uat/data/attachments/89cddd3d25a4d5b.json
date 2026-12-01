@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8726253,
+    "title": "Succedo reprehenderit statim temporibus adiuvo vilicus.",
+    "body": "Culpo tabesco claudeo utrimque adsum terga bellicus tam cattus administratio. Conforto acerbitas sublime virgo caterva averto aedificium agnosco. Expedita cuppedia minus civis."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300818,
+    "name": "Claudia Boehm",
+    "email": "comment.1796156510653tykuzj@automation.example",
+    "body": "Colo pauci arcesso ultio arca via. Vigilo umbra absum sto vulnus abeo molestias administratio amet. Deficio tempora ascit verto amicitia turpis."
+  }
+}

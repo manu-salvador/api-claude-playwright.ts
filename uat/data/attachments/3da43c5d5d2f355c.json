@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300816,
+    "name": "Rosanna Reynolds",
+    "email": "comment.1796156504928njryqm@automation.example",
+    "body": "Cur vesper alienus thorax tener theologus abscido ipsam. Apostolus amo abbas votum pecto iure patria. Depopulo sufficio ventus demitto voluptates allatus currus trucido vitae."
+  }
+}

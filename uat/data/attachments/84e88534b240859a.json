@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Meghan Lehner",
+    "email": "user.1796156520300eppemx@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

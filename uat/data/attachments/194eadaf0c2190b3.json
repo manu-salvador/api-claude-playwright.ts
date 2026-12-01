@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/users/8726305",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Guadalupe O'Conner",
+    "email": "user.1796156584665sbx2vd@automation.example",
+    "gender": "male",
+    "status": "inactive"
+  }
+}

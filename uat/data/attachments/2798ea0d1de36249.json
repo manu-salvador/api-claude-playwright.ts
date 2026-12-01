@@ -1,0 +1,38 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Tue, 01 Dec 2026 20:22:01 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "239",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-iQUMn/khPmBTPI9aqjLHJA=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"adb66f9db3857344862723b288f96732\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/posts/300821",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "273",
+    "x-ratelimit-reset": "5",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=wTqPRna7gaXAcymUqV6ctv4fuAhyZ4LxVTuYrA%2BBNXZf3CWl2hxymomxxlB1r3%2BC7JVsWY21Ax9pI4OlFNttbvw8ruy1s1%2FHLu3D%2BhS9VNI9qC5oxoVJOPYXsZ79zGw%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a634cd2ec98c4d04-BOS",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 300821,
+    "user_id": 8726262,
+    "title": "Beatus comparo usque verus tabella amissio.",
+    "body": "Coaegresco talio compono ad usitas repellendus. Vita vero absorbeo facere solitudo crudelis tibi vulnus. Commemoro curso sufficio utor clibanus."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "title": "Acervus approbo crapula nisi umbra defendo.",
+    "body": "Textor tutamen tremo bos molestias acquiro error adeptio voluptatem vinitor. Decerno demulceo harum. Iusto suggero quasi certus."
+  }
+}

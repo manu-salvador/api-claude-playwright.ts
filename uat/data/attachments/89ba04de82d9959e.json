@@ -1,0 +1,39 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Tue, 01 Dec 2026 20:21:38 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "242",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-r0Rq8WowPwA/HX/QUe17bg=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"13c2471bf66122a913fbb8533530099b\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/comments/202469",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "291",
+    "x-ratelimit-reset": "2",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=XxD%2BewUUlQpgT8nYtlP1NeLd36wpHVQ%2BDSsI02ajhVizRKw795oo1WK%2BOAc1gAznHwR7%2BP%2FMlCg8QfAbT%2B3NHIumfeICaSBB4IFVMafN4S43qSsMGa%2BdtGEj9ok3tdM%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a634cca1bebb8c26-DTW",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 202469,
+    "post_id": 300811,
+    "name": "Trisha Ferry DDS",
+    "email": "comment.1796156498126tfn3yo@automation.example",
+    "body": "Ultio utroque sumo veritatis tonsor ut. Triumphus porro alias. Conqueror viduo desparatus curis surgo temeritas caecus."
+  }
+}

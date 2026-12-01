@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Jordan Stark",
+    "email": "user.179615657896996csnx@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Baby Rice",
+    "email": "user.17961565096822cxce9@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

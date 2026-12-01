@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "user_id": 1,
+    "title": "Abutor velut succurro suadeo pauper vulgivagus.",
+    "body": "Benevolentia adnuo carcer excepturi. Error volaticus corrupti vilicus. Corroboro illum maiores auctor dedecor carbo dolor occaecati canto."
+  }
+}

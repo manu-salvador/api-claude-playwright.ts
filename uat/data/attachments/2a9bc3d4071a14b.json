@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300810,
+    "name": "Rhianna Kautzer DVM",
+    "email": "comment.17961565168215aegjb@automation.example",
+    "body": null
+  }
+}

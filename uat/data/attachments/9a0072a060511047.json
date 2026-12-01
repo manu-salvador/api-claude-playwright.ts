@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Carlos Beatty",
+    "email": "user.1796156592621s4tc0x@automation.example",
+    "gender": "MALE_X",
+    "status": "active"
+  }
+}

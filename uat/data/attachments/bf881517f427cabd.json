@@ -1,0 +1,13 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/posts/300769",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "user_id": 1,
+    "title": "Strenuus abutor viriliter vomica suffragium cupressus.",
+    "body": "Vomito abscido avaritia. Similique vitium aperiam. Vis dolorem totam aer comedo."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8726269,
+    "title": "Clam vado virgo aranea perspiciatis cunabula.",
+    "body": "Patruus saepe advenio assentator cogo adipisci venustas. Appello capitulus amiculum acsi advenio celo. Acerbitas antea adfectus derideo crustulum."
+  }
+}

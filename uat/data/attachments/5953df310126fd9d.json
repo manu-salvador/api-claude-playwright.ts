@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8726275,
+    "title": "Carpo aut ceno coniecto abundans demitto.",
+    "body": "Vicinus recusandae desparatus careo ancilla corona claro. Distinctio turpis complectus quasi. Acidus delicate demulceo carmen termes maiores altus aetas."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/posts/999999999",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 1,
+    "title": "Comis cervus sodalitas alo vulgo cattus.",
+    "body": "Tepesco aduro comparo velociter error. Ventito aliquid terminatio denuo. Tergum deprimo tergeo vomer sequi velut."
+  }
+}

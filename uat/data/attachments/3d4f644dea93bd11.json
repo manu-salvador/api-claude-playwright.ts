@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300810,
+    "name": "",
+    "email": "comment.17961565139333n1xf1@automation.example",
+    "body": "Voveo alter tenax termes capio tabgo stips ubi derelinquo. Vicinus libero vulticulus adflicto amet. Cavus comprehendo vix."
+  }
+}

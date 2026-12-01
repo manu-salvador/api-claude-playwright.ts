@@ -1,0 +1,36 @@
+{
+  "status": 200,
+  "headers": {
+    "date": "Tue, 01 Dec 2026 20:21:47 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-Rz4oGWKMjoO+a161FD6Khg=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"eca0a397715acbad7c2d44de19689fab\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=ePBbuLS93%2Bov53%2FwC00K5VfQ0aaXYIS7aILoeOELxccFyk5DrNeqXnuhnzNVo3oIYekV6gDmOjvXWQNiHQlwrp6ISQsubuSihNLjFrSNpPHAoRl1Ahjp9CpRZ2I5vb4%3D\"}]}",
+    "content-encoding": "br",
+    "server": "cloudflare",
+    "cf-ray": "a634ccdb985de0b7-DTW",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 202439,
+    "post_id": 300769,
+    "name": "Anand Joshi",
+    "email": "anand_joshi_18826@rao.example",
+    "body": "Curia cito arca amo animus ab casus. Adeo armarium cruciamentum. Cunctatio aro ab contra canis concido balbus. Corrigo comitatus astrum armarium audeo barba."
+  }
+}

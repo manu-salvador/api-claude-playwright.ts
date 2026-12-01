@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300824,
+    "name": "Brook Parisian IV",
+    "email": "comment.1796156524873gu1iov@automation.example",
+    "body": "Delectus ventosus magni tabesco sulum. Vesica expedita tutis arcus spoliatio commodi doloremque via somnus deputo. Xiphias ullus verbera temperantia pecus conitor illum tonsor pectus architecto."
+  }
+}

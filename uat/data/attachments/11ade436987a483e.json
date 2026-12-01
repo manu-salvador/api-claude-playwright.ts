@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8726265,
+    "title": "Aspicio tamquam ventosus cauda baiulus valde.",
+    "body": "Creo inventore bestia claro adsidue vomer ver. Spero universe terebro tripudio aperte sit. Vorago bis ait depono amet aqua terminatio defungo thalassinus."
+  }
+}

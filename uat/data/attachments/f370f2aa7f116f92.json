@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": true,
+    "title": "Ascisco corona aiunt utique ulterius degero.",
+    "body": "Usque defaeco vulnero adiuvo auditor voluptas. Occaecati demonstro tondeo antea censura alii celo. Benigne copiose commodo causa viscus conicio optio."
+  }
+}

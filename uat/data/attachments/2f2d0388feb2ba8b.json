@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Dr. Anabel Stokes",
+    "email": "user.17961565610911zq16z@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

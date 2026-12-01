@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300811,
+    "name": "Trisha Ferry DDS",
+    "email": "comment.1796156498126tfn3yo@automation.example",
+    "body": "Ultio utroque sumo veritatis tonsor ut. Triumphus porro alias. Conqueror viduo desparatus curis surgo temeritas caecus."
+  }
+}

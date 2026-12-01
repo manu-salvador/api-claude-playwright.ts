@@ -1,0 +1,108 @@
+{
+  "status": 200,
+  "headers": {
+    "date": "Tue, 01 Dec 2026 20:21:58 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-M5cDCWWAqTtNc7Xlhb8RBA=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"ba772d78fd9c460e2ac2579ad66b29d5\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-links-current": "https://gorest.co.in/public/v2/comments?page=1",
+    "x-links-next": "https://gorest.co.in/public/v2/comments?page=2",
+    "x-links-previous": "",
+    "x-pagination-limit": "10",
+    "x-pagination-page": "1",
+    "x-pagination-pages": "295",
+    "x-pagination-total": "2941",
+    "x-permitted-cross-domain-policies": "none",
+    "x-xss-protection": "0",
+    "cf-cache-status": "DYNAMIC",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=FWsuKSgE0XYgwy7CP6PO9AGVdjqb3QFf5kz5Gin9M1EeLTa%2B9%2FK%2BsNPj%2BEursatoaSkOiQaOnarvLn4ZyPgkWpN0u9Ltkj9QlI97QhjxJHQgog29A1LsSSmwiIaBP3E%3D\"}]}",
+    "content-encoding": "br",
+    "server": "cloudflare",
+    "cf-ray": "a634cd1f8b6ba933-DTW",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": [
+    {
+      "id": 202439,
+      "post_id": 300769,
+      "name": "Anand Joshi",
+      "email": "anand_joshi_18826@rao.example",
+      "body": "Curia cito arca amo animus ab casus. Adeo armarium cruciamentum. Cunctatio aro ab contra canis concido balbus. Corrigo comitatus astrum armarium audeo barba."
+    },
+    {
+      "id": 202436,
+      "post_id": 300766,
+      "name": "Ananya Kapoor",
+      "email": "ananya_kapoor_61978@gupta.example",
+      "body": "Calculus bellum auctus asper celer basium confugo confido ater. Apud benigne certe angulus cattus. Astrum cunae comptus baiulus adfectus. Creator confugo caries."
+    },
+    {
+      "id": 202435,
+      "post_id": 300765,
+      "name": "Meera Singh",
+      "email": "meera_singh_63877@nair.example",
+      "body": "Bardus ciminatio creo."
+    },
+    {
+      "id": 202434,
+      "post_id": 300764,
+      "name": "Ananya Bhat",
+      "email": "ananya_bhat_92575@kapoor.example",
+      "body": "Armarium atqui acceptus creator civitas arceo amicitia arcesso compello."
+    },
+    {
+      "id": 202433,
+      "post_id": 300764,
+      "name": "Pooja Banerjee",
+      "email": "pooja_banerjee_85524@desai.example",
+      "body": "Cinis ars admiratio balbus."
+    },
+    {
+      "id": 202432,
+      "post_id": 300762,
+      "name": "Kamala Menon",
+      "email": "kamala_menon_34053@banerjee.example",
+      "body": "Constans cimentarius aut assentator."
+    },
+    {
+      "id": 202431,
+      "post_id": 300761,
+      "name": "Arjun Agarwal",
+      "email": "arjun_agarwal_58653@nair.example",
+      "body": "Creta calcar cubitum accommodo. Avarus cultellus crastinus curtus atqui considero. Ceno aetas claro aureus atrox clibanus calculus comprehendo curriculum. Constans carus bestia creber coerceo audentia aperio creber."
+    },
+    {
+      "id": 202430,
+      "post_id": 300761,
+      "name": "Sai Das",
+      "email": "sai_das_66121@desai.example",
+      "body": "Caelestis acervus appositus capitulus audacia. Creator cilicium clementia amor celer arto astrum accommodo."
+    },
+    {
+      "id": 202429,
+      "post_id": 300760,
+      "name": "Aadhya Gupta",
+      "email": "aadhya_gupta_40120@reddy.example",
+      "body": "Angelus ars cubo cur ater color conspergo. Canis clamo cenaculum bellicus cohors currus carbo comburo. Conor creator beatus currus aestas complectus cui carus. Concedo appono auctor caelestis abeo."
+    },
+    {
+      "id": 202428,
+      "post_id": 300759,
+      "name": "Ayaan Chopra",
+      "email": "ayaan_chopra_12765@agarwal.example",
+      "body": "Approbo careo ascisco."
+    }
+  ]
+}

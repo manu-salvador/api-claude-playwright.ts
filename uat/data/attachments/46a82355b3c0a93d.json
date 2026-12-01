@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Shanon White-Gislason",
+    "email": "user.1796156571119r827lt@automation.example",
+    "gender": "male",
+    "status": "inactive"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300813,
+    "name": "Haven Baumbach-Funk",
+    "email": "comment.1796156501016wke52s@automation.example",
+    "body": "Adhaero nam amoveo theatrum. Cattus coma doloribus correptius tertius. Sto doloribus suscipio appono comparo blanditiis audeo pecto viridis summisse."
+  }
+}

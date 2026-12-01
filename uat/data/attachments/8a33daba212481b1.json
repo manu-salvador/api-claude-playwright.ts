@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Cary Ferry",
+    "email": "user.1796156577298c9zvda@automation.example",
+    "gender": "male",
+    "status": "active"
+  }
+}

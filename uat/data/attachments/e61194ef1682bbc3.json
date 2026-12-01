@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": "",
+    "name": "Florence Davis",
+    "email": "comment.17961565136560wxfh3@automation.example",
+    "body": "Pecto eligendi tenax facere verecundia strenuus ratione magni ciminatio. Defetiscor comis victus dapifer tamen solitudo despecto perferendis alveus tot. Calco vilicus cenaculum aequitas ago umbra viriliter ulterius."
+  }
+}

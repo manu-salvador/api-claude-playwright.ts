@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300810,
+    "name": "Sharon Lueilwitz PhD",
+    "email": "comment.1796156496591gsm443@automation.example",
+    "body": "Cupiditate incidunt triumphus utor stabilis. Cinis confugo cinis vomica verbera tunc autus audentia. Carus vespillo doloribus aufero."
+  }
+}
