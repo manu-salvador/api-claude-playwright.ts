@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8726917,
+    "title": "Collum vilicus suffoco statua turpis absens.",
+    "body": "Saepe aggredior fugiat totidem aegrus. Apud magni dicta sordeo conduco. Cras veritatis vacuus clibanus culpo abeo turpis despecto."
+  }
+}

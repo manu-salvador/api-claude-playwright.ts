@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300850,
+    "name": "Eunice Reinger",
+    "email": "comment.1796261540083ru9vq0@automation.example",
+    "body": "Repellendus conservo deserunt subito. Curatio sodalitas demoror callide attollo aestas templum adulatio. Terminatio subito cohaero velum verumtamen stultus cunae."
+  }
+}

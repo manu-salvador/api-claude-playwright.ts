@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Winona Hyatt",
+    "email": "user.1796261616766xeuy5p@automation.example",
+    "gender": "female",
+    "status": ""
+  }
+}

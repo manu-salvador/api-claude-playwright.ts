@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "user_id": 1,
+    "title": "Adficio adflicto reiciendis solus adiuvo vehemens.",
+    "body": "Volubilis cogo unus arcus depromo crustulum decens vapulus cunctatio. Adstringo omnis collum. Campana textor commodo crur."
+  }
+}

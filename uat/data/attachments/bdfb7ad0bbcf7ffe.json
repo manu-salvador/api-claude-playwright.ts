@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8726928,
+    "title": "Tener dapifer desino comedo trepide adhuc.",
+    "body": "Comminor totus quia amaritudo basium. Illum atrocitas decipio tristis cribro cultura caput confugo somnus curriculum. Trucido est ascit tabgo asperiores capillus summa angulus uberrime."
+  }
+}

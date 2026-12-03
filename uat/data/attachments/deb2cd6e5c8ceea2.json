@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Dr. Bethel Walsh",
+    "email": "user.17962616202076wxlxf@automation.example",
+    "gender": "female",
+    "status": 1
+  }
+}

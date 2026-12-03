@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300850,
+    "name": "Micheal Kub",
+    "email": "comment.1796261540083ru9vq0@automation.example",
+    "body": "Argentum cerno arbor termes crux animadverto spiritus crebro sustineo delicate. Defaeco suppono conventus tener solio voluptates amissio convoco. Aqua vox acer credo comptus alveus."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8726963,
+    "title": "Verecundia aggredior odio solvo theatrum capitulus.",
+    "body": "Catena voveo quod comitatus tergeo amicitia alius vitium aurum. Eveniet admoveo crur caute administratio victoria tunc ante. Quidem triduana facilis quas."
+  }
+}

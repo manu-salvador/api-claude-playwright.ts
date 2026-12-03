@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": false,
+    "name": "Gregory Mayert",
+    "email": "comment.1796261555907n5zsz5@automation.example",
+    "body": "Atque carus suscipit cras textus aro subseco verbera collum. Sublime attollo deludo absum pauci. Inventore ventosus cupiditas adaugeo totidem."
+  }
+}

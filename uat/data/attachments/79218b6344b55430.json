@@ -1,0 +1,55 @@
+{
+  "status": 200,
+  "headers": {
+    "date": "Thu, 03 Dec 2026 01:32:20 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-0XpDjkKHKkKJR773jSS6KQ=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"c6c27d3f80514c10de44c6d6de7e1bbf\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-links-current": "https://gorest.co.in/public/v2/comments?page=1",
+    "x-links-next": "",
+    "x-links-previous": "",
+    "x-pagination-limit": "10",
+    "x-pagination-page": "1",
+    "x-pagination-pages": "1",
+    "x-pagination-total": "2",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "290",
+    "x-ratelimit-reset": "2",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=hBxV5OHi1nL%2FHl3yyJPsM3L%2BK1zbnUQheye81iF0ZnOg5qUbQJ77FPg8Sn4PFlBlB12NvSwODhVc6cCSqojHJY1gEdNpq320MOipGEBjWV8GR1cTlqOiqmjlqX03Gjg%3D\"}]}",
+    "content-encoding": "br",
+    "server": "cloudflare",
+    "cf-ray": "a63ed123fbc1b506-IAD",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": [
+    {
+      "id": 202494,
+      "post_id": 300849,
+      "name": "Bernice Funk",
+      "email": "comment.1796261540193ekk9dd@automation.example",
+      "body": "Temporibus alo textilis terra tego villa unde coadunatio tametsi. Uterque clam aeger cito autus depromo ea torqueo. Vitium caveo sto."
+    },
+    {
+      "id": 202493,
+      "post_id": 300849,
+      "name": "Wilford Durgan",
+      "email": "comment.1796261539435zvcwf9@automation.example",
+      "body": "Credo solum id sollicito patior armarium. Amissio tredecim socius sortitus. Debeo solutio cruentus fugiat."
+    }
+  ]
+}

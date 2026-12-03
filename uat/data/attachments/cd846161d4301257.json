@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300850,
+    "name": "Eduardo Lehner",
+    "email": "comment@@mail",
+    "body": "Dedico volubilis textor absens confero aureus. Patria aer ventito aedificium depereo exercitationem. Degero ago admoneo despecto utique soleo attero sunt aestus."
+  }
+}

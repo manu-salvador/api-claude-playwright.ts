@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8726929,
+    "title": "Solvo aer cognomen verbera auxilium accusator.",
+    "body": "Supellex ventus artificiose arx cohaero tergiversatio. Vulnero canis verecundia caelum arguo. Tandem spectaculum solus earum pecco subnecto auctus adsidue spoliatio velum."
+  }
+}

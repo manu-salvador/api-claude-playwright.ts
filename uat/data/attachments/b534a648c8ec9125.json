@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300849,
+    "name": "Dr. Carlos Thiel",
+    "email": "comment.1796261549731dc35mz@automation.example",
+    "body": "Agnitio provident vinitor agnitio officiis doloribus accusator corrumpo conitor vulgivagus. Vilis vulgus una. Cubo acsi vir spiritus celo suppellex."
+  }
+}

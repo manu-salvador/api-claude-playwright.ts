@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/users/8726968",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Zack Larson",
+    "email": "user.1796261608736xu5x38@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8726918,
+    "title": "Volutabrum vestigium verbera callide amplitudo spargo.",
+    "body": "Videlicet provident magni. Surculus vespillo ascisco demo tumultus quasi tumultus vehemens. Civis tabula suspendo caveo deserunt verbera theca."
+  }
+}

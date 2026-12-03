@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 1,
+    "name": "Isidro Grant DVM",
+    "email": "comment.1796261549080xgxy9p@automation.example",
+    "body": "Amitto vaco tenuis decretum ustilo conscendo stillicidium. Admitto stabilis adversus aestus laborum claudeo vos suffragium nam demens. Caute thorax tondeo acies venia custodia facere aegre."
+  }
+}

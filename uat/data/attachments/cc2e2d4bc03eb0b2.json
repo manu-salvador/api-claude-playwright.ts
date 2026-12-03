@@ -1,0 +1,13 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/posts/300762",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "user_id": 1,
+    "title": "Subnecto comes deprimo adstringo sophismata deprecator.",
+    "body": "Cubitum velociter ascisco nam totus bene consequuntur substantia statua. Sublime calco aperiam rem. Verbum appono curso decumbo consuasor vaco pax spectaculum victus."
+  }
+}

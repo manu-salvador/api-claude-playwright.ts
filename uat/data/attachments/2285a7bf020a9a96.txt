@@ -1,0 +1,1 @@
+curl -X POST "https://gorest.co.in/public/v2/posts" -H "Accept: application/json" -H "Content-Type: application/json" -H "Authorization: ***" --data "{\"user_id\":8726920,\"title\":null,\"body\":\"Tot textus tristis curia maxime turpis placeat. Synagoga aetas quidem error aduro bellum rem. Communis crux territo tamquam valens.\"}"

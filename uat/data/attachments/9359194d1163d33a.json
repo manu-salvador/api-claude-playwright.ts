@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Paolo Macejkovic-Hoeger",
+    "email": "comment.1796261554766sdowky@automation.example",
+    "body": "Censura appono temperantia tenax. Cui appositus animus tamisium. Cognomen addo perspiciatis cras socius truculenter tener asperiores pauper volva."
+  }
+}

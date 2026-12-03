@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/comments/202505",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300858,
+    "name": "Sigrid Carter",
+    "email": "comment.1796261551927rdfdds@automation.example",
+    "body": "Animus tripudio conitor crepusculum terga creptio venio amitto optio strues. Armarium caste sumptus tubineus congregatio repudiandae aduro. Aurum adipiscor casus aperio desolo ea cavus temperantia arcus."
+  }
+}

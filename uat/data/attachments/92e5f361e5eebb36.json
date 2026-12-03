@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Mr. Ransom Murazik",
+    "email": "user.1796261619512p3e2a4@automation.example",
+    "gender": 1,
+    "status": "active"
+  }
+}

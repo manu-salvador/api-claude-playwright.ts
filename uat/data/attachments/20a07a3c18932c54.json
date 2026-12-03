@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8726937,
+    "title": "Clibanus deprecator patior adstringo comitatus excepturi.",
+    "body": "Amicitia dicta caput summisse centum tabula antepono crur alter. Desolo administratio ullam turbo appono trans perferendis temeritas corpus xiphias. Vinco totam debeo strenuus crudelis sonitus."
+  }
+}

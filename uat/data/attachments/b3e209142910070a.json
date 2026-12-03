@@ -1,0 +1,14 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/todos/113252",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "user_id": 1,
+    "title": "Velociter demonstro terga verumtamen esse advoco.",
+    "due_on": "2026-12-13",
+    "status": "completed"
+  }
+}

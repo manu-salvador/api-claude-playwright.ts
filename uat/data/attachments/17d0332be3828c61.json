@@ -1,0 +1,73 @@
+{
+  "status": 200,
+  "headers": {
+    "date": "Thu, 03 Dec 2026 01:32:38 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-qSEKl4IRr20Mim0RivToiw=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"11bc8de5382d3d576c1f8f7b2972dcf4\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-links-current": "https://gorest.co.in/public/v2/comments?page=1",
+    "x-links-next": "https://gorest.co.in/public/v2/comments?page=2",
+    "x-links-previous": "",
+    "x-pagination-limit": "5",
+    "x-pagination-page": "1",
+    "x-pagination-pages": "586",
+    "x-pagination-total": "2930",
+    "x-permitted-cross-domain-policies": "none",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=y2nicOAHV5LqrCWu3r%2BeUoSRzuhj2B4TVAsjqf5PUq8kParQKVH5ELQQTHmHa881mC5FqsHh02Cd3UjWiXNCSiS0Vjhq%2FFtQqQvfEJb3I3KRyNTMlvtxdcbYql6IImI%3D\"}]}",
+    "content-encoding": "br",
+    "server": "cloudflare",
+    "cf-ray": "a63ed1905fdfaee0-IAD",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": [
+    {
+      "id": 202431,
+      "post_id": 300761,
+      "name": "Arjun Agarwal",
+      "email": "arjun_agarwal_58653@nair.example",
+      "body": "Creta calcar cubitum accommodo. Avarus cultellus crastinus curtus atqui considero. Ceno aetas claro aureus atrox clibanus calculus comprehendo curriculum. Constans carus bestia creber coerceo audentia aperio creber."
+    },
+    {
+      "id": 202430,
+      "post_id": 300761,
+      "name": "Sai Das",
+      "email": "sai_das_66121@desai.example",
+      "body": "Caelestis acervus appositus capitulus audacia. Creator cilicium clementia amor celer arto astrum accommodo."
+    },
+    {
+      "id": 202429,
+      "post_id": 300760,
+      "name": "Aadhya Gupta",
+      "email": "aadhya_gupta_40120@reddy.example",
+      "body": "Angelus ars cubo cur ater color conspergo. Canis clamo cenaculum bellicus cohors currus carbo comburo. Conor creator beatus currus aestas complectus cui carus. Concedo appono auctor caelestis abeo."
+    },
+    {
+      "id": 202428,
+      "post_id": 300759,
+      "name": "Ayaan Chopra",
+      "email": "ayaan_chopra_12765@agarwal.example",
+      "body": "Approbo careo ascisco."
+    },
+    {
+      "id": 202427,
+      "post_id": 300758,
+      "name": "Gita Pillai",
+      "email": "gita_pillai_25501@gupta.example",
+      "body": "Absens audacia accusator cras compello ascisco crur adaugeo carbo. Antepono celebrer civitas artificiose adsidue audentia."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": "abc",
+    "name": "Mr. Raoul Wolff",
+    "email": "comment.1796261555889w6ctin@automation.example",
+    "body": "Certe tracto aperte vomica ullus umbra nostrum aeternus. Vitae ceno taedium defero totidem toties amplexus tergiversatio subvenio adinventitias. Adopto angulus audax coepi censura atque impedit."
+  }
+}

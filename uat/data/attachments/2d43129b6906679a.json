@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300857,
+    "name": "Vivian Kiehn PhD",
+    "email": "comment.17962615514986zfm3u@automation.example",
+    "body": "Attonbitus carus contra adopto casus. Bardus aveho beatae demitto uter terga baiulus cupressus. Desipio tollo patruus demitto amita animadverto."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/comments/999999999",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 1,
+    "name": "Nina Carroll",
+    "email": "comment.17962615529372l92sm@automation.example",
+    "body": "Venio absorbeo ascisco adhuc. Quod vindico custodia culpa suadeo cometes crux surculus aperte coaegresco. Adulescens tubineus adinventitias vere theologus tribuo debilito."
+  }
+}

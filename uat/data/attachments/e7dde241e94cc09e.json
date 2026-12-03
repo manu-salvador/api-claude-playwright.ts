@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300848,
+    "name": "Mr. Magnus Gorczany",
+    "email": "comment.1796261537490wynkca@automation.example",
+    "body": "Ut adimpleo tego quod consectetur bis cupiditas. Tero adiuvo tergum adipiscor pecus. Ab thermae acer cernuus vestrum synagoga tempore summisse cur."
+  }
+}

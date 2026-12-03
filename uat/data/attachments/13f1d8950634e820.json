@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300863,
+    "name": "Erling Doyle",
+    "email": "comment.1796261563839dcthak@automation.example",
+    "body": "Tepidus absorbeo infit vulgivagus crudelis cinis volo virtus venia. Sustineo perspiciatis nulla sit cohibeo voluptatibus. Temeritas tempore amita allatus vesper nostrum."
+  }
+}

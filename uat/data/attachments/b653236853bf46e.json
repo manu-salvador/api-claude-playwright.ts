@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Jody Keeling",
+    "email": "user.1796261580548mk9ygx@automation.example",
+    "gender": "male",
+    "status": "active"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300850,
+    "name": "Alton Kreiger",
+    "email": "comment.1796261554459j8hlfw@automation.example",
+    "body": ""
+  }
+}

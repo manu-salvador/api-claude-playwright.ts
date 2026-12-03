@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8726936,
+    "title": "Dignissimos basium ante cubitum creo super.",
+    "body": "Modi suggero officiis dolorem cavus pecto tempore cena trepide. Pecto tersus arma tabgo caput comis terga suffragium beatus. Synagoga tendo utique placeat aspernatur copia dedecor."
+  }
+}

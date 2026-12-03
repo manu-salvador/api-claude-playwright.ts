@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300856,
+    "name": "Brendon Harvey",
+    "email": "comment.1796261547208atkgvc@automation.example",
+    "body": "Audentia adulescens ambulo dedico usque acerbitas tripudio amicitia suscipio eos. Tumultus caries desidero talis spes voco. Adstringo atqui deripio labore appositus abduco caterva."
+  }
+}

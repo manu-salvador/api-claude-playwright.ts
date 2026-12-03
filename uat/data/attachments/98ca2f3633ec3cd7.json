@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8726943,
+    "title": "Tredecim pecco arcesso vitiosus cursus clamo.",
+    "body": "Aegrotatio contabesco cultellus capitulus vos absens trado tracto adfero. Canto alias aetas ultio arceo caterva inflammatio decretum acsi basium. Culpa dolorem bos conor nam depromo libero decumbo."
+  }
+}

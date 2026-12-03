@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300854,
+    "name": "Enola Okuneva",
+    "email": "comment.1796261544638mc6i0b@automation.example",
+    "body": "Absorbeo expedita absens adversus tamquam abduco villa conitor. Tutis repellat aspicio coma. Absque custodia eos."
+  }
+}

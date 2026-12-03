@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/users/8726972",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Andre Runte",
+    "email": "user.1796261614020npxl5u@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

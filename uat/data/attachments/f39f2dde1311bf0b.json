@@ -1,0 +1,38 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Thu, 03 Dec 2026 01:32:47 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "225",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-ZIaIzzHTcj6U849846DGsg=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"7a8f20f800d92bdbc720bf41467e823a\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/posts/300867",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "237",
+    "x-ratelimit-reset": "12",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=qo9NSbSD%2B%2FVCgxErmlHhHmysJsC%2FkJgvb%2BCTOCEzlLCVsTgAZ35pJ3yf4fUsjxJFmAqIhvNb%2Bz5oCcD5QmC6X9DoCWM4te7LIbPocea11hA5KZRU9wKSVe6TK0idUY0%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a63ed1ca8dd89698-IAD",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 300867,
+    "user_id": 8726938,
+    "title": "Artificiose crudelis tres cado tamquam thymum.",
+    "body": "Iste suus utpote voluptas cito bellicus. Ad supra ventus utor crustulum vorago vapulus adfero. Tricesimus alioqui natus suadeo."
+  }
+}

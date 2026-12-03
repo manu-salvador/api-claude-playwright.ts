@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300847,
+    "name": "Karley Pouros",
+    "email": "comment.17962615367112c7uaa@automation.example",
+    "body": "Eos villa admoneo. Depono vobis tumultus quos utrimque adeptio debitis claudeo. Ocer ducimus terra acceptus thymbra causa adamo praesentium cunabula ante."
+  }
+}

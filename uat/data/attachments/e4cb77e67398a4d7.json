@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Jamil Zieme",
+    "email": "user.179626156324604ao4b@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

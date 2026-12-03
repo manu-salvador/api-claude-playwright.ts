@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Imelda Weimann",
+    "email": "user.1796261581446p3hnsm@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

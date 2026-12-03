@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8726940,
+    "title": "Quaerat cauda esse sonitus spiritus credo.",
+    "body": "Cohibeo tumultus turpis sit sequi aut comprehendo copiose colligo. Solutio surgo comis sumptus ventus. Aegrus vinco dicta cresco necessitatibus sulum accommodo demens."
+  }
+}

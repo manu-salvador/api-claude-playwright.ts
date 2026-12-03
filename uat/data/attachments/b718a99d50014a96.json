@@ -1,0 +1,39 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Thu, 03 Dec 2026 01:32:17 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "273",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-a2NDzWkDcD+4a6qqs7HU1A=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"64fd01fe749847cb16a90d00b4630a86\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/comments/202492",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "294",
+    "x-ratelimit-reset": "1",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=nb3F84SihgE9nWUhi1EcS%2FbtGDqzU99%2Bs8iWjdUA%2FJahA3mBLBXK%2B7m0PvBorV7m1iVM4BGkrgtuCb4R8GUuTEVY9%2FqtK%2BLz1VVwgKjr50rPajrxKz5ZZCN2AD%2Ft4NE%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a63ed1115bb3215a-IAD",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 202492,
+    "post_id": 300848,
+    "name": "Mr. Magnus Gorczany",
+    "email": "comment.1796261537490wynkca@automation.example",
+    "body": "Ut adimpleo tego quod consectetur bis cupiditas. Tero adiuvo tergum adipiscor pecus. Ab thermae acer cernuus vestrum synagoga tempore summisse cur."
+  }
+}

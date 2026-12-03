@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "post_id": 1,
+    "name": "Sanford Predovic",
+    "email": "comment.1796261548914pxe3wa@automation.example",
+    "body": "Ambitus crinis cogo cunabula. Cruciamentum conculco bos decens anser autem numquam subseco atavus. Sublime damno solium victus audax possimus demens conforto."
+  }
+}

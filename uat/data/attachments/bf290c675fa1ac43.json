@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300849,
+    "name": "Bernice Funk",
+    "email": "comment.1796261540193ekk9dd@automation.example",
+    "body": "Temporibus alo textilis terra tego villa unde coadunatio tametsi. Uterque clam aeger cito autus depromo ea torqueo. Vitium caveo sto."
+  }
+}

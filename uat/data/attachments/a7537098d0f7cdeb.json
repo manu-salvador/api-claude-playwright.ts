@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8726927,
+    "title": "Comis quas vulgus comis theatrum adsidue.",
+    "body": "Patrocinor catena calcar cribro aggredior confido suasoria asper. Corona surgo consectetur patruus quisquam. Conturbo templum amet bibo vinum terminatio."
+  }
+}

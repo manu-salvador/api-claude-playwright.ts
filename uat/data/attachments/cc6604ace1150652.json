@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300849,
+    "name": "Ethyl Schroeder",
+    "body": "Crepusculum adsuesco quisquam suasoria subnecto cognomen vulpes. Currus volva expedita numquam adicio temporibus solus. Thorax coma contra peior vestigium desidero vulariter atavus."
+  }
+}

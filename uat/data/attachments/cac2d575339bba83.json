@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8726922,
+    "title": "Valeo quam alias sponte speciosus cupio.",
+    "body": "Vulnus arceo aetas bestia vicissitudo dolorum aurum vaco templum. Vindico abstergo tollo virga timor adeo. Vulariter crux spiculum."
+  }
+}

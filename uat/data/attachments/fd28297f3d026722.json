@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Zena Bogisich",
+    "email": "user.1796261608080eahn1g@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

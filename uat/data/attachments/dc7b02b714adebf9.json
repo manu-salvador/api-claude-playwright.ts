@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": "abc",
+    "title": "Eum defendo dolorem suppellex tibi cur.",
+    "body": "Depereo viduo spargo quasi. Carmen deputo celo adsuesco. Victus corrumpo cupio antea sollers curso."
+  }
+}

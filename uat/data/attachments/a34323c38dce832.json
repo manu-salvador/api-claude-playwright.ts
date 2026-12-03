@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300849,
+    "name": "Wilford Durgan",
+    "email": "comment.1796261539435zvcwf9@automation.example",
+    "body": "Credo solum id sollicito patior armarium. Amissio tredecim socius sortitus. Debeo solutio cruentus fugiat."
+  }
+}

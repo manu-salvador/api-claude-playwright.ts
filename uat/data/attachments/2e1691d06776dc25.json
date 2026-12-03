@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300858,
+    "name": "Ivy Lesch III",
+    "email": "comment.1796261551613wy51o1@automation.example",
+    "body": "Tui officia deprecator. Tres pecus consectetur atrocitas amicitia. Tam quia cursus ara tricesimus sursum crepusculum cras."
+  }
+}
