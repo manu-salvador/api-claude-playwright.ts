@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Camren Russel",
+    "email": "user.1796356349817gd2sgq@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

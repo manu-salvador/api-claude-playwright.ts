@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300892,
+    "name": "Aubrey Kerluke",
+    "email": "comment.17963563457358b642d@automation.example",
+    "body": "Defaeco angelus trucido tui adimpleo supellex creo cornu. Delibero ascisco vis tenetur tenax. Tenus cognomen sortitus barba aureus curia volo volup."
+  }
+}

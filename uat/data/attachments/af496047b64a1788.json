@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Orval McDermott",
+    "email": "user.1796356424237b8aylu@automation.example",
+    "gender": "female",
+    "status": "active",
+    "nickname": "ignored"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/comments/999999999",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 1,
+    "name": "Tyrique O'Conner",
+    "email": "comment.1796356363896jmipqq@automation.example",
+    "body": "Mollitia deripio vindico audentia. Cras ustilo tersus deorsum confugo. Quasi patria tremo deinde substantia surgo."
+  }
+}

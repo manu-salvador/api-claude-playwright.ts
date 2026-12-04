@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Mallie Berge",
+    "email": "user.17963563522624df6c5@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

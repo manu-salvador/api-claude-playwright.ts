@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 999999999,
+    "name": "Chaya Connelly",
+    "email": "comment.1796356366682l30n8g@automation.example",
+    "body": "Crastinus patrocinor tyrannus conatus. Sublime recusandae earum tamen crastinus administratio commodo sublime. Articulus caelum somniculosus tergum virga cerno cohibeo agnitio copia sunt."
+  }
+}

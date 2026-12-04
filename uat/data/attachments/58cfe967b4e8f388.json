@@ -1,0 +1,13 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/posts/300760",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "user_id": 1,
+    "title": "Vacuus dedecor clarus cinis canonicus vulgaris.",
+    "body": "Depulso dolorum aedificium virtus tracto. Attonbitus tunc collum abutor. Tempore demens corpus spargo coniecto angelus tunc derelinquo et."
+  }
+}

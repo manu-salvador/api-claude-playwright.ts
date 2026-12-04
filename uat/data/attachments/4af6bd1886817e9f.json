@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": -1,
+    "title": "Triumphus cui deleniti tepesco ara torqueo.",
+    "body": "Claustrum vomica super vesco armarium conculco. Celer adipiscor defluo bellum. Accedo canis textus tumultus triduana tero succurro aggero."
+  }
+}

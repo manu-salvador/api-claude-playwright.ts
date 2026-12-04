@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Darlene Kuhn",
+    "email": "user.1796356414159vpp0e9@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

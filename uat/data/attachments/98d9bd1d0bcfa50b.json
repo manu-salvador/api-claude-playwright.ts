@@ -1,0 +1,39 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Fri, 04 Dec 2026 03:52:53 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "308",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-tj9qb9QrVk1Z8f5FE1L3Tw=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"15c4447d301a24d21c81bc5f734fc2e6\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/comments/202530",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "275",
+    "x-ratelimit-reset": "5",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=uD3EDALlzd0rqYNVcpv%2BwhBl9EP%2B4j9kqb2TLWfQZOUaIbc3hwUB1KeAqHT6erW6ERLtvp4JGJCjUf1mE2FxKaCu9wqRjdXbyj8jFti6cWgkZrKq6%2BTzut5aJQTAfJQ%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a647dc65dbd2b964-IAD",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 202530,
+    "post_id": 300905,
+    "name": "Shelly Mitchell",
+    "email": "comment.1796356373411ndguk8@automation.example",
+    "body": "Vacuus angulus contego coniuratio suscipit concido. Coniecto allatus solio victus substantia tricesimus alioqui terror ultio tollo. Ventosus adfero celebrer eum doloribus aranea convoco."
+  }
+}

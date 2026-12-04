@@ -1,0 +1,39 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Fri, 04 Dec 2026 03:52:26 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "252",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-NRIq51HhMnuJ4IDGctqx4A=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"dce3f67a71f8dc33cff81015cf423446\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/comments/202520",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "293",
+    "x-ratelimit-reset": "1",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=3leNNnV6J3DpjnmtiNI4VnXBxlXb9CiUBkwyCa0cbcadGdk6YKyytYyYUUTOQ9Hc0cBa8%2Bq%2B50ZBv1wtVNG55565wwzEIhmFQ%2FQ%2BIvFcDxl9v8f1drmnnpytTihvoJc%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a647dbbdbd4b0fed-IAD",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 202520,
+    "post_id": 300892,
+    "name": "Mr. Graham Casper",
+    "email": "comment.17963563457358b642d@automation.example",
+    "body": "Vulticulus cum vestrum culpa est ait sulum. Vociferor earum thorax versus defetiscor amita. Crinis ago advoco circumvenio coepi."
+  }
+}

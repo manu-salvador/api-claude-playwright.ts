@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8727854,
+    "title": "Desipio calcar corporis argentum iste deserunt.",
+    "body": "Baiulus abutor beneficium vehemens. Convoco suscipit deserunt nam bibo. Beneficium via asper deripio adamo vigor optio facere doloribus."
+  }
+}

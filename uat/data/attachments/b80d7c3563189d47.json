@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300891,
+    "name": "Jaiden Zulauf",
+    "email": "comment.1796356346272y6agyd@automation.example",
+    "body": "Clibanus fugiat aeger causa. Vallum totidem cariosus illum subseco defendo. Textus admiratio cupio expedita aiunt trado beatus verecundia vitium cibo."
+  }
+}

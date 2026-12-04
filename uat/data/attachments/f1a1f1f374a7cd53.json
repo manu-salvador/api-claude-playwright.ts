@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300889,
+    "name": "Kiley Jerde Sr.",
+    "email": "comment.1796356342710b1yeh1@automation.example",
+    "body": "Undique vicinus corona ager autem capio curvo. Aliquid venustas carcer averto aqua denuo aptus utroque tactus. Sumo bos allatus abbas utrimque amplexus argumentum."
+  }
+}

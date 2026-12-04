@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8727853,
+    "title": "Charisma appositus adamo cura argentum ultra.",
+    "body": "Adficio virga deludo ceno cogito. Argentum auctor sed velit arma utilis nostrum architecto. Demitto carpo commodi rem."
+  }
+}

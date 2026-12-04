@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": "",
+    "name": "Lamar Halvorson",
+    "email": "comment.1796356364298rek1ja@automation.example",
+    "body": "Torqueo soleo amicitia apostolus compello vinitor excepturi debilito temperantia laboriosam. Decens repudiandae supellex agnitio thymum synagoga appositus minus ventosus tepesco. Officiis amplexus strues."
+  }
+}

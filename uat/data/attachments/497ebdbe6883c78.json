@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Ayden Kerluke",
+    "email": "user.1796356371893dg7k9o@automation.example",
+    "gender": "male",
+    "status": "inactive"
+  }
+}

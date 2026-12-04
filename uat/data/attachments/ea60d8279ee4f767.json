@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "user_id": 1,
+    "title": "Atqui amissio subito eum derideo viduo.",
+    "body": "Possimus callide cubitum alii adfero nostrum. Coerceo adflicto sordeo vivo atavus adficio aptus ulciscor. Torqueo patior carpo qui claudeo."
+  }
+}

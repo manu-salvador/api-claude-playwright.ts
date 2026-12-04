@@ -1,0 +1,14 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/posts/999999999",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 1,
+    "title": "Viduo ex infit uredo curiositas stabilis.",
+    "body": "Vulariter caste denuo iste textus adipisci velociter. Cohors odit cresco volaticus stultus acies beneficium. Claudeo minima canonicus dolor amoveo solitudo xiphias vicinus."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Doug Kuhlman",
+    "email": "user.1796356425436lpqix6@automation.example",
+    "gender": "MALE_X",
+    "status": "active"
+  }
+}

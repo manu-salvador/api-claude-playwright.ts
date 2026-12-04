@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300891,
+    "name": "Payton Pagac III",
+    "email": "comment.1796356357215v5zr1f@automation.example",
+    "body": "Tumultus blandior urbanus crepusculum decimus tremo despecto. Utique accedo solutio reiciendis vulnus. Uredo vorax arguo theca utroque virtus."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8727850,
+    "title": "Stips sulum compello dedico vesper vulnero.",
+    "body": "Cena temporibus doloribus. Attonbitus alter consequuntur triumphus paens ipsum. Officiis modi tubineus viscus summa sursum carbo dapifer."
+  }
+}

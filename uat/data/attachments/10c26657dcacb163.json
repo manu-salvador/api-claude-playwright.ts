@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300905,
+    "name": "Shelly Mitchell",
+    "email": "comment.1796356373411ndguk8@automation.example",
+    "body": "Vacuus angulus contego coniuratio suscipit concido. Coniecto allatus solio victus substantia tricesimus alioqui terror ultio tollo. Ventosus adfero celebrer eum doloribus aranea convoco."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300892,
+    "name": "Calvin Ziemann",
+    "email": "comment.1796356364882pfh7l0@automation.example",
+    "body": ""
+  }
+}

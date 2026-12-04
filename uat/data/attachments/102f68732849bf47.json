@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "title": "Decor vita atqui inventore adfero adulatio.",
+    "body": "Amita abeo sulum. Avarus delego acies suppellex. Consequatur crapula torrens tametsi vir tactus umbra."
+  }
+}

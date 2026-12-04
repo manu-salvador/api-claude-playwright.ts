@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": false,
+    "name": "Bernadette Connelly",
+    "email": "comment.1796356366637i86zh2@automation.example",
+    "body": "Deripio defungo ultra adinventitias quas degenero cimentarius ulciscor minus ventus. Maxime demulceo paulatim vinco taedium. Spero suadeo sollers acerbitas tergiversatio magni culpo venio."
+  }
+}

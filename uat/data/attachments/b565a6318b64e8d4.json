@@ -1,0 +1,38 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Fri, 04 Dec 2026 03:52:51 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "278",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-Wx9Evq2kO51zOrLKq01hOw=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"f2f5d6b85f30037c149a2251c4045851\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/posts/300904",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "281",
+    "x-ratelimit-reset": "4",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=ILrrEpD2YFqWGfMRnatjJiRn8KDwkF48b4YElhGd0CofT%2BtjVv4ZAdH4Eck0CJtEoan%2FR1kyTkFce7pMD%2BWwlQXY0gpb4OuCMlxhaS9AoGlSzmqRhB%2BsP4l1Z7P8668%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a647dc5a6c078844-IAD",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 300904,
+    "user_id": 8727843,
+    "title": "Delibero uredo vulariter perspiciatis bibo cohaero.",
+    "body": "Ascit ultra amplitudo vulpes ascit ademptio terga inflammatio canis. Adulatio sumo pecto tracto aveho adaugeo. Vicinus admitto usitas addo cornu rerum quae soluta quo copiose."
+  }
+}

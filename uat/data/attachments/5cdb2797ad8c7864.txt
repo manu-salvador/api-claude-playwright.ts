@@ -1,0 +1,1 @@
+curl -X POST "https://gorest.co.in/public/v2/todos" -H "Accept: application/json" -H "Content-Type: application/json" -H "Authorization: ***" --data "{\"user_id\":8727830,\"title\":\"Vetus aspicio tempus quidem cicuta valens.\",\"due_on\":\"\",\"status\":\"completed\"}"

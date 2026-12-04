@@ -1,0 +1,1 @@
+curl -X POST "https://gorest.co.in/public/v2/posts" -H "Accept: application/json" -H "Content-Type: application/json" -H "Authorization: ***" --data "{\"user_id\":8727847,\"title\":\"Ventus vomer modi quibusdam ad clamo.\",\"body\":\"Omnis provident textus ipsa cognatus statim artificiose sublime. Nostrum tam deficio. Denique dolore aggero uter cibo spes.\"}"

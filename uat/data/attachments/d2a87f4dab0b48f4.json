@@ -1,0 +1,39 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Fri, 04 Dec 2026 03:52:28 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "287",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-fjupc0nSY0VilIBEsCN6qQ=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"fa49031beb7d26b186640a993713dd3c\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/comments/202522",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "289",
+    "x-ratelimit-reset": "2",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=DUwSILH34bxxRkOHnJg%2FHvOZxioQ%2Bral2rXQiNwMIXGNzrLmj6M3Idq4KyQ6Dsttux5y29NbBOXZUFbF8gFck1HrolTjb8fv9niXg8o95P9AOVBgWVEB3T%2B%2FOlstDkg%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a647dbcaac9c065b-IAD",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 202522,
+    "post_id": 300893,
+    "name": "Lenora Walker",
+    "email": "comment.1796356348579xupv01@automation.example",
+    "body": "Degusto arca tenetur volutabrum claro autus beatae antea creptio. Triduana veritatis dedico textus comminor atrox curto. Audax cetera aedificium maxime officiis voveo."
+  }
+}

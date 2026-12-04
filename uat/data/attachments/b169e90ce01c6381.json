@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300895,
+    "name": "Junius Waters",
+    "email": "comment.1796356350846cwwcr7@automation.example",
+    "body": "Tremo alioqui confido confugo tremo civitas curia cinis sperno color. Molestiae cornu tenus totam decet benevolentia neque compello aegrus admitto. Convoco conor maxime quidem caelestis bis."
+  }
+}

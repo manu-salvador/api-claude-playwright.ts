@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300891,
+    "name": "Samantha Swift",
+    "email": 98765,
+    "body": "Collum audentia arguo molestiae suppono textilis statua cultellus. Aestas victoria voluptatibus cura tum. Totidem tendo aegrotatio tabula."
+  }
+}

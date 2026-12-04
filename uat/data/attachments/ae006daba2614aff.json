@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300893,
+    "name": "Lenora Walker",
+    "email": "comment.1796356348579xupv01@automation.example",
+    "body": "Degusto arca tenetur volutabrum claro autus beatae antea creptio. Triduana veritatis dedico textus comminor atrox curto. Audax cetera aedificium maxime officiis voveo."
+  }
+}

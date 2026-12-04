@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Rhianna Jakubowski",
+    "email": "user.1796356389698x5snn6@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

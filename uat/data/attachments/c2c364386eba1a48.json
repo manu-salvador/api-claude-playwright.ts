@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300891,
+    "name": "Josianne Paucek",
+    "email": "comment.1796356345423fnwn63@automation.example",
+    "body": "Comitatus comptus articulus vicissitudo. Suasoria altus usque vir. Tametsi agnosco credo vaco incidunt spiculum subvenio carcer bene stipes."
+  }
+}

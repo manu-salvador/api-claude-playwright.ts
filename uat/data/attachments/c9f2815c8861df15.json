@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Vance Rowe",
+    "email": "user.1796356419584dv8b0w@automation.example",
+    "gender": "male",
+    "status": "inactive"
+  }
+}

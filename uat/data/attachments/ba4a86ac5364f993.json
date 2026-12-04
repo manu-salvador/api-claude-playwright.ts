@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300899,
+    "name": "Dr. Meghan Hills",
+    "email": "comment.17963563590309hrprv@automation.example",
+    "body": "Sumo debeo doloribus iure eaque terra cunctatio commodo iusto tempore. Curo deficio verbum taedium viridis. Pauper admiratio speculum arceo adopto verumtamen antepono vociferor."
+  }
+}

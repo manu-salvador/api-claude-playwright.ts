@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300896,
+    "name": "Jewel Pollich",
+    "email": "comment.1796356351009khe2hl@automation.example",
+    "body": "Crustulum labore venia stips cultura angustus defero dicta suadeo. Surgo compello cito balbus accusamus viriliter vero bellicus vomito bellum. Suffoco depulso temeritas harum circumvenio dapifer reiciendis corpus."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Wallace Lesch PhD",
+    "email": "user.1796356415657q4ow04@automation.example",
+    "gender": "male",
+    "status": "active"
+  }
+}

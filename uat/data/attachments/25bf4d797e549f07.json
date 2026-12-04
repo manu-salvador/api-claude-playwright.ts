@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300891,
+    "name": "Adaline Lesch",
+    "email": "comment.1796356367276dzwn2n@automation.example",
+    "body": null
+  }
+}

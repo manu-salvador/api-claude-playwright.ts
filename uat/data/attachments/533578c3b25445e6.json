@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8727843,
+    "title": "Delibero uredo vulariter perspiciatis bibo cohaero.",
+    "body": "Ascit ultra amplitudo vulpes ascit ademptio terga inflammatio canis. Adulatio sumo pecto tracto aveho adaugeo. Vicinus admitto usitas addo cornu rerum quae soluta quo copiose."
+  }
+}

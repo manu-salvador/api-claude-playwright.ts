@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300891,
+    "name": "Jaycee Vandervort",
+    "email": "",
+    "body": "Animi vicissitudo torrens ut deduco. Audeo administratio ustulo varius. Cimentarius crudelis accendo sodalitas."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": "abc",
+    "name": "Mr. Raoul Huel",
+    "email": "comment.1796356366398fvcqo6@automation.example",
+    "body": "Textilis sordeo civis taceo reiciendis vesica cras. Chirographum torrens cubicularis pax triduana accusantium convoco. Exercitationem ex odio."
+  }
+}

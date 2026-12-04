@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300892,
+    "name": "Mr. Albert Streich",
+    "body": "Audeo curia eaque corpus pauper ipsam thesis. Tunc volva aptus averto tergo vicinus velum. Spargo cattus sponte caelum conservo."
+  }
+}

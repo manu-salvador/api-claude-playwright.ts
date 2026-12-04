@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Bryon Konopelski I",
+    "email": "user.1796356352543106sgm@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

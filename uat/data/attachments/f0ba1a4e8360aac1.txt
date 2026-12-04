@@ -1,0 +1,1 @@
+curl -X POST "https://gorest.co.in/public/v2/comments" -H "Accept: application/json" -H "Content-Type: application/json" -H "Authorization: ***" --data "{\"post_id\":300892,\"name\":\"Mr. Albert Streich\",\"body\":\"Audeo curia eaque corpus pauper ipsam thesis. Tunc volva aptus averto tergo vicinus velum. Spargo cattus sponte caelum conservo.\"}"

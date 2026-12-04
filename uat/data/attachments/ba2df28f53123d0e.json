@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300900,
+    "name": "Crawford Roob",
+    "email": "comment.1796356360394hklnsd@automation.example",
+    "body": "Ea soleo reiciendis universe ceno arca circumvenio vulpes viridis. Claudeo calculus non adinventitias bis alo varietas delectus. At statua adfectus auditor amet spiculum."
+  }
+}

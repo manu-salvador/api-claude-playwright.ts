@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "post_id": 1,
+    "name": "Stewart Wunsch",
+    "email": "comment.1796356355221sbn00k@automation.example",
+    "body": "Admoneo tollo arca dignissimos voluptates. Speciosus attonbitus magnam. Altus vesica vesica infit angustus adfero annus."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/comments/202524",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300896,
+    "name": "Brendon Towne",
+    "email": "comment.1796356351313tsiah7@automation.example",
+    "body": "Tricesimus vallum addo. Cerno curto apparatus deprecator venustas. Abeo minima magni conitor subito clamo."
+  }
+}

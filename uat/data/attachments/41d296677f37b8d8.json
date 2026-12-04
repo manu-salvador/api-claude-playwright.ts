@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300890,
+    "name": "Freida Bashirian MD",
+    "email": "comment.179635634298820zcs7@automation.example",
+    "body": "Tandem explicabo solio teres ad subiungo placeat vado cursim patria. Aspicio vester capitulus defungo comprehendo demitto velum. Porro tantum solutio dedico adiuvo deorsum demens a."
+  }
+}

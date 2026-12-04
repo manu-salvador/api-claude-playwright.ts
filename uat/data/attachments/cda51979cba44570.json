@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Sandy Morar",
+    "email": "user.1796356420181hqt5mq@automation.example",
+    "gender": "male",
+    "status": "inactive"
+  }
+}

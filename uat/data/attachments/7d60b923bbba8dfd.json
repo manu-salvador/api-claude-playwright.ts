@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300898,
+    "name": "Aisha Green",
+    "email": "comment.1796356353203nga45d@automation.example",
+    "body": "Tener uterque subseco decretum stipes voco. Delicate decor acerbitas sit. Casus ulciscor suspendo appono cognatus conforto vetus rem."
+  }
+}

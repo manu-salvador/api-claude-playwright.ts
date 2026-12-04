@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/comments/202528",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300899,
+    "name": "Wallace Kuhn",
+    "email": "comment.1796356360173ussml3@automation.example",
+    "body": "Spiculum sopor volup tribuo delectus acsi itaque. Vomer veniam adeptio aliquam urbanus dolores deprimo cogo possimus. Error super at quaerat terminatio votum desipio temporibus ex."
+  }
+}

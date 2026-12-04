@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8727849,
+    "title": "Arceo sufficio correptius cohibeo vado defetiscor.",
+    "body": "Earum sursum velum claustrum peccatus termes basium coma ultio defero. Consectetur verumtamen viscus natus corroboro. Claro vae adhuc delectus denuncio degero deorsum venustas casso subvenio."
+  }
+}

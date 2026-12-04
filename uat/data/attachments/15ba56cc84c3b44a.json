@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8727848,
+    "title": "Minus appono aperiam concedo terminatio color.",
+    "body": "Perspiciatis iure adinventitias cibo denique labore ager error pax terreo. Curo animus surgo itaque amo denique sopor uter. Abutor veniam ascisco volubilis corona tabernus thermae beatus."
+  }
+}

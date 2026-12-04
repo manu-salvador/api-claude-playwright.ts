@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 1,
+    "name": "Ezekiel Jacobi",
+    "email": "comment.179635635648677488w@automation.example",
+    "body": "Stips allatus cupio adflicto delectus expedita. Peior suffragium timor attero enim cito curso avarus suasoria sustineo. Certus tum aetas vestrum tabella."
+  }
+}
