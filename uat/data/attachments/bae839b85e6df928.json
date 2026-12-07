@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Cleve Hoeger",
+    "email": "user.1796647078424z0bbkc@automation.example",
+    "gender": "male",
+    "status": "active"
+  }
+}

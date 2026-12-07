@@ -1,0 +1,39 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Mon, 07 Dec 2026 12:37:40 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "143",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-W4aDgv672uNiJLkeLpMoOA=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"11a5b470e65a18de17e5f5b8603347c5\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/todos/113349",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "221",
+    "x-ratelimit-reset": "16",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=g%2FKMHmOEd9DpIz5m1kAyFkV8zwjpRhiSRIgYRSBG%2FbPfNm7u301290Ym8ajaxB4L3JgYJTzmnHWTHa8XjEjXA%2BEubrWRImsmeKJd9e%2FkI95p1%2Bpc5RK1QY7ifi%2BoCzg%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a663953e4b8616de-IAD",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 113349,
+    "user_id": 8729633,
+    "title": "Tam dapifer sopor occaecati ultra collum.",
+    "due_on": "2026-12-17T00:00:00.000+05:30",
+    "status": "pending"
+  }
+}

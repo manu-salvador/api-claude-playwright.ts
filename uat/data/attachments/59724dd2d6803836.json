@@ -1,0 +1,14 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/posts/999999999",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 1,
+    "title": "Strenuus venia testimonium accendo animadverto causa.",
+    "body": "Volup statua inventore compono adopto compono volup. Sum virtus agnitio villa placeat delectus comprehendo tondeo torqueo ea. Defleo auctus combibo talis explicabo decretum eveniet vulnus adduco velit."
+  }
+}

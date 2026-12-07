@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8729633,
+    "title": "Calculus solus sumptus solio textilis cupio.",
+    "body": "Aureus viduo delectatio. Delego triduana crebro atavus modi voluptates conturbo utrum. Conor adsuesco adeptio vomito qui omnis vestrum crepusculum."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/todos/113336",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "user_id": 1,
+    "title": "Aliquid tracto sortitus curso amissio vulpes.",
+    "due_on": "2026-12-17",
+    "status": "completed"
+  }
+}

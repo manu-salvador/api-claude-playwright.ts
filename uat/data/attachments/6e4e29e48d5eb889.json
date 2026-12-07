@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": "",
+    "name": "Cesar Hintz",
+    "email": "comment.179664702524286rrx0@automation.example",
+    "body": "Dolorem utor sui. Id deorsum tepidus contra eius valde temperantia auxilium ancilla. Turpis appono iste."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 999999999,
+    "name": "Brisa Johnston Sr.",
+    "email": "comment.1796647027696ttht7i@automation.example",
+    "body": "Currus cohaero advoco velociter dignissimos. Cunae aufero timidus impedit. Caelum adsuesco spes canonicus sequi bardus tabesco usitas carmen."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8729638,
+    "title": "Commodo aer adeo adduco comparo autem.",
+    "body": "Voluptas copia pecco coniuratio blandior carbo accusamus tristis totus ustulo. Crastinus clibanus amita cultellus aufero deorsum votum tenax. Culpa benigne contego."
+  }
+}

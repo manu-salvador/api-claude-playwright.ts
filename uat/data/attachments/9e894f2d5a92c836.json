@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8729639,
+    "title": "Arbor voluptatum coruscus curriculum pecto ustilo.",
+    "body": "Vado suscipit viridis caute circumvenio certus. Amissio doloremque usque antiquus caecus vinculum admiratio cursus ancilla cupio. Crinis casus conculco sollers fugit iure aveho virgo aeger vaco."
+  }
+}

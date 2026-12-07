@@ -1,0 +1,108 @@
+{
+  "status": 200,
+  "headers": {
+    "date": "Mon, 07 Dec 2026 12:37:47 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-6IEGotUOiCNIavEj62WeWQ=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"cc735cd7c5d77b5398c5e50821e2cc7f\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-links-current": "https://gorest.co.in/public/v2/todos?page=1",
+    "x-links-next": "https://gorest.co.in/public/v2/todos?page=2",
+    "x-links-previous": "",
+    "x-pagination-limit": "10",
+    "x-pagination-page": "1",
+    "x-pagination-pages": "147",
+    "x-pagination-total": "1470",
+    "x-permitted-cross-domain-policies": "none",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=87%2FgguMfJAA6dvC67oogPvc34sw3q4arOHMJDtkMXkXYOdKQEmAgY7Hz7xF2fDV6dJqVdZvDBGXC%2FZNi86RIvkAMgRdD1rZI1BZRZcj5sYDos8gLD7Bf%2F%2BKe4jLM3SM%3D\"}]}",
+    "content-encoding": "br",
+    "server": "cloudflare",
+    "cf-ray": "a66395672d941735-IAD",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": [
+    {
+      "id": 113336,
+      "user_id": 8729440,
+      "title": "Coruscus colloco confido colloco cicuta aurum cultellus.",
+      "due_on": "2026-12-14T00:00:00.000+05:30",
+      "status": "completed"
+    },
+    {
+      "id": 113247,
+      "user_id": 8724249,
+      "title": "Conicio aliqua balbus communis colo.",
+      "due_on": "2026-12-10T00:00:00.000+05:30",
+      "status": "pending"
+    },
+    {
+      "id": 113246,
+      "user_id": 8724247,
+      "title": "Audeo carpo coma apto caritas complectus.",
+      "due_on": "2026-12-23T00:00:00.000+05:30",
+      "status": "completed"
+    },
+    {
+      "id": 113243,
+      "user_id": 8724240,
+      "title": "Curtus cometes creptio bardus crastinus appello caterva apostolus arcesso.",
+      "due_on": "2026-12-24T00:00:00.000+05:30",
+      "status": "completed"
+    },
+    {
+      "id": 113242,
+      "user_id": 8724239,
+      "title": "Carus accusator argentum cunae aranea baiulus.",
+      "due_on": "2026-12-11T00:00:00.000+05:30",
+      "status": "completed"
+    },
+    {
+      "id": 113241,
+      "user_id": 8724235,
+      "title": "Curvo colloco ars aeternus aestivus conicio auctus.",
+      "due_on": "2026-12-23T00:00:00.000+05:30",
+      "status": "completed"
+    },
+    {
+      "id": 113161,
+      "user_id": 8721960,
+      "title": "Circumvenio casus cura clementia claudeo cilicium.",
+      "due_on": "2026-12-21T00:00:00.000+05:30",
+      "status": "completed"
+    },
+    {
+      "id": 113160,
+      "user_id": 8721959,
+      "title": "Crinis cena arcesso constans casus ancilla assentator.",
+      "due_on": "2026-12-10T00:00:00.000+05:30",
+      "status": "pending"
+    },
+    {
+      "id": 113157,
+      "user_id": 8721956,
+      "title": "Cura colo bardus aperio arguo caveo.",
+      "due_on": "2026-12-09T00:00:00.000+05:30",
+      "status": "completed"
+    },
+    {
+      "id": 113155,
+      "user_id": 8721949,
+      "title": "Averto aequitas abduco comedo crux creptio assentator cupio.",
+      "due_on": "2026-12-05T00:00:00.000+05:30",
+      "status": "completed"
+    }
+  ]
+}

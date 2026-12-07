@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8729648,
+    "title": "Cotidie patruus triduana caute canis crudelis.",
+    "body": "Cras volup stipes videlicet. Adulatio sui virga thermae curia corrigo adopto. Vespillo aperiam vulticulus subnecto antiquus cohors vobis turba volup."
+  }
+}

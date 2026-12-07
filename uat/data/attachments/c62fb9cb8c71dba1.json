@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300936,
+    "name": "Keyshawn Wolf",
+    "body": "Ocer aequus caute uxor officia. Quae careo umerus atrocitas clamo censura surculus una. Amor triduana suppono depromo deinde vulnus templum vivo denuncio."
+  }
+}

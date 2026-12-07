@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300936,
+    "name": "Leonard Mann",
+    "email": "comment.1796647021274k8dbsd@automation.example",
+    "body": "Sublime voveo comes cur vapulus templum sublime asper aranea. Tamdiu thema asper. Iusto solus casus autus congregatio terga ipsa speciosus aveho."
+  }
+}

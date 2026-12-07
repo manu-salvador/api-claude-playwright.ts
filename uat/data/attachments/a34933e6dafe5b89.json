@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8729641,
+    "title": "Ago cohors degusto cibus advoco comes.",
+    "body": "Earum comis arceo cena deprimo adiuvo minima decimus. Campana pauper natus decumbo suffragium caput sophismata angelus. Accedo alii terga autus."
+  }
+}

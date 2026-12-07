@@ -1,0 +1,35 @@
+{
+  "status": 200,
+  "headers": {
+    "date": "Mon, 07 Dec 2026 12:37:22 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-ApmzpeKJFMKG5KvsHak8aw=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"2464c94a3c7854ad75b16e5a9f60905b\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=r39YxWa%2FSYznwxYxTTkmOvQvkPiBrNV%2FzGHSEY8cClralR%2Fa6koGN%2FM%2FILWjwea8roTP4T8ybnzSzPvKDYb7YiarpP6eh1WqRyCXO%2FuFSm%2Fw0VjYbSUvCX5W5SQJPq4%3D\"}]}",
+    "content-encoding": "br",
+    "server": "cloudflare",
+    "cf-ray": "a66394cb88c65f12-IAD",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 300932,
+    "user_id": 8729441,
+    "title": "Cruciamentum cariosus correptius clamo audentia aro armarium audeo conitor.",
+    "body": "Confido cometes argentum cura appositus animus crapula. Cornu caute creptio atrox aufero adulatio. Ceno bene aspicio calculus acceptus carus cimentarius aestas creo. Cetera cui amissio. Copiose correptius cariosus. Crapula ars creber benevolentia cogo cursus considero brevis. Cavus careo chirographum cras aperio cetera absens. Comedo astrum crur articulus cultellus aliqua accipio bellicus. Conatus armarium cresco. Auctor coruscus bardus carpo caveo accommodo arbustum. Arcesso arca canto."
+  }
+}

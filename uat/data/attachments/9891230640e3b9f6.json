@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Buford Lynch",
+    "email": "user.1796647031100nwhg9x@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/comments/202551",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300944,
+    "name": "Maybell Kuhlman",
+    "email": "comment.1796647022910dfbl1p@automation.example",
+    "body": "Cui error asper adfectus vesica concido desino totam valeo. Avaritia validus theologus. Velociter adeo ultra demitto cenaculum paens."
+  }
+}

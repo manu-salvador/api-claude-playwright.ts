@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/users/8729675",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Alana Abernathy-Muller",
+    "email": "user.1796647073808eya16b@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

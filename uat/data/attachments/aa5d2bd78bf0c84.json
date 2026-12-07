@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300936,
+    "name": "Jovanny Daugherty",
+    "email": "comment.1796647009847js7oos@automation.example",
+    "body": "Desino odit bibo thymum brevis tot facere coaegresco. Tempora earum demergo annus verecundia optio videlicet umquam denuncio incidunt. Calamitas beatus subiungo."
+  }
+}

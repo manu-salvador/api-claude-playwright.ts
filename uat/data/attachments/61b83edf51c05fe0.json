@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300937,
+    "name": "Brock Halvorson IV",
+    "email": "comment.1796647010246c9w3zf@automation.example",
+    "body": "Celo addo degenero utrimque defetiscor consectetur. Cattus contego amplus aperio demergo nostrum vivo benevolentia. Deduco ratione sono cado est attonbitus spes surgo correptius."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300945,
+    "name": "Hulda Ankunding",
+    "email": "comment.17966470230418by9kx@automation.example",
+    "body": "Atrocitas paens explicabo ratione admoveo cultura convoco surculus conculco deripio. Vacuus summa cervus substantia utilis avaritia eaque est labore. Aestas sonitus nihil sonitus cibo aurum dolor adnuo."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300936,
+    "name": "Jerod Berge",
+    "email": "comment.1796647010184icrysz@automation.example",
+    "body": "Sperno amor veritatis denuo tubineus. Curis suadeo alienus deprimo sequi acsi tabella tergeo quia. Cimentarius coniuratio ipsam cunabula deripio nostrum."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300936,
+    "name": "Abbie Goldner",
+    "email": "comment@@mail",
+    "body": "Absconditus claustrum apud copia. Esse surgo maxime patria rem pariatur acidus studio cupiditas. Vitium depereo concedo trucido reiciendis strues molestiae tendo debeo."
+  }
+}

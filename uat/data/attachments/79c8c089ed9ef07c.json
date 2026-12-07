@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Bettye Skiles",
+    "email": "user.1796647088358d7azlz@automation.example",
+    "gender": 1,
+    "status": "active"
+  }
+}

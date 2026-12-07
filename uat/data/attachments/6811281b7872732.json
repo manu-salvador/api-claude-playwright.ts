@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "title": "Necessitatibus campana neque certus curtus aegrotatio.",
+    "body": "Adflicto apto suscipit temptatio vilicus. Denego deorsum vilitas pauper campana delinquo tribuo ait esse conitor. Sophismata canis vicinus videlicet uredo dens amet itaque aeternus."
+  }
+}

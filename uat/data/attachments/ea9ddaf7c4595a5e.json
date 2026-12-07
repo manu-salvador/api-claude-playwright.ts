@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300937,
+    "name": "Makenzie Graham",
+    "email": "comment.1796647026138ezcpwh@automation.example",
+    "body": ""
+  }
+}

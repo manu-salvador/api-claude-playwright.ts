@@ -1,0 +1,39 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Mon, 07 Dec 2026 12:36:48 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "302",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-CKOWXDZhHu/uNf6+jzJ8Ig=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"229a9c8e0a7c628f632babfe723ec1f3\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/comments/202539",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "297",
+    "x-ratelimit-reset": "0",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=hvFNFxXxtMfl0Wn4iaDJw3ZOrgNP52og4GEQJEZaPYSi71bETntQQU6Q0p8xVUrRzuAosQ2hIQOY%2B2Is1tgI2dJBN6UcB2UMhFNpf9%2FcSF6%2FJlwcP3cCDEsNqR9pnM0%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a66393f7fc320a11-IAD",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 202539,
+    "post_id": 300935,
+    "name": "Sonia Greenholt",
+    "email": "comment.1796647007994z7twim@automation.example",
+    "body": "Ea cunabula adduco nisi denego. Theologus subvenio textor deserunt fugiat cognatus trucido deorsum tergum. Mollitia creber coniuratio vorago concedo error adicio videlicet sumptus."
+  }
+}

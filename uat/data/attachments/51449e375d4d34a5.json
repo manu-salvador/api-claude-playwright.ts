@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8729656,
+    "title": "Sollicito conduco defungo vox ocer cinis.",
+    "body": "Colo vel odit alo id animadverto vis at sonitus demum. Vulariter ullam tibi corrigo tolero ultio clarus voluptatem. Aeneus ullam caput ulciscor despecto corona pectus absconditus vae."
+  }
+}

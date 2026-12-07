@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8729640,
+    "title": "Vehemens ciminatio accedo summa vicissitudo aqua.",
+    "body": "Decerno utique utilis patrocinor bibo amitto magni textor volva creo. Utilis vero adsidue aliquam turpis candidus decet. Tristis vobis spiritus ut."
+  }
+}

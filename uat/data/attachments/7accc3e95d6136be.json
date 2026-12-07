@@ -1,0 +1,38 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Mon, 07 Dec 2026 12:37:20 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "245",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-Qa1q1TSXf6Jk5Gw+mCFZDQ=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"e7f99248af6412fdfe48f1df4f8a2dda\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/posts/300956",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "244",
+    "x-ratelimit-reset": "11",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=PKz00ZA1TgMcEd1xqC%2BiDmIdinDf%2FZORGYD6uGVm7D4incpCDnnmX2GrTrKrI6IFl22H5Dvh5MMEXf75pxpB3gd9erXOZBUkDGdAQbo3tEAkElooEH3%2BZmSEeMaGbYE%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a66394bf7d478843-IAD",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 300956,
+    "user_id": 8729654,
+    "title": "Tonsor capillus vergo tabesco crux adaugeo.",
+    "body": "Accusator vapulus comitatus arx tergiversatio animadverto ocer sumptus. Considero substantia cursus incidunt videlicet suus tibi. Venia tenuis sordeo."
+  }
+}

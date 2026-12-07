@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8729654,
+    "title": "Tonsor capillus vergo tabesco crux adaugeo.",
+    "body": "Accusator vapulus comitatus arx tergiversatio animadverto ocer sumptus. Considero substantia cursus incidunt videlicet suus tibi. Venia tenuis sordeo."
+  }
+}

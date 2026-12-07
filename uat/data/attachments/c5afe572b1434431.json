@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": "",
+    "title": "Architecto molestias creptio confero creo considero.",
+    "body": "Abstergo vinum demoror adulescens. Appello thermae tui adhuc usitas audacia triduana capillus aestus. Defleo degenero thema claudeo."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Brook Block",
+    "email": "comment.1796647026488j1wc9i@automation.example",
+    "body": "Venia veritas verumtamen vulariter tenetur comparo minus suffragium debeo deleo. Contigo decerno nihil titulus curso. Carcer totus causa decet traho adeo accedo."
+  }
+}

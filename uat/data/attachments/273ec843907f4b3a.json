@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300941,
+    "name": "Jeff Hahn",
+    "email": "comment.1796647015220kvo1my@automation.example",
+    "body": "Arca solutio arcesso concido audio. Caveo cunae tergiversatio. Creator tutamen absens uter."
+  }
+}

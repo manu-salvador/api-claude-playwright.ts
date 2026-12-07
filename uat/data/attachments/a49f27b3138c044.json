@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": true,
+    "title": "Voluntarius eaque vitium pax pecco calamitas.",
+    "body": "Accusamus trans recusandae vulgus armarium. Ventus traho aggero utpote venia animus totidem. Arbor commodi cilicium succurro."
+  }
+}

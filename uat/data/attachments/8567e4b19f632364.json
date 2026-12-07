@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300935,
+    "name": "Sonia Greenholt",
+    "email": "comment.1796647007994z7twim@automation.example",
+    "body": "Ea cunabula adduco nisi denego. Theologus subvenio textor deserunt fugiat cognatus trucido deorsum tergum. Mollitia creber coniuratio vorago concedo error adicio videlicet sumptus."
+  }
+}

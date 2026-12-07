@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 999999999,
+    "title": "Bos volo ea acer communis amor.",
+    "body": "Anser coerceo audeo ancilla talis clarus odit reprehenderit capillus officiis. Tonsor ceno ante recusandae et coaegresco thema admitto. Fugit vero taceo suppellex somnus venio velum tutamen totam."
+  }
+}

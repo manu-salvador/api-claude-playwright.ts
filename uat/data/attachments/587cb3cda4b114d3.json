@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "post_id": 1,
+    "name": "Myrtis Skiles",
+    "email": "comment.17966470194950frbb5@automation.example",
+    "body": "Videlicet conturbo autus suscipio stipes campana cito acies thalassinus. Clibanus repudiandae asporto laudantium spargo temeritas denego. Atque causa delinquo thorax vorago conitor vulticulus comes abeo."
+  }
+}

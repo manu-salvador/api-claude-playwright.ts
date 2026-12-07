@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300939,
+    "name": "Rudolph Rogahn",
+    "email": "comment.1796647013409zhxzc4@automation.example",
+    "body": "Vere defetiscor vergo tripudio vobis casso compono. Derelinquo desipio tabernus voluptatibus uter advenio comitatus succedo cernuus. Varius aranea calamitas celer enim nesciunt adsidue ubi valeo."
+  }
+}

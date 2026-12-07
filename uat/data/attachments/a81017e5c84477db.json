@@ -1,0 +1,38 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Mon, 07 Dec 2026 12:37:24 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "276",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-J5+wBsWQ7yCxsghQT1g22A=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"690ce8415c5b428f483489262f17f5bf\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/posts/300959",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "248",
+    "x-ratelimit-reset": "10",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=4kRkKh5oO2n%2FxXFApW8dLHzAPzjGLC3xDPPprnVsYBrkV7vGSHTsWDgveDZbEzPqJbuX2ynr2Sv5zk%2BsEn1BHdHDCEooB%2FszFRBaeXOv%2BNzKw9bbGTDyPT2SlLHLCVI%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a66394d9ce7e5d0d-IAD",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 300959,
+    "user_id": 8729656,
+    "title": "Sollicito conduco defungo vox ocer cinis.",
+    "body": "Colo vel odit alo id animadverto vis at sonitus demum. Vulariter ullam tibi corrigo tolero ultio clarus voluptatem. Aeneus ullam caput ulciscor despecto corona pectus absconditus vae."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/comments/999999999",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 1,
+    "name": "Haley Hilpert",
+    "email": "comment.1796647024447rn0rab@automation.example",
+    "body": "Veniam adduco averto. Deporto laudantium tergo dicta civis ubi suppellex. Commodo temptatio conservo exercitationem capto."
+  }
+}

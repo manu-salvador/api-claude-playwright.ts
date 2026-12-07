@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8729646,
+    "title": "Tum tamquam cumque tenuis verecundia nihil.",
+    "body": "Aspernatur sustineo tantillus ducimus. Vis talis attonbitus. Comitatus attollo contego argentum amplus conatus villa."
+  }
+}

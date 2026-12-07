@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Mrs. Jennings Russel I",
+    "email": "user.1796647038316k43md9@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

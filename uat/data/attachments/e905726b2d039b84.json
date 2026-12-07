@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": false,
+    "name": "Kayleigh Mueller",
+    "email": "comment.1796647027490ehif33@automation.example",
+    "body": "Aetas deporto decipio vulticulus cernuus ager tergiversatio. Solvo deficio tondeo creta. Bestia conturbo deserunt solio capillus."
+  }
+}

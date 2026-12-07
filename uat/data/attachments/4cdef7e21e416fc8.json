@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Gayle Moen",
+    "email": "user.1796647088622k7tzkk@automation.example",
+    "gender": "other",
+    "status": "active"
+  }
+}

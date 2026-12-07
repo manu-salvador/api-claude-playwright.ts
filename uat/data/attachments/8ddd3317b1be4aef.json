@@ -1,0 +1,52 @@
+{
+  "status": 200,
+  "headers": {
+    "date": "Mon, 07 Dec 2026 12:36:46 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-TLRTlaeeJNSodtAeVTAU2w=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"cf46bd5c491d21b9dc6c445cf0b57ad5\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-links-current": "https://gorest.co.in/public/v2/comments?page=1",
+    "x-links-next": "https://gorest.co.in/public/v2/comments?page=2",
+    "x-links-previous": "",
+    "x-pagination-limit": "2",
+    "x-pagination-page": "1",
+    "x-pagination-pages": "1464",
+    "x-pagination-total": "2927",
+    "x-permitted-cross-domain-policies": "none",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=nW9JzOnZUlPHa9%2Bhlm97phrqOxlWu8GrZA57CkgF6EuxbPEE9SCxLB%2F3C%2F6yffTTcAea7XBzJXO%2FqjqbsULZ79L2ndSF8iYPfr3SgzpWWHIouiORW2WvahMw3%2FLBPBQ%3D\"}]}",
+    "content-encoding": "br",
+    "server": "cloudflare",
+    "cf-ray": "a66393ec08a81dfa-IAD",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": [
+    {
+      "id": 202536,
+      "post_id": 300932,
+      "name": "Vivaan Verma",
+      "email": "vivaan_verma_56001@menon.example",
+      "body": "Corrigo annus callide arma comptus aro caute clibanus. Cerno averto aperte cunabula claudeo adfectus abeo. Auxilium barba atavus aestas beneficium alter. Cogito capto congregatio capio cunae argentum crinis."
+    },
+    {
+      "id": 202535,
+      "post_id": 300930,
+      "name": "Anand Kulkarni",
+      "email": "anand_kulkarni_67795@gupta.example",
+      "body": "Avaritia clibanus cena ciminatio cras armarium antepono angelus."
+    }
+  ]
+}

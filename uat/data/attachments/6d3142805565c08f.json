@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300936,
+    "name": "",
+    "email": "comment.17966470257147rv8gg@automation.example",
+    "body": "Ustilo sublime nihil civis neque. Vomer solus adopto ab antiquus aliquid vilis. Laudantium aegre ubi."
+  }
+}

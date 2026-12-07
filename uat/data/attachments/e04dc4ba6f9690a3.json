@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8729631,
+    "title": "Hic corrumpo virgo cibo angustus talio.",
+    "body": "Tabesco deleniti sonitus. Quos demoror caelestis. Brevis clementia cicuta vulpes vere amplus."
+  }
+}

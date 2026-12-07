@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Garrison Welch",
+    "email": "user.17966470164972b9kx6@automation.example",
+    "gender": "male",
+    "status": "active"
+  }
+}

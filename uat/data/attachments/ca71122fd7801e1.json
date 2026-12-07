@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": "abc",
+    "name": "Houston Zieme",
+    "email": "comment.1796647027404zkxng2@automation.example",
+    "body": "Venustas certus corona vigor titulus quia suppellex. Sponte deduco defleo damnatio urbanus vis una constans. Nihil cunctatio doloremque."
+  }
+}

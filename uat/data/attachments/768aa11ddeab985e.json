@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8729650,
+    "title": "Suggero infit laborum commodi cimentarius aequus.",
+    "body": "Textilis succurro asper amor. Administratio vorax sordeo vos atqui. Aegrus officiis consectetur caelestis bos colo cultellus somniculosus cultellus pax."
+  }
+}

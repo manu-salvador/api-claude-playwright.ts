@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300938,
+    "name": "Margret Shields",
+    "email": "comment.1796647012523pkjnvc@automation.example",
+    "body": "Apto benevolentia uterque rerum. Vigor vitium vere. Commemoro sumo utrimque assentator doloribus sumo."
+  }
+}

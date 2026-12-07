@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8729657,
+    "title": "Stabilis perferendis ulciscor velum toties suffoco.",
+    "body": "Valeo caries consectetur. Sortitus amitto creator thesis vorago sodalitas. Suffoco claustrum terreo cicuta tibi."
+  }
+}

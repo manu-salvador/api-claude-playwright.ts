@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300937,
+    "name": "Jeremie Upton",
+    "email": "",
+    "body": "Libero vinco vetus animus carbo. Pauci aro sui appello tergiversatio tabgo theologus. Apostolus alienus statua cribro aspernatur vulnero."
+  }
+}

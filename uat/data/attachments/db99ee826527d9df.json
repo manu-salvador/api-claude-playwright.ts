@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300937,
+    "email": "comment.1796647026752gadvbi@automation.example",
+    "body": "Carus sursum vox custodia. Venia spargo crudelis. Suppellex sui terra uredo volup crur adsuesco."
+  }
+}

@@ -1,0 +1,1 @@
+curl -X POST "https://gorest.co.in/public/v2/comments" -H "Accept: application/json" -H "Content-Type: application/json" -H "Authorization: ***" --data "{\"post_id\":300936,\"name\":\"Keyshawn Wolf\",\"body\":\"Ocer aequus caute uxor officia. Quae careo umerus atrocitas clamo censura surculus una. Amor triduana suppono depromo deinde vulnus templum vivo denuncio.\"}"

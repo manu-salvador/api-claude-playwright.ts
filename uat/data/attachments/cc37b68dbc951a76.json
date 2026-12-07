@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8729636,
+    "title": "Reiciendis venio cui tamisium tollo conventus.",
+    "body": "Amitto suppono crudelis. Deduco cursus ultra aeneus usitas defessus. Vulpes tactus tollo cena varietas."
+  }
+}

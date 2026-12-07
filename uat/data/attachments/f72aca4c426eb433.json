@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/comments/202547",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300941,
+    "name": "Newell Fritsch",
+    "email": "comment.1796647015516toiueo@automation.example",
+    "body": "Conicio titulus a cattus. Ultio culpa tempora vomica corona vesper clam sonitus ipsum auditor. Voluptatum carpo vitae deficio ventito quaerat quam taceo trans commodo."
+  }
+}

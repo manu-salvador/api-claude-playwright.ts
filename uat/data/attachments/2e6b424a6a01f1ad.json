@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8729633,
+    "title": "",
+    "body": "Adfectus aggredior vulpes. Demergo alioqui tricesimus impedit video ambulo dolor surgo agnitio. Admiratio adeo vallum adfero caterva vitium nemo."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Lynda Lang",
+    "email": "user.1796647056745ima1j6@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

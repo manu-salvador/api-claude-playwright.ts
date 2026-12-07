@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Newell Streich",
+    "email": "user.1796647022430s47nli@automation.example",
+    "gender": "male",
+    "status": "inactive"
+  }
+}

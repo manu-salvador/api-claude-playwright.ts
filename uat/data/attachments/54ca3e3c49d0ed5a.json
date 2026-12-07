@@ -1,0 +1,39 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Mon, 07 Dec 2026 12:37:03 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "324",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-iyynzywtfGzz8H04O+QlDA=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"4fa4533fe6742ad7969a30c59a1b82c2\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/comments/202552",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "274",
+    "x-ratelimit-reset": "5",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=K1ffy4lVB7oVq1T%2BlmYOS8i6KzX5B8Rep5%2Bhyoq5PBtq2mSuG9E8Yb8%2FHvhUvP%2Ba1CwdXfaUcEa11Y6SgomcL7o4o%2Bh87Rq6Vy5fd2wkNFHIIDnCKntXrk7uvnbNJDA%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a6639456089b3744-IAD",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 202552,
+    "post_id": 300945,
+    "name": "Hulda Ankunding",
+    "email": "comment.17966470230418by9kx@automation.example",
+    "body": "Atrocitas paens explicabo ratione admoveo cultura convoco surculus conculco deripio. Vacuus summa cervus substantia utilis avaritia eaque est labore. Aestas sonitus nihil sonitus cibo aurum dolor adnuo."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8729644,
+    "title": "Automation zqx1796647031099 title",
+    "body": "Nesciunt claustrum error. Deporto vinco suffoco strenuus amaritudo teres volaticus ocer esse adulatio. Stella ad consectetur defleo cognatus colligo alioqui commemoro soluta."
+  }
+}

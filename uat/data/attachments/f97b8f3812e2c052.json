@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 1,
+    "name": "Riley Cremin",
+    "email": "comment.1796647020572cgqmsg@automation.example",
+    "body": "Arbitro impedit voluptatum contabesco porro cupiditate. Voluptate quasi vulnero adopto tutis absorbeo tersus convoco voluntarius delicate. Comminor demergo averto."
+  }
+}

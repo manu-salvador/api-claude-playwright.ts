@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Jensen Jaskolski",
+    "email": "user.1796647032620grbiiv@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}
