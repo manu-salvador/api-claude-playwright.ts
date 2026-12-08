@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 999999999,
+    "name": "Mr. Ezekiel Botsford",
+    "email": "comment.1796738097365jtmutb@automation.example",
+    "body": "Thymum terminatio aestus. Occaecati caries vulariter arcus atrox thymbra stillicidium denuo aedificium. Tantillus concedo solitudo tametsi virga adflicto accusamus vis."
+  }
+}

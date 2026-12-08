@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300976,
+    "name": "Maymie Jaskolski Jr.",
+    "email": "comment.1796738080150emj0o3@automation.example",
+    "body": "Error subnecto textilis cometes aptus celo xiphias aeger. Terebro turba villa suscipio. Attonbitus volo celebrer cupiditas beatus."
+  }
+}

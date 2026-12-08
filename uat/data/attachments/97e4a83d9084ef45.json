@@ -1,0 +1,73 @@
+{
+  "status": 200,
+  "headers": {
+    "date": "Tue, 08 Dec 2026 13:56:07 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-oP+dfc7RrbMwXhEtaMiEBA=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"540f4dff80f63b8a5ee6d4ae4fc3a785\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-links-current": "https://gorest.co.in/public/v2/users?page=1",
+    "x-links-next": "https://gorest.co.in/public/v2/users?page=2",
+    "x-links-previous": "",
+    "x-pagination-limit": "5",
+    "x-pagination-page": "1",
+    "x-pagination-pages": "595",
+    "x-pagination-total": "2971",
+    "x-permitted-cross-domain-policies": "none",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=vVvoCF0bxj3YbEIZjOqb79ABJhRvk%2FEhm2HnHvnDW3o4s6wTzvygQmwO%2Fp1Ip2evOGgUoZa7Bcthp%2FJLwyIYpbB4p67HNq7f0f1Ew5mKkdKYlJpSupw8ChADtcs%2Fdaw%3D\"}]}",
+    "content-encoding": "br",
+    "server": "cloudflare",
+    "cf-ray": "a66c45868be6583c-PDX",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": [
+    {
+      "id": 8721955,
+      "name": "Suresh Agarwal",
+      "email": "suresh_agarwal_51245@sharma.example",
+      "gender": "male",
+      "status": "active"
+    },
+    {
+      "id": 8721953,
+      "name": "Vihaan Kumar",
+      "email": "vihaan_kumar_63932@rao.example",
+      "gender": "male",
+      "status": "active"
+    },
+    {
+      "id": 8721952,
+      "name": "Diya Reddy",
+      "email": "diya_reddy_32460@agarwal.example",
+      "gender": "female",
+      "status": "inactive"
+    },
+    {
+      "id": 8721951,
+      "name": "Rahul Das",
+      "email": "rahul_das_88933@singh.example",
+      "gender": "male",
+      "status": "active"
+    },
+    {
+      "id": 8721949,
+      "name": "Uma Agarwal",
+      "email": "uma_agarwal_62239@iyer.example",
+      "gender": "female",
+      "status": "active"
+    }
+  ]
+}

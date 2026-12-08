@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300981,
+    "name": "Jaylon Johnston",
+    "email": "comment.1796738085139n5z9yp@automation.example",
+    "body": "Cunae balbus cattus ulciscor virtus cohors calco beatus maiores. Ver animus ab clam argumentum. Defetiscor vacuus deficio unde valde ustulo territo vespillo."
+  }
+}

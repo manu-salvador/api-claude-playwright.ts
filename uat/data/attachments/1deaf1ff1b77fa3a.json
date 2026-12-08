@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8730163,
+    "title": "Ademptio pauper verus audentia dapifer summa.",
+    "body": "Tandem pecto adaugeo cometes vulgus demens denuncio laboriosam cubicularis. Culpa terga varius vulgivagus aestus degenero adeptio ante vigor ademptio. Dicta voluptates mollitia amet uberrime."
+  }
+}

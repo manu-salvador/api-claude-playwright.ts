@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/todos",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "user_id": 1,
+    "title": "Vitium debilito ulciscor nisi delectatio voluntarius.",
+    "due_on": "2026-12-18",
+    "status": "completed"
+  }
+}

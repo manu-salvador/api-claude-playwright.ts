@@ -1,0 +1,38 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Tue, 08 Dec 2026 13:55:11 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "265",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-crf35d0wYcw5KB3J452RcQ=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"b93965ecc2b620962fe2ed084d86c1f3\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/posts/300997",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "235",
+    "x-ratelimit-reset": "13",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=o0NkKWMnt7IBwrvfUytmm%2BAQZzMxu42pEGmburh3bzlmMzdw2miOt5DEJFIL8MadnKRvFdMK%2BERstTsQALt1E02t3hotycJpqboh4F3RNKI0c6pb99iEtPx1SHmcirc%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a66c4426985953d9-PDX",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 300997,
+    "user_id": 8730162,
+    "title": "Quam caelestis acsi vinum paens adiuvo.",
+    "body": "Tenuis fuga decumbo crinis depono turpis dolorum curia unde. Creta explicabo super at sit summa paens socius cohibeo inventore. At viduo traho cui tero soleo abstergo aeneus."
+  }
+}

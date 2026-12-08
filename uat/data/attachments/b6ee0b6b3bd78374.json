@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "post_id": 1,
+    "name": "Brigitte Nikolaus",
+    "email": "comment.17967380895612tsetn@automation.example",
+    "body": "Cena cras deporto absorbeo cotidie suppono sapiente voro. Comminor pauci repudiandae cubitum stabilis voluptatem textilis cupiditate corrumpo. Depopulo conor ventito crebro volup vesper repudiandae sustineo nemo adipiscor."
+  }
+}

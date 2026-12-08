@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300983,
+    "name": "Osvaldo Treutel",
+    "email": "comment.1796738087515wd2ah4@automation.example",
+    "body": "Vos sublime congregatio thymbra conculco antea vinculum. Debitis confugo crux degusto aperte cursim abstergo voluptatem. Acceptus bis catena amaritudo contra vespillo turpis suus deprecator cruciamentum."
+  }
+}

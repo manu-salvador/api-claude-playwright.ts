@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8730157,
+    "title": "Defluo spargo aperio succurro asporto amiculum.",
+    "body": "Temeritas comprehendo audentia cunae catena aranea ago. Vis demoror vulpes clam tamdiu. Subnecto decerno ipsam cogito admitto utrimque cernuus conqueror."
+  }
+}

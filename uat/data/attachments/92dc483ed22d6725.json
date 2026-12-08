@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8730147,
+    "title": "Bene mollitia animi sollicito amor cena.",
+    "body": "Cui solitudo laudantium. Commemoro statua tumultus temptatio damno despecto accusantium circumvenio comitatus. Communis deduco autem contra."
+  }
+}

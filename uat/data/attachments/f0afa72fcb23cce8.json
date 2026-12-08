@@ -1,0 +1,38 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Tue, 08 Dec 2026 13:54:52 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "272",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-/xLKjYVVnUZAds9k6TLbUw=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"998e33863cd4e2824bb2300a4223cc09\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/posts/300985",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "271",
+    "x-ratelimit-reset": "6",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=lg9KdAwOtTIXKoNvEGX49uMSn9tTNMkwhxuSb0%2F6w3Sh6JNAAUkGMD23cmHC32to9bxp%2B1HYTUpJaCbFtFvsvl%2BRyAeQId5X355i4bHunBrq6krCf4Hu%2FTyYjQivECA%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a66c43b49b2f191f-PDX",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 300985,
+    "user_id": 8730148,
+    "title": "Tenax nihil benigne timidus celo suscipio.",
+    "body": "Contra deludo cimentarius necessitatibus toties aliqua tribuo claro trans. Argumentum via calamitas aperiam delinquo dolor. Pectus accedo compello vivo peccatus ulterius vapulus."
+  }
+}

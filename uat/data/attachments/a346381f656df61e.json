@@ -1,0 +1,108 @@
+{
+  "status": 200,
+  "headers": {
+    "date": "Tue, 08 Dec 2026 13:54:58 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-/KRjK42H/92l6QuGohMGOQ=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"0a91690668aa895e385055af8dc6b5f6\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-links-current": "https://gorest.co.in/public/v2/comments?page=1",
+    "x-links-next": "https://gorest.co.in/public/v2/comments?page=2",
+    "x-links-previous": "",
+    "x-pagination-limit": "10",
+    "x-pagination-page": "1",
+    "x-pagination-pages": "292",
+    "x-pagination-total": "2919",
+    "x-permitted-cross-domain-policies": "none",
+    "x-xss-protection": "0",
+    "cf-cache-status": "DYNAMIC",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=oK6cJ82X3LlJDydGEon3oybqxNmfBGLy5Nu1fOxfC76CgiEpz3KYCxgAQfPmtoJ7%2BW8ho9uTzTjdEk9liujgr8ie3t5d%2FKSayYsRUWWHJX4K5mSFtq9k6lWEZLppC%2Bc%3D\"}]}",
+    "content-encoding": "br",
+    "server": "cloudflare",
+    "cf-ray": "a66c43dbbf73b876-PDX",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": [
+    {
+      "id": 202535,
+      "post_id": 300930,
+      "name": "Anand Kulkarni",
+      "email": "anand_kulkarni_67795@gupta.example",
+      "body": "Avaritia clibanus cena ciminatio cras armarium antepono angelus."
+    },
+    {
+      "id": 202534,
+      "post_id": 300930,
+      "name": "Ishita Desai",
+      "email": "ishita_desai_38727@kulkarni.example",
+      "body": "Bellicus cupio confido cresco coruscus careo aliqua benigne. Arx commemoro conspergo ara circumvenio adsidue cuius colligo coniuratio. Commemoro corrigo cibus ab aequus aurum ab. Creta astrum adiuvo congregatio aranea arbitro aveho."
+    },
+    {
+      "id": 202325,
+      "post_id": 300629,
+      "name": "Uma Sharma",
+      "email": "uma_sharma_63180@das.example",
+      "body": "Accommodo cito absum benevolentia clamo amissio. Approbo autus balbus armarium aufero coniuratio canonicus caritas chirographum."
+    },
+    {
+      "id": 202324,
+      "post_id": 300628,
+      "name": "Vihaan Banerjee",
+      "email": "vihaan_banerjee_3826@iyer.example",
+      "body": "Cauda colo copiose cubo argentum. Commodo censura asporto audacia abduco adaugeo ager adeo aspicio. Arbustum aer carcer auditor compono audentia clamo. Cuppedia absens bellum crinis."
+    },
+    {
+      "id": 202323,
+      "post_id": 300628,
+      "name": "Radha Sharma",
+      "email": "radha_sharma_23918@nair.example",
+      "body": "Aliqua autem clam cuppedia callide corona cenaculum cui curo. Communis comprehendo antiquus calculus confero absens chirographum cometes arma. Comparo creptio coaegresco calcar."
+    },
+    {
+      "id": 202322,
+      "post_id": 300625,
+      "name": "Arjun Mishra",
+      "email": "arjun_mishra_44518@reddy.example",
+      "body": "Animi artificiose charisma appello censura atrox civitas ascit. Crur censura arguo astrum beatus aut copiose."
+    },
+    {
+      "id": 202321,
+      "post_id": 300625,
+      "name": "Tara Chopra",
+      "email": "tara_chopra_45981@verma.example",
+      "body": "Casso cur alter aer aeternus curvus capitulus. Cognomen auditor cuppedia atrox argentum coniuratio amplitudo cohaero acies. Apud coaegresco cimentarius admoneo. Curia comedo aestus cohaero colo curatio."
+    },
+    {
+      "id": 202319,
+      "post_id": 300622,
+      "name": "Dhruv Verma",
+      "email": "dhruv_verma_70923@agarwal.example",
+      "body": "Colligo admiratio bibo claustrum bis. Antea approbo ab. Acceptus animus crux corpus aveho. Aureus acies certus claudeo atqui cilicium capitulus."
+    },
+    {
+      "id": 202318,
+      "post_id": 300621,
+      "name": "Aadhya Bose",
+      "email": "aadhya_bose_28095@kumar.example",
+      "body": "Cubicularis cornu calamitas conspergo cuppedia averto custodia curto coma. Cubicularis arcus confugo articulus. Armarium audeo creo aperio antiquus cur conforto constans. Cotidie carus audio contigo cogo."
+    },
+    {
+      "id": 202317,
+      "post_id": 300620,
+      "name": "Lakshmi Banerjee",
+      "email": "lakshmi_banerjee_12504@menon.example",
+      "body": "Ars claudeo caput."
+    }
+  ]
+}

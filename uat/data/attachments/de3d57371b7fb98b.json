@@ -1,0 +1,38 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Tue, 08 Dec 2026 13:54:47 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "232",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-gwOfGO63KPX/0Rl4JopQ9w=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"66d01324fbe5171a9b19fab86e2b5a1b\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/posts/300983",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "267",
+    "x-ratelimit-reset": "6",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=J0s6D%2BG9%2BgRXrsYtx1HgYdHj2iTJawljDvX4YRtwcnriUhqA6BaNwMrADIqBfMemCc2Wpi%2Fn7lzLH0mWPh9zA0NghmsLe9qwVyvx6mD1FpntmCTuqYO2BqaqTS07Ctg%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a66c4394cef8b8d6-PDX",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 300983,
+    "user_id": 8730147,
+    "title": "Bene mollitia animi sollicito amor cena.",
+    "body": "Cui solitudo laudantium. Commemoro statua tumultus temptatio damno despecto accusantium circumvenio comitatus. Communis deduco autem contra."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300980,
+    "name": "Ariel Ruecker-Howe",
+    "email": "comment.1796738085142w7ke2r@automation.example",
+    "body": "Crinis arx allatus super aureus voluptatum. Accommodo tamen earum hic alias. Decretum ago necessitatibus."
+  }
+}

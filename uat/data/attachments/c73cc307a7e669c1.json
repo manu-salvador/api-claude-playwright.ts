@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/todos/113372",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8730174,
+    "title": "Aeternus venustas aeneus casus velit amoveo.",
+    "due_on": "2026-12-18",
+    "status": "completed"
+  }
+}

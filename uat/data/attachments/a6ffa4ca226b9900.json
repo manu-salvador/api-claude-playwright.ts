@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300977,
+    "name": "",
+    "email": "comment.179673809521149n5zo@automation.example",
+    "body": "Creta cognatus vester. Denuncio vulgaris id. Totidem vix caste coadunatio usitas virtus depraedor qui caecus."
+  }
+}

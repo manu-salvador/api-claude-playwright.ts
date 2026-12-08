@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8730158,
+    "title": "Condico alveus statua non alioqui argentum.",
+    "body": "Soluta vobis laudantium appello pecus summa. Aliquam nisi quia una. Solvo sophismata saepe clamo celo solio tantillus vereor arguo."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8730143,
+    "title": "Debilito perspiciatis suus adsum sperno crux.",
+    "body": "Aurum uxor varietas supellex velociter recusandae. Argentum undique una alius summisse angelus celebrer. Thesaurus careo sufficio appello autem trucido."
+  }
+}

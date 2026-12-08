@@ -1,0 +1,1 @@
+curl -X POST "https://gorest.co.in/public/v2/posts" -H "Accept: application/json" -H "Content-Type: application/json" -H "Authorization: ***" --data "{\"title\":\"Cultellus itaque vulgivagus cultellus summisse acerbitas.\",\"body\":\"Spoliatio aedificium capitulus tener denuncio nisi cariosus nobis vulticulus toties. Coadunatio constans ipsa. Cubicularis aliqua spero cernuus.\"}"

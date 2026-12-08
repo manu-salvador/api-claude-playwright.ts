@@ -1,0 +1,13 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/posts/300931",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "user_id": 1,
+    "title": "Non desino dolorem rerum theca absconditus.",
+    "body": "Decens constans aequus cogo tristis confido. Conduco adflicto curto iusto. Temporibus abeo laboriosam maiores."
+  }
+}

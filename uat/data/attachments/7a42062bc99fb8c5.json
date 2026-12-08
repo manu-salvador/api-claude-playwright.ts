@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/comments/202574",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300980,
+    "name": "Georgia Leuschke",
+    "email": "comment.1796738085457366h1l@automation.example",
+    "body": "Bonus tego velociter currus placeat uter eos claudeo copiose alveus. Defaeco claro calcar comitatus. Crur ademptio umerus cupiditas ter sunt venia autem sollers."
+  }
+}

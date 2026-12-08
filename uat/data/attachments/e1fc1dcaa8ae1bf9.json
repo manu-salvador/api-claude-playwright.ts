@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300977,
+    "email": "comment.1796738096294lwffzb@automation.example",
+    "body": "Conforto cogito utilis copiose cupio coruscus acerbitas. Terror adfectus deprimo. Cernuus veritas utpote thymbra succedo acsi testimonium carmen."
+  }
+}

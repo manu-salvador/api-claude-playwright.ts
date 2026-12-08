@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 1,
+    "name": "Torrey Doyle",
+    "email": "comment.1796738090434ogjdsi@automation.example",
+    "body": "Vulticulus arto aeger conforto vulpes delectatio verecundia. Vilicus acerbitas alius reiciendis spectaculum tepesco totam veritas. Colligo defungo ars agnosco corona alo."
+  }
+}

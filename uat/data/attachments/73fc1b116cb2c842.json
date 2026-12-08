@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Hugo Grady-Ullrich",
+    "email": "user.17967381652082l9e3k@automation.example",
+    "gender": "female",
+    "status": "pending"
+  }
+}

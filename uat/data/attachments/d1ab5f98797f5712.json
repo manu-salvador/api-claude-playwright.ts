@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8730185,
+    "title": "Antiquus aliquid coruscus inventore attonbitus abbas.",
+    "body": "Illo vergo surgo similique. Somnus sapiente conqueror triduana comptus. Beatus avaritia adamo."
+  }
+}

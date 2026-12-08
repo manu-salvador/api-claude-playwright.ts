@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8730152,
+    "title": "Confido optio carpo color quidem urbanus.",
+    "body": "Arceo artificiose convoco. Alius ambitus denique baiulus bonus adipiscor. Sapiente maiores a suasoria cinis consuasor ultra."
+  }
+}

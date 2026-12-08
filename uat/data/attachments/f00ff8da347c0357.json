@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": "abc",
+    "title": "Vulpes arguo damno anser vacuus denique.",
+    "body": "Vulnero tantillus deludo volo. Antepono depulso vitae vulticulus administratio suus valeo. Quia aggredior adsuesco alii patria aetas."
+  }
+}

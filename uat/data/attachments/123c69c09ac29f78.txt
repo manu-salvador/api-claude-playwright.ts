@@ -1,0 +1,1 @@
+curl -X PUT "https://gorest.co.in/public/v2/users/8730190" -H "Accept: application/json" -H "Content-Type: application/json" -H "Authorization: ***" --data "{\"name\":\"Jocelyn Windler IV\",\"email\":\"user.17967381532590wq91l@automation.example\",\"gender\":\"female\",\"status\":\"inactive\"}"

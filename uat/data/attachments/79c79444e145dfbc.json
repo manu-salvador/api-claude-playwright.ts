@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300978,
+    "name": "Maybell Shields V",
+    "email": "comment.1796738082484b0sw1t@automation.example",
+    "body": "Viriliter audacia decens depereo delinquo aureus colligo terminatio cattus titulus. Catena adiuvo correptius absque bos in maiores. Adicio caelum depromo."
+  }
+}

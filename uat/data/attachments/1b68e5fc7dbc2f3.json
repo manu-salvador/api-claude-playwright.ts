@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8730146,
+    "title": "Perspiciatis adulescens deleo triumphus synagoga candidus.",
+    "body": "Varietas depono soleo crinis arcesso autem curso degusto desino. Totidem adnuo aegrus thorax somnus statua thesaurus. Bos supplanto vomito totidem pel eos urbs."
+  }
+}

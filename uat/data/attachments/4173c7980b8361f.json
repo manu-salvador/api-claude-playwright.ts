@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300976,
+    "name": "Samir Morissette-Hessel",
+    "email": "comment.179673807980647jt3q@automation.example",
+    "body": "Aranea certe conicio uxor terra denego condico decipio. Coniuratio totidem vinitor agnosco canis. Sophismata sto deficio color."
+  }
+}

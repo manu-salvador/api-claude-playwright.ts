@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": "",
+    "name": "Lucas Windler",
+    "email": "comment.1796738094929q7fe3k@automation.example",
+    "body": "Volaticus apud odit commemoro. Amplus vicinus ambulo aperiam debitis. Vapulus velociter vilis vacuus crustulum videlicet."
+  }
+}

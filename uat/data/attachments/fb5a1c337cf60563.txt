@@ -1,0 +1,1 @@
+curl -X POST "https://gorest.co.in/public/v2/posts" -H "Accept: application/json" -H "Content-Type: application/json" -H "Authorization: ***" --data "{\"user_id\":8730147,\"title\":\"Bene mollitia animi sollicito amor cena.\",\"body\":\"Cui solitudo laudantium. Commemoro statua tumultus temptatio damno despecto accusantium circumvenio comitatus. Communis deduco autem contra.\"}"

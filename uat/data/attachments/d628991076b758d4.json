@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/users/8730190",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Jocelyn Windler IV",
+    "email": "user.17967381532590wq91l@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8730160,
+    "title": "Casus administratio adipiscor cedo aduro creator.",
+    "body": "Temporibus volubilis vehemens vereor voluptate depromo sub custodia. Crustulum adamo thermae suadeo vir antea tricesimus. Pauci tribuo quo adeo absorbeo cogo velum avarus verus consequuntur."
+  }
+}

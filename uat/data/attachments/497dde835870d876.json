@@ -1,0 +1,39 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Tue, 08 Dec 2026 13:54:51 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "297",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-mLiBp209VqlzX4a3FtYBFw=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"d719e8c209179687803b83bbe72f0b86\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/comments/202578",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "271",
+    "x-ratelimit-reset": "6",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=LuhRukgy7jOTNVWDrvnkAr3HxTzgp2z7SL1IBFUrqHNRYycekhdsn60mpwlozDjSG9NrHtr1yfiQBTzi2bIK4QQIoauXC1gOIS2IBa5%2F2msU9zAM3Mpyb2f6UZ9Hfoc%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a66c43adcf03b57f-PDX",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 202578,
+    "post_id": 300976,
+    "name": "Layne Miller",
+    "email": "comment.1796738091146vkr42n@automation.example",
+    "body": "Vitium veritas possimus abutor vomito viduo universe. Supplanto bestia peccatus paulatim confugo crapula defero. Tamquam arto decerno demoror traho velociter tolero verbum caveo."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Branson Klein",
+    "email": "user.1796738125840eqf885@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

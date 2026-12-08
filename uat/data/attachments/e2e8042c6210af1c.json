@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300975,
+    "name": "Nyah Marquardt",
+    "email": "comment.17967380780981lx9fz@automation.example",
+    "body": "Creptio perspiciatis summopere usitas uberrime error concido nulla delectus. Tempore ut uberrime. Subnecto patrocinor spiculum cenaculum cervus."
+  }
+}

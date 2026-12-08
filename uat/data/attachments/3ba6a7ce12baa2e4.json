@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Mr. Jerrold Mills",
+    "email": "user.17967381645320ea8n8@automation.example",
+    "gender": "other",
+    "status": "active"
+  }
+}

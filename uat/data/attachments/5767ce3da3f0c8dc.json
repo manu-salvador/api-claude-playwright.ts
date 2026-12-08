@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Selmer Dare",
+    "email": "user.1796738110025d4duet@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

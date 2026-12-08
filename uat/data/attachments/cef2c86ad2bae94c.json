@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Judah Rohan-Effertz",
+    "email": "user.1796738081544a2812f@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

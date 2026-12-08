@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8730159,
+    "title": "Vir comedo numquam tergeo tunc vapulus.",
+    "body": "Acies creber cubo venustas. Deludo dolor autem tamisium vinco accedo ubi angustus celer brevis. Vobis amor aegrotatio quasi."
+  }
+}

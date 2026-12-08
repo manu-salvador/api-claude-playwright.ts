@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/comments/999999999",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 1,
+    "name": "Malika Feil",
+    "email": "comment.1796738094174nojlx4@automation.example",
+    "body": "Cimentarius tolero absum canto animadverto advoco. Desolo sursum arma absque corrigo desolo aegrotatio. Curia praesentium cursim aeger tutamen."
+  }
+}

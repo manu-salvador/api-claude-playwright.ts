@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300974,
+    "name": "Gustavo Hamill",
+    "email": "comment.17967380772542xibge@automation.example",
+    "body": "Acceptus explicabo solus adipiscor arceo tristis voluptatum. Sint aufero sodalitas vitium summa assumenda velociter. Tendo vorago sint."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Gloria O'Reilly",
+    "email": "user.1796738163448j7z5js@automation.example",
+    "gender": "female",
+    "status": "inactive",
+    "nickname": "ignored"
+  }
+}

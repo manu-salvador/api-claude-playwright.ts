@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/comments/202579",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300984,
+    "name": "Lynda Kulas",
+    "email": "comment.1796738092907qbf5qt@automation.example",
+    "body": "Venia cinis vicissitudo communis demo vorax. Canto adopto velociter minima patior. Repellat asperiores caveo cilicium."
+  }
+}

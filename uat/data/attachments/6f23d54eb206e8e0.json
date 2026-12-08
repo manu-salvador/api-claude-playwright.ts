@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300976,
+    "name": "Oren Kirlin",
+    "body": "Tot coruscus commemoro aro damno torqueo delibero. Utrimque alveus conduco terminatio temeritas copiose ara depono modi. Catena fugiat tristis centum auctor in angulus adeptio anser."
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "status": 200,
+  "headers": {
+    "date": "Tue, 08 Dec 2026 13:54:40 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-RkoNaZKJ0O8fR/o0b90RTQ=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"933055bae283b12f0d3409ada1373b52\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-links-current": "https://gorest.co.in/public/v2/comments?page=1",
+    "x-links-next": "",
+    "x-links-previous": "",
+    "x-pagination-limit": "10",
+    "x-pagination-page": "1",
+    "x-pagination-pages": "1",
+    "x-pagination-total": "2",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "288",
+    "x-ratelimit-reset": "2",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=XPMaJbzKt8NODEsqofN%2FYgPkpK3vtMzcVTsI3cJETqvNlAugBXRBh4R9XMO224HWiT0gVIk4gdKFLwtmP0Tys%2BbW9G1djcveYdy3UCREwwxia9nqpdyax9iklTEgqTI%3D\"}]}",
+    "content-encoding": "br",
+    "server": "cloudflare",
+    "cf-ray": "a66c436b0ccbef10-PDX",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": [
+    {
+      "id": 202569,
+      "post_id": 300976,
+      "name": "Maymie Jaskolski Jr.",
+      "email": "comment.1796738080150emj0o3@automation.example",
+      "body": "Error subnecto textilis cometes aptus celo xiphias aeger. Terebro turba villa suscipio. Attonbitus volo celebrer cupiditas beatus."
+    },
+    {
+      "id": 202568,
+      "post_id": 300976,
+      "name": "Samir Morissette-Hessel",
+      "email": "comment.179673807980647jt3q@automation.example",
+      "body": "Aranea certe conicio uxor terra denego condico decipio. Coniuratio totidem vinitor agnosco canis. Sophismata sto deficio color."
+    }
+  ]
+}

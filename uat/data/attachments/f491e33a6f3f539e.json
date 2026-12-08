@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/users/8730194",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Blair Schroeder III",
+    "email": "user.1796738158644ewjy2s@automation.example",
+    "gender": "male",
+    "status": "active"
+  }
+}

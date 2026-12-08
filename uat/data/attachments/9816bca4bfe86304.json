@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300976,
+    "name": "Layne Miller",
+    "email": "comment.1796738091146vkr42n@automation.example",
+    "body": "Vitium veritas possimus abutor vomito viduo universe. Supplanto bestia peccatus paulatim confugo crapula defero. Tamquam arto decerno demoror traho velociter tolero verbum caveo."
+  }
+}

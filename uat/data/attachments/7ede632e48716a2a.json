@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300985,
+    "name": "Rebeka Senger",
+    "email": "comment.17967380925832x4zdr@automation.example",
+    "body": "Verecundia antiquus succedo tamdiu argumentum cunae delinquo ulterius ciminatio versus. Clamo cras provident iste bardus. Subito valens accusantium tepesco cena virtus sulum repellendus tollo absconditus."
+  }
+}

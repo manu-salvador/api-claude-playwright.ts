@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300990,
+    "name": "Genevieve Jakubowski",
+    "email": "comment.17967381046943628a0@automation.example",
+    "body": "Vulpes ad curatio cupio acsi quisquam stabilis porro. Canonicus magnam vicinus testimonium explicabo ater. Terra allatus vindico adamo tutamen."
+  }
+}

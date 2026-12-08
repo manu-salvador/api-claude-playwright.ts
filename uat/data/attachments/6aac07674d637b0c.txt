@@ -1,0 +1,1 @@
+curl -X PUT "https://gorest.co.in/public/v2/posts/300931" -H "Accept: application/json" -H "Content-Type: application/json" --data "{\"user_id\":1,\"title\":\"Non desino dolorem rerum theca absconditus.\",\"body\":\"Decens constans aequus cogo tristis confido. Conduco adflicto curto iusto. Temporibus abeo laboriosam maiores.\"}"

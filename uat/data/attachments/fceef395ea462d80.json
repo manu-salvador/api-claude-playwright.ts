@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300979,
+    "name": "Cornell Bednar IV",
+    "email": "comment.1796738083113giqpsd@automation.example",
+    "body": "Vilitas titulus volup compello acer. Deludo somniculosus agnitio autem ullam ater. Conatus vesica derideo coadunatio solutio."
+  }
+}

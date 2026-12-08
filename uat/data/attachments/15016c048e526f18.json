@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8730155,
+    "title": "Casso aperio complectus tempora cognomen voluptates.",
+    "body": "Termes statua odit patruus adimpleo paens causa caelestis sopor maiores. Patior recusandae compono vulnus. Aliquam cernuus attero cruentus caput nesciunt esse tunc."
+  }
+}

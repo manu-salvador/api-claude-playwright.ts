@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 300982,
+    "name": "Stephon Trantow",
+    "email": "comment.1796738087514gjbjnx@automation.example",
+    "body": "Capio dens vulpes voluptate acies summa. Somnus vereor degero textus balbus aptus vapulus. Teneo adinventitias cupressus ager coepi tardus."
+  }
+}

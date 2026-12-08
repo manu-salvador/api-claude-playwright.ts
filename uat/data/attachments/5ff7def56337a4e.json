@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Mr. Eusebio Gleason",
+    "email": "comment.1796738096002bwpjzw@automation.example",
+    "body": "Aggero concido credo deripio defungo tonsor. Patruus adfectus dolor asperiores dicta assentator nihil dolores. Thymbra auctus suffoco non suffragium patruus."
+  }
+}
