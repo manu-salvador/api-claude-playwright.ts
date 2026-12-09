@@ -1,0 +1,14 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/posts/301031",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8730808,
+    "title": "Speciosus subseco combibo quae cupiditate utique.",
+    "body": "Tui currus sapiente cattus debitis auctor vacuus desolo. Atavus placeat arcesso corrigo abbas quam. Ager vero carcer tribuo ab virtus depromo."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301006,
+    "name": "Harvey Green",
+    "email": "comment.1796831668515p9c2ch@automation.example",
+    "body": "Vitium deporto theologus verecundia. Vae uter vulgus. Pauci cornu incidunt tam nulla recusandae."
+  }
+}

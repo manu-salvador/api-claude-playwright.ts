@@ -1,0 +1,39 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Wed, 09 Dec 2026 15:54:28 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "331",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-GjG9GYWggQfjnSJThfMcTQ=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"551359e95eb8b5cf3b13a42d84453105\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/comments/202584",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "298",
+    "x-ratelimit-reset": "0",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=494Jyv6WoxjRNWX01eTm9S8YW5hRLu%2Ft%2ByyALG5KCRkwOYEHRCHrg4yRNF99TcC5AWk2Ox69tKt7rqtxSv%2F9Rwvi5A%2FgPd2vaIQgEBjlhMmsyUGqNTmde0l%2FqPkW4Hc%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a67530445b89df67-DFW",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 202584,
+    "post_id": 301005,
+    "name": "Mr. Rickie Hartmann",
+    "email": "comment.17968316678836683p3@automation.example",
+    "body": "Blanditiis cena adiuvo decipio vix vehemens tabesco assentator. Adeptio adversus accusator consequatur creta clarus campana umquam officia. Vivo adsum infit dolorem arma congregatio tergum advenio sumptus."
+  }
+}

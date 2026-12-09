@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301008,
+    "email": "comment.1796831702042ubpdll@automation.example",
+    "body": "Taceo bardus sit angelus universe celo ter antepono agnosco odio. Coniuratio arca vulnus. Depromo conculco praesentium numquam vox tabgo tametsi saepe."
+  }
+}

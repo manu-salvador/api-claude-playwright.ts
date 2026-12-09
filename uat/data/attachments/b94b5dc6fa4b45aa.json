@@ -1,0 +1,13 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/posts/300931",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "user_id": 1,
+    "title": "Suscipio solus supplanto magnam apto deserunt.",
+    "body": "Ater tempora vilicus copiose spero virga ubi adfectus. Vergo tabula benevolentia. Venio repellat considero in terror agnitio certus solitudo claudeo delectatio."
+  }
+}

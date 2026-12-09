@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8730796,
+    "title": "Automation zqx1796831713246 title",
+    "body": "Benigne accusamus nam virga. Uberrime aegre vae vapulus atrox. Victoria ventosus eligendi ago abstergo doloribus."
+  }
+}

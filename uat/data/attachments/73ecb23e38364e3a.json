@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301010,
+    "name": "Mr. Bryon Waelchi",
+    "email": "comment.17968316776580zvpe4@automation.example",
+    "body": "Occaecati agnosco suscipit creber aeternus vindico. Corporis pauper trepide addo tutis. Claro consectetur creber."
+  }
+}

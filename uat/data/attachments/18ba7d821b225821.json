@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301008,
+    "name": "Raphaelle Rowe",
+    "email": "comment.1796831700967rg6esh@automation.example",
+    "body": ""
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8730830,
+    "title": "Degenero tollo deludo terminatio demitto admitto.",
+    "body": "Vulticulus demens comparo explicabo nostrum teres ascisco adeptio. Assentator verto artificiose amplexus peccatus. Aut addo magnam vetus tibi absens clementia vehemens censura."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301016,
+    "name": "Preston Beatty",
+    "email": "comment.17968316940482c0hbk@automation.example",
+    "body": "Alveus vulnero arx aufero ascisco tardus vinum synagoga villa sortitus. Distinctio decumbo animadverto. Civis voveo iure averto quos calculus theologus."
+  }
+}

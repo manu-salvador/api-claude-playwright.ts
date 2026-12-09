@@ -1,0 +1,39 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Wed, 09 Dec 2026 15:54:46 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "300",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-c+0CWs7e/nQvI7wrX8hsqQ=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"2c4953590feaa993d80f657bb93117d7\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/comments/202595",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "294",
+    "x-ratelimit-reset": "1",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=dZ8L3mtM7t4EIv2FfURyqB3yOJ%2FxIcn6V5b7aph3XbTZrFth02bIiz8pQ7FIeZTkjqxyvvnJv0rgvfsXub%2F5Vy14S6rpTuMtF4DdRXOfQxzMV6xClutvnnOslOzBgas%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a67530b4a888dd54-DFW",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 202595,
+    "post_id": 301014,
+    "name": "Mrs. Mariela Paucek",
+    "email": "comment.1796831685850z5wb80@automation.example",
+    "body": "Atrocitas a aiunt suscipit adopto nobis demens itaque cicuta amiculum. Vespillo valens terga. Consuasor baiulus conturbo administratio est considero aiunt defetiscor territo."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8730792,
+    "title": "Magni crudelis tantillus aegre comminor suscipio.",
+    "body": "Vinculum bonus damnatio via expedita spoliatio terra arbustum aptus derelinquo. Vester carcer vitae volubilis solutio. Aliqua denego terga torqueo aliquid conspergo accusator."
+  }
+}

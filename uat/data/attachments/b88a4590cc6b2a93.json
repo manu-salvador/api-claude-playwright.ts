@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Garth King",
+    "email": "user.17968317858576fh4lr@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

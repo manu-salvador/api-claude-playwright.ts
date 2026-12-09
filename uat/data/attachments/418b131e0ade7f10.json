@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Maggie Becker",
+    "email": "user.1796831770786w2bdhl@automation.example",
+    "gender": "male",
+    "status": "inactive"
+  }
+}

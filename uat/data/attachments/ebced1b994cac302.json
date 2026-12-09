@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/todos",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "title": "Circumvenio ullus curvo celer taceo coma.",
+    "due_on": "2026-12-19",
+    "status": "pending"
+  }
+}

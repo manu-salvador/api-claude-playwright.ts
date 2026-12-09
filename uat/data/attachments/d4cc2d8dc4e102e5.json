@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Gustave Satterfield",
+    "email": "user.1796831786208mvj1me@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

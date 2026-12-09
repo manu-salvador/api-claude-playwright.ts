@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "title": "Delibero nobis cinis cuppedia cupiditas vigor.",
+    "body": "Curatio quisquam usitas asporto aestivus stella bardus. Aureus carpo tamquam cogito tamquam tristis verus demum temporibus depromo. Celo amicitia celebrer quibusdam caute."
+  }
+}

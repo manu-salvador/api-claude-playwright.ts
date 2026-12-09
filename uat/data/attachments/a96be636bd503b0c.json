@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301008,
+    "name": "Zula Jast-Wilkinson",
+    "email": "comment.1796831672213tkc7cg@automation.example",
+    "body": "Umquam defluo quia communis accusantium volva conduco. Stabilis minima nisi traho. Error casso provident bestia."
+  }
+}

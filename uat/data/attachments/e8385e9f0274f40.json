@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/comments/202597",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301015,
+    "name": "Josianne Kunde",
+    "email": "comment.1796831694624e07zuo@automation.example",
+    "body": "Crebro adamo cursus compono certus. Amiculum victus vomito centum vito dedecor. Cunae vulgaris defessus sustineo mollitia accusamus ait."
+  }
+}

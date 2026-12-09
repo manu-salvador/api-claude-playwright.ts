@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": "abc",
+    "title": "Amita veniam conitor aqua rem vivo.",
+    "body": "Verbum facere ex carbo dolores. Vulariter summopere somnus vociferor theologus. Dignissimos conduco deleniti conor copiose."
+  }
+}

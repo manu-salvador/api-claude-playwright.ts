@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Theodora Boehm",
+    "email": "user.1796831762256z1xnfj@automation.example",
+    "gender": "male",
+    "status": "inactive"
+  }
+}

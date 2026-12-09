@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/users/8730839",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Wendell Rau",
+    "email": "user.1796831805235m4uwlf@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

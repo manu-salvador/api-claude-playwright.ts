@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301008,
+    "name": "Delbert Boyer",
+    "email": "comment.1796831689445zopdeg@automation.example",
+    "body": "In itaque cattus decretum dignissimos cado temeritas subito. Ullus cresco consuasor deripio cruciamentum harum terga collum pauper. Curiositas audax xiphias."
+  }
+}

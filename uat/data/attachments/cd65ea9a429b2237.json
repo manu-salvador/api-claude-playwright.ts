@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/users/8730834",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Leopold Brekke MD",
+    "email": "user.1796831795240vcgcnn@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

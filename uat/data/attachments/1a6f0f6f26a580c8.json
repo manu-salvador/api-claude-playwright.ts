@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8730804,
+    "title": "Esse caritas ultra terebro defaeco conatus.",
+    "body": "Tamisium suus adinventitias antea quae mollitia amicitia decipio amo reprehenderit. Demergo villa cerno allatus vox amor theca trucido. Decumbo verus talus vita debitis quod antea."
+  }
+}

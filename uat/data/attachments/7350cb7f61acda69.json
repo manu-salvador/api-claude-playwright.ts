@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301014,
+    "name": "Mrs. Mariela Paucek",
+    "email": "comment.1796831685850z5wb80@automation.example",
+    "body": "Atrocitas a aiunt suscipit adopto nobis demens itaque cicuta amiculum. Vespillo valens terga. Consuasor baiulus conturbo administratio est considero aiunt defetiscor territo."
+  }
+}

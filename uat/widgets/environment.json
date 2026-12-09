@@ -1,1 +1,1 @@
-[{"values":["UAT"],"name":"Environment"},{"values":["https://gorest.co.in/public/v2"],"name":"BaseURL"},{"values":["v24.22.3"],"name":"Node"},{"values":["linux 7.0.0-1018-aws"],"name":"OS"}]
+[{"values":["UAT"],"name":"Environment"},{"values":["https://gorest.co.in/public/v2"],"name":"BaseURL"},{"values":["v24.22.3"],"name":"Node"},{"values":["linux 7.0.0-1020-azure"],"name":"OS"}]

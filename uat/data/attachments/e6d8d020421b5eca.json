@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Cristopher Thiel",
+    "email": "user.17968318020588iktqa@automation.example",
+    "gender": "male",
+    "status": "inactive"
+  }
+}

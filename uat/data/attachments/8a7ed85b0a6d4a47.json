@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": "abc",
+    "name": "Ethelyn Goodwin I",
+    "email": "comment.1796831703534hphkij@automation.example",
+    "body": "Tutis depromo villa exercitationem agnitio decerno aqua earum cotidie. Ultra dapifer suggero temptatio ocer tenetur charisma vallum vorago. Thymum quo desparatus tenuis uberrime volubilis ad uxor."
+  }
+}

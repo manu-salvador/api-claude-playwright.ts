@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8730806,
+    "title": "Tutamen tabella impedit colo templum ventito.",
+    "body": "Tribuo contabesco natus tandem illum. Aveho vinitor dens caput architecto. Adipisci terra varietas vitae arma aufero defetiscor vesco."
+  }
+}

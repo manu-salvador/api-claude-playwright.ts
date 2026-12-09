@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8730799,
+    "title": "Abundans spargo temperantia virga tyrannus callide.",
+    "body": "Appositus calculus universe suppellex temeritas molestiae taceo certe. Sunt natus abundans comes commemoro. Tui confido crudelis."
+  }
+}

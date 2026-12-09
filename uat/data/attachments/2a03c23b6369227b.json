@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301015,
+    "name": "Benton Christiansen-Schmeler",
+    "email": "comment.1796831693730gmzukn@automation.example",
+    "body": "Confugo accedo esse tribuo similique creta casus vulnero totam cunctatio. Ago quibusdam vulpes voro tactus compono. Video depulso nobis trucido subito vero tolero temporibus tempore."
+  }
+}

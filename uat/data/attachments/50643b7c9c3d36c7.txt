@@ -1,0 +1,1 @@
+curl -X POST "https://gorest.co.in/public/v2/todos" -H "Accept: application/json" -H "Content-Type: application/json" -H "Authorization: ***" --data "{\"user_id\":8730785,\"title\":\"Tepesco subiungo aveho subnecto aggero cultura.\",\"due_on\":\"2026-12-19\",\"status\":\"completed\"}"

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Dr. Franz Gerlach",
+    "email": "user.17968318154799onbsj@automation.example",
+    "gender": "other",
+    "status": "inactive"
+  }
+}

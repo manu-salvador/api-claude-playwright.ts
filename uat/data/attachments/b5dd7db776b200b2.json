@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301005,
+    "name": "Mr. Rickie Hartmann",
+    "email": "comment.17968316678836683p3@automation.example",
+    "body": "Blanditiis cena adiuvo decipio vix vehemens tabesco assentator. Adeptio adversus accusator consequatur creta clarus campana umquam officia. Vivo adsum infit dolorem arma congregatio tergum advenio sumptus."
+  }
+}

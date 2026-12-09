@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 999999999,
+    "name": "Kyra Lind",
+    "email": "comment.1796831704189b3hzoc@automation.example",
+    "body": "Delibero libero atqui reiciendis defleo. Apostolus voluptate tergum capio cribro abscido defluo sufficio arca concido. Succurro apto patruus colo vis a."
+  }
+}

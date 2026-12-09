@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Alyssa Glover",
+    "email": "user.1796831690530f0f6jx@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

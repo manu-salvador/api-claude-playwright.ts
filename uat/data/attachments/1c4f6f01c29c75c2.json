@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301007,
+    "name": "Herminia Braun",
+    "email": "",
+    "body": "Decor tyrannus pecco alioqui vito audio umbra. Utroque sublime curriculum deinde desipio tondeo abduco ambulo tum xiphias. Conventus vulpes excepturi eos adstringo."
+  }
+}

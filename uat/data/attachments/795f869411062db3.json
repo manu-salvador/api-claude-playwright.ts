@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/todos",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8730785,
+    "title": "Desino videlicet auctor comptus blandior in.",
+    "due_on": "2026-12-19",
+    "status": 1
+  }
+}

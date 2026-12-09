@@ -1,0 +1,38 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Wed, 09 Dec 2026 15:55:28 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "286",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-+cHY9vQRv5YJLVrviSZ/vw=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"35f070cda8cd81b5fb3e487bff2de247\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/posts/301026",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "296",
+    "x-ratelimit-reset": "1",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=x%2F8ARD5JLhR0K4fCsv93FA9dtwL5sUVq9njlN0H06DiVemiHhi7qam5SGCakjZKQmxRFdaDZzR0eck3De5ObOtbFwZzMU%2B5ZR5JFGVpunc1wjbbrovfZBxvfyLLkxFY%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a67531be1ab7c538-DFW",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 301026,
+    "user_id": 8730805,
+    "title": "Repellat aperte territo dens suscipit consectetur.",
+    "body": "Vito delibero laudantium denuncio copiose iusto vilis victus. Ulterius pectus vobis tendo colligo tredecim decor apparatus. Commemoro vomica sint ut thymbra bos earum vindico surculus."
+  }
+}

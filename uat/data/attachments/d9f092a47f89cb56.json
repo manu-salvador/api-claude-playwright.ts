@@ -1,0 +1,38 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Wed, 09 Dec 2026 15:55:15 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "268",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-TffflR841qvWRbvTX2UfBw=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"17f54a9bff9d268650a92efd44129904\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/posts/301019",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "299",
+    "x-ratelimit-reset": "0",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=BuLFhsRREA%2FhqKrxW3eM0dCHAhmYG6qFVwlwYHmPuQlRqyAGpy6%2B3p5GLCLw4M9XjD6smbo2geJrlKc5JXLPByNWyU8CeD3o1WO25Amx9HzaD%2FQp8Ey4fsoObgUW4XY%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a675316a5c57c538-DFW",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 301019,
+    "user_id": 8730797,
+    "title": "Delectus decerno accommodo reiciendis tricesimus arx.",
+    "body": "Vulpes aggredior vesper patruus thalassinus. Aegrus ab altus arbor cupressus. Reprehenderit tametsi patior taedium nostrum adaugeo ulciscor laboriosam enim cetera."
+  }
+}

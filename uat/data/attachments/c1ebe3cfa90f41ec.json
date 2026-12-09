@@ -1,0 +1,108 @@
+{
+  "status": 200,
+  "headers": {
+    "date": "Wed, 09 Dec 2026 15:56:02 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-Te9BC3M8NA0oLYODqG3wbg=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"84d4f8dd470fcd3e0ede3829b6ac260c\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-links-current": "https://gorest.co.in/public/v2/todos?page=1",
+    "x-links-next": "https://gorest.co.in/public/v2/todos?page=2",
+    "x-links-previous": "",
+    "x-pagination-limit": "10",
+    "x-pagination-page": "1",
+    "x-pagination-pages": "147",
+    "x-pagination-total": "1462",
+    "x-permitted-cross-domain-policies": "none",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=D17eKw38rpwXf0KYm7SjtcioodTHK2s%2FxFoM0hUe%2FncmHl8ZHdnR2ohQHCrxhdIaYX7UI8TxuD%2BkUwLtmiAF1stM8RlIEP3qDKzSHi68g04elBJ9FJeOf43U6ojutcU%3D\"}]}",
+    "content-encoding": "br",
+    "server": "cloudflare",
+    "cf-ray": "a675328fcc19c538-DFW",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": [
+    {
+      "id": 113336,
+      "user_id": 8729440,
+      "title": "Coruscus colloco confido colloco cicuta aurum cultellus.",
+      "due_on": "2026-12-14T00:00:00.000+05:30",
+      "status": "completed"
+    },
+    {
+      "id": 113155,
+      "user_id": 8721949,
+      "title": "Averto aequitas abduco comedo crux creptio assentator cupio.",
+      "due_on": "2026-12-05T00:00:00.000+05:30",
+      "status": "completed"
+    },
+    {
+      "id": 113068,
+      "user_id": 8717589,
+      "title": "Careo claustrum cuppedia acceptus clamo chirographum conspergo.",
+      "due_on": "2026-12-08T00:00:00.000+05:30",
+      "status": "pending"
+    },
+    {
+      "id": 113067,
+      "user_id": 8717588,
+      "title": "Conscendo curvus accusator conscendo custodia comitatus cupressus ascisco amissio.",
+      "due_on": "2026-11-25T00:00:00.000+05:30",
+      "status": "pending"
+    },
+    {
+      "id": 113062,
+      "user_id": 8717583,
+      "title": "Cornu comminor catena attollo comes copia crebro.",
+      "due_on": "2026-12-04T00:00:00.000+05:30",
+      "status": "pending"
+    },
+    {
+      "id": 113061,
+      "user_id": 8717582,
+      "title": "Conitor colo aestas contigo carmen.",
+      "due_on": "2026-12-18T00:00:00.000+05:30",
+      "status": "pending"
+    },
+    {
+      "id": 113058,
+      "user_id": 8717575,
+      "title": "Corrumpo conscendo annus admoneo confero.",
+      "due_on": "2026-12-10T00:00:00.000+05:30",
+      "status": "pending"
+    },
+    {
+      "id": 113057,
+      "user_id": 8717569,
+      "title": "Carbo cenaculum canonicus conservo aestas aequus.",
+      "due_on": "2026-12-17T00:00:00.000+05:30",
+      "status": "completed"
+    },
+    {
+      "id": 113056,
+      "user_id": 8717568,
+      "title": "Bis compello aufero aveho colligo angulus.",
+      "due_on": "2026-12-01T00:00:00.000+05:30",
+      "status": "completed"
+    },
+    {
+      "id": 113055,
+      "user_id": 8717566,
+      "title": "Clementia censura copiose caste cariosus.",
+      "due_on": "2026-12-03T00:00:00.000+05:30",
+      "status": "pending"
+    }
+  ]
+}

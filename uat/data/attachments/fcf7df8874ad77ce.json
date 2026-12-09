@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8730808,
+    "title": "Corrigo crux viduo ancilla volubilis ars.",
+    "body": "Cui verbum demitto. Timidus absque acies subseco verecundia compello copia cupressus. Torqueo anser crepusculum."
+  }
+}

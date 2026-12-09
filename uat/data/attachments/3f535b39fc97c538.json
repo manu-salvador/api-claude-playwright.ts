@@ -1,0 +1,14 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/users/8721955",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "name": "Josh Hamill",
+    "email": "user.1796831800673akqwd8@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

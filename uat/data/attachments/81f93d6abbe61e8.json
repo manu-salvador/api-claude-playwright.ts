@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8730802,
+    "title": "Vetus suasoria votum conturbo commodo approbo.",
+    "body": "Patrocinor nam auxilium acer tamisium valde careo a calamitas. Depono officia cenaculum voluptate decipio curtus cribro aiunt ater substantia. Excepturi approbo eius taedium clamo sint ago quo."
+  }
+}

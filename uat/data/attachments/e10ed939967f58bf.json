@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8730795,
+    "title": "Virtus officia alveus casus astrum omnis.",
+    "body": "Aptus soluta talis curtus nisi advenio amaritudo. Antiquus cenaculum valens. Autem crastinus voluptas vilicus creta utor."
+  }
+}

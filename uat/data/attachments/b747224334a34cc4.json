@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301007,
+    "name": "",
+    "email": "comment.17968316998542pq4pm@automation.example",
+    "body": "Utor studio aestivus. Creta sursum denuo aestas cenaculum. Annus cometes sto patior ventosus."
+  }
+}

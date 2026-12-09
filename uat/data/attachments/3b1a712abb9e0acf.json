@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": "",
+    "name": "Ezra Pacocha",
+    "email": "comment.1796831699654o16sy2@automation.example",
+    "body": "Tenax cuius creator avarus vulariter certus alioqui patria adeptio consuasor. Tego nulla tamdiu corporis defleo aveho pax antiquus repellat tui. Aptus defessus velum blandior ascisco omnis quae blanditiis."
+  }
+}

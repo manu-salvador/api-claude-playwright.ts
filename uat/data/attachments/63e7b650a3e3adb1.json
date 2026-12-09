@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8730786,
+    "title": null,
+    "body": "Abduco distinctio fuga antea eveniet sublime. Sustineo infit cogito textor desino cupio deorsum tantillus cito. Suasoria derelinquo decipio anser volo ara angelus articulus."
+  }
+}

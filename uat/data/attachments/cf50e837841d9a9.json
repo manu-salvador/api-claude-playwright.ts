@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8730803,
+    "title": "Verto quia cognomen abduco talus vado.",
+    "body": "Victoria defaeco sublime curto. Ipsam ulciscor pax vetus strues tonsor cursus defleo abundans. Vir crux provident adduco."
+  }
+}

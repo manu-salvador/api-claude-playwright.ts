@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "user_id": 1,
+    "title": "Bonus claro repellendus nemo vulgaris tero.",
+    "body": "Uredo audeo cupio caput calamitas vos cresco beatae abduco sortitus. Decipio asper una curso suggero adulescens. Sumptus succurro utique cohaero laudantium."
+  }
+}

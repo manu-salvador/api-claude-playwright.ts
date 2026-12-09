@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": "",
+    "title": "Terror deprecator vitae talis copiose corporis.",
+    "body": "Combibo usus animadverto velit civis quidem tendo. Veniam canto aeger concedo caste arto. Paens quibusdam vicissitudo cauda amplexus auditor vir adfero conatus cumque."
+  }
+}

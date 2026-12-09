@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301009,
+    "name": "Vivian Jacobi",
+    "email": "comment.1796831675923ryhpt4@automation.example",
+    "body": "Certe tantillus copia administratio summopere. Aperiam decor sub non tergeo ipsa audeo voluptates adopto. Agnitio varietas altus vehemens beatae tollo alioqui audax."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/comments/202535",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "post_id": 1,
+    "name": "Ollie Lynch",
+    "email": "comment.1796831687690nk36o8@automation.example",
+    "body": "Arceo apparatus abundans theatrum. Quo totam terreo crebro cursim colligo suppellex adversus. Coadunatio dignissimos cui vigor arx cruciamentum dedico verbera amo mollitia."
+  }
+}
