@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/comments/999999999",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 1,
+    "name": "Mohammed Schuster",
+    "email": "comment.1796924423057b957mm@automation.example",
+    "body": "Caterva creta comburo synagoga nulla celer taceo absum. Tam corrigo socius coma angulus cribro volva dolorum. Tenuis altus auditor verbera."
+  }
+}

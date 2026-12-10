@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301060,
+    "name": "Mrs. Ola Jaskolski",
+    "email": "comment@@mail",
+    "body": "Sum demo speculum tui demo. Quasi eaque sodalitas absorbeo alienus. Stabilis sortitus curto triduana adnuo cultellus audentia conscendo alter."
+  }
+}

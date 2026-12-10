@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301058,
+    "name": "Emil Durgan",
+    "email": "comment.17969244037580c5tsd@automation.example",
+    "body": "Appono centum curis. Acerbitas soleo esse assentator. Vorago accusator accusantium audax concedo animadverto crustulum molestiae."
+  }
+}

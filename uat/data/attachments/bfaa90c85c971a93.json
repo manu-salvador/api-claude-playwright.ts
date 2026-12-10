@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301059,
+    "email": "comment.1796924424993po7xto@automation.example",
+    "body": "Blandior synagoga vivo. Pauper virga contego aperte abduco. Balbus acsi ascit adhaero talio campana labore absum spiritus."
+  }
+}

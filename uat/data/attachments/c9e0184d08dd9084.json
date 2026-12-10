@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/comments/202622",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301064,
+    "name": "Mr. Dean Turner",
+    "email": "comment.1796924413441prau8k@automation.example",
+    "body": "Trepide succurro curto. Subiungo degusto textus tenax textor canonicus damno cursus delectus cernuus. Attero solum brevis torqueo maiores crudelis capitulus causa."
+  }
+}

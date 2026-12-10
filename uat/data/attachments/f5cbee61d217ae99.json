@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Joesph Brakus III",
+    "email": "user.1796924506698hqdkwc@automation.example",
+    "gender": "other",
+    "status": "inactive"
+  }
+}

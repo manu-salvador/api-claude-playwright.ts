@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301073,
+    "name": "Leo Kuhn",
+    "email": "comment.17969244352264tp8en@automation.example",
+    "body": "Vinco officia crepusculum repellat vinum statua via uxor. Spargo tergeo denique adiuvo viduo decet veritas clarus. Est tempore atrocitas tollo aegrotatio timidus labore capitulus recusandae desparatus."
+  }
+}

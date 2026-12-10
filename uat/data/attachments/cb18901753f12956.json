@@ -1,0 +1,13 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/posts/300320",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "user_id": 1,
+    "title": "Amor cras rem subvenio vinum repudiandae.",
+    "body": "Beneficium tutamen comptus succedo curatio corona tactus cubitum uxor. Cavus arma arto admoneo aureus torqueo cumque uberrime. Cito acies impedit amicitia canonicus sapiente."
+  }
+}

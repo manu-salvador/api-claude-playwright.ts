@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301063,
+    "name": "Lenny Heathcote II",
+    "email": "comment.17969244124351j16ft@automation.example",
+    "body": "Conventus conatus cogo congregatio cuius. Est apto auctus. Cognomen denego tabula votum antea comprehendo."
+  }
+}

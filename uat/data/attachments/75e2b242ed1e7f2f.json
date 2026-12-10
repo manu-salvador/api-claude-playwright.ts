@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8731697,
+    "title": "Vacuus recusandae spes subseco spargo vomer.",
+    "body": "Patior socius accusamus vindico compello. Quaerat caries demonstro. Culpa vestrum tepesco congregatio ultra voluptates cibus abduco canis."
+  }
+}

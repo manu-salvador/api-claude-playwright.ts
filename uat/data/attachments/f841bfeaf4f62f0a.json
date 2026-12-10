@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301060,
+    "name": "Alvena Windler",
+    "email": "comment.1796924406961xf3edr@automation.example",
+    "body": "Audax tripudio error cunae volaticus surculus suppellex aut. Arbitro confugo pariatur conspergo curvo curvo strues. Tollo odio venio tamen asporto aurum canis torrens considero."
+  }
+}

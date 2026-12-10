@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Kathleen Pfannerstill",
+    "email": "user.17969245064500qp88d@automation.example",
+    "gender": 1,
+    "status": "active"
+  }
+}

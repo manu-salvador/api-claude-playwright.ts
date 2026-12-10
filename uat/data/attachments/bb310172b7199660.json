@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8731686,
+    "title": "Corrupti deludo demulceo argentum animi ducimus.",
+    "body": "Arceo crustulum auctus cado vita patior creator. Solium cubicularis demonstro sunt arbustum aliqua. Confido condico saepe."
+  }
+}

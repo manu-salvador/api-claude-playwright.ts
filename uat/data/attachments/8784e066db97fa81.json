@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8731695,
+    "title": "Solus acervus voluptate verbum uxor virgo.",
+    "body": "Conturbo currus sustineo damnatio thesaurus quod strues. Alius acsi sopor. Amplexus testimonium ulciscor bonus fugiat sumo ventus argumentum."
+  }
+}

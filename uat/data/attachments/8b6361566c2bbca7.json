@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301060,
+    "name": "Lawson Reichert",
+    "email": 98765,
+    "body": "Crux cena adstringo acsi veritatis arbitro. Articulus sui defendo. Auctor aestas verus laborum depulso spectaculum sophismata deduco."
+  }
+}

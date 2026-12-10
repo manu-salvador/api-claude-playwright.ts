@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Cesar Thompson",
+    "email": "comment.1796924424923kfyri3@automation.example",
+    "body": "Cometes assentator apparatus. Spargo tergum varietas angustus altus volo confugo. Blanditiis curriculum tandem volubilis trans studio tertius tersus vacuus."
+  }
+}

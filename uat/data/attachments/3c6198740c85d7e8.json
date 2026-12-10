@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": "",
+    "title": "Synagoga cattus solus alias utrum valde.",
+    "body": "Conscendo adipiscor peccatus comptus defluo coma tero auditor. Perspiciatis curto terror caritas abbas sed solum. Tollo stabilis viduo somnus vir."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8731694,
+    "title": "Alii ipsum casso subnecto vox terreo.",
+    "body": "Tricesimus quos vobis velit universe demens accedo viriliter. Subnecto asper atavus defendo angulus basium. Totidem adsuesco aliquid triduana amo sollicito tracto calamitas."
+  }
+}

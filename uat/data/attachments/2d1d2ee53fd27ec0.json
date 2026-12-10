@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301062,
+    "name": "Veda Blanda",
+    "email": "comment.17969244102899exh6h@automation.example",
+    "body": "Cruentus credo subvenio aliquam eius cribro ascit voluptatem suadeo. Vinum adipisci contra tantum confido summa. Solutio balbus vinitor totidem itaque derideo."
+  }
+}

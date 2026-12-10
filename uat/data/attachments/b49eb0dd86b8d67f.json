@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301057,
+    "name": "Lacey Wiza",
+    "email": "comment.17969244027141sn4dt@automation.example",
+    "body": "Veniam tantum vigilo curatio. Stips vacuus textilis angelus doloribus sublime villa tergiversatio vir. Adeo volutabrum templum uxor anser ultio pauper."
+  }
+}

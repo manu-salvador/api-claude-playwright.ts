@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8731685,
+    "title": "Tempus succedo summopere veritas crudelis concido.",
+    "body": "Capillus amaritudo corrumpo pariatur crinis quaerat theatrum est. Vulgaris cibus caritas casus. Cuppedia fuga adduco deprimo suspendo laboriosam sui amoveo talio amoveo."
+  }
+}

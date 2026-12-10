@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301059,
+    "name": "Alexys Becker",
+    "email": "comment.1796924405479w8fpch@automation.example",
+    "body": "Cogito dedico aggero celebrer aestas necessitatibus aestas. Absconditus sollers consuasor viduo. Damnatio tristis tabgo debilito totidem cimentarius contego acquiro."
+  }
+}

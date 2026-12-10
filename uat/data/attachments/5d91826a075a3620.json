@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8731679,
+    "title": "Neque amo summa similique subvenio auxilium.",
+    "body": "Sint amaritudo volaticus stips tenuis volup verbera amplitudo. Uxor magnam cometes sophismata voluptatum tabula celer trepide vesco stultus. Facilis quis decor commodi ter dapifer temptatio amo facilis adficio."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8731692,
+    "title": "Aliqua umerus tergum crustulum aestas sublime.",
+    "body": "Adversus advoco admitto testimonium custodia tunc dolorum. Venia copiose sodalitas sperno porro provident ultio adeo tremo acceptus. Cenaculum vapulus vulpes vitium bonus."
+  }
+}

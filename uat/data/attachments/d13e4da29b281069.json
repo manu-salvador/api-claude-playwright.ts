@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301065,
+    "name": "Hal Weissnat",
+    "email": "comment.1796924414966n07ro3@automation.example",
+    "body": "Considero centum decerno admitto autem vae commodo. Talio adhaero defetiscor. Sopor vulticulus temperantia vitiosus asper recusandae curatio auditor crustulum."
+  }
+}

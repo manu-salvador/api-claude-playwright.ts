@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301059,
+    "name": "Ivy Wiza",
+    "email": "comment.17969244272008l488w@automation.example",
+    "body": null
+  }
+}

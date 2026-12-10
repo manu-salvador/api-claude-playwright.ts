@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8731682,
+    "title": "Cena vis altus quo cupiditate certe.",
+    "body": "Tardus argumentum copia impedit culpa atrox deputo. Conventus vehemens quaerat votum cunabula quasi claudeo arbustum. Creber utor coruscus dapifer casso."
+  }
+}

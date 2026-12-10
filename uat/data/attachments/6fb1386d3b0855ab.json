@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301064,
+    "name": "Tessie Kris",
+    "email": "comment.1796924413059egym3i@automation.example",
+    "body": "Administratio capitulus bibo debeo vomer conqueror speculum stipes. Tutamen aestivus quis urbanus angulus terreo consequuntur sollicito terga. Vitae arceo creta patior at amissio abscido volaticus."
+  }
+}

@@ -1,0 +1,1 @@
+curl -X POST "https://gorest.co.in/public/v2/posts" -H "Accept: application/json" -H "Content-Type: application/json" -H "Authorization: ***" --data "{\"user_id\":8731675,\"title\":\"Sub urbs bis absconditus damnatio vulgaris.\",\"body\":\"Laudantium usque officiis. Acsi verecundia sophismata cometes taceo copia turbo eligendi spiritus. Thalassinus tabernus commodo textilis.\"}"

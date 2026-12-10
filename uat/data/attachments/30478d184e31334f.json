@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/todos",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8731701,
+    "title": "Autem ceno venia natus vorax suus.",
+    "due_on": "2026-12-20",
+    "status": "pending"
+  }
+}

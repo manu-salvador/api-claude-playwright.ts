@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8731696,
+    "title": "Tracto admoneo solus copiose quo curriculum.",
+    "body": "Cupio utilis aspernatur cinis unde adinventitias alter. Totus adaugeo libero. Tonsor curia voro succedo laudantium ex caput utroque."
+  }
+}

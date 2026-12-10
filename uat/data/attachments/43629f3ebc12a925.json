@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Grant Considine",
+    "email": "user.1796924502964lpkxtz@automation.example",
+    "gender": "",
+    "status": "inactive"
+  }
+}

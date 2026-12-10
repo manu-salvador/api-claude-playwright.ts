@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Dallas Harvey Sr.",
+    "email": "user.1796924485503t31uyr@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

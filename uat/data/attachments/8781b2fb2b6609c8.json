@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 1,
+    "name": "Lukas Johnston",
+    "email": "comment.1796924418778e1yg43@automation.example",
+    "body": "Voluptas alienus cresco acer voluptates clibanus caries baiulus tempora convoco. Porro sit peccatus appositus sufficio demoror. Credo vulnus ustilo maxime commodi versus suus."
+  }
+}

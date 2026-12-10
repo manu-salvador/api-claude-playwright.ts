@@ -1,0 +1,14 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/posts/301078",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8731693,
+    "title": "Volutabrum volva crux paens amicitia crur.",
+    "body": "Aestas aut ut teres ventus vero adopto adeptio. Virtus quisquam crudelis nesciunt adeo coruscus. Venia comis nesciunt vaco."
+  }
+}

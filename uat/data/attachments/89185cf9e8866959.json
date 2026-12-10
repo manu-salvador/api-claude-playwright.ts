@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301060,
+    "name": "Kenna Hane",
+    "email": "comment.1796924406961xf3edr@automation.example",
+    "body": "Carus vado contego assentator utpote. Suffragium denique deripio attollo porro. Aufero demergo ademptio vesco sol reprehenderit volva victus suasoria admoneo."
+  }
+}

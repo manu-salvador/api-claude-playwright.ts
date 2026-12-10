@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/todos",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8731707,
+    "title": "Terreo totus vinculum caute aliqua vallum.",
+    "due_on": "2026-12-20",
+    "status": "completed"
+  }
+}

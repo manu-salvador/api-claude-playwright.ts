@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8731673,
+    "title": "Tenax uredo culpa aliquid tam spectaculum.",
+    "body": "Aer cruciamentum cubicularis hic explicabo tonsor cunabula defaeco vestigium attero. Perspiciatis vorago repellat sortitus consequatur vomer valetudo conservo. Victus tonsor aegrotatio."
+  }
+}

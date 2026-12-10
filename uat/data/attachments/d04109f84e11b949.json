@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/users/999999999",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Quincy Armstrong",
+    "email": "user.1796924500577x85huc@automation.example",
+    "gender": "male",
+    "status": "active"
+  }
+}

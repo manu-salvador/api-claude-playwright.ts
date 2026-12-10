@@ -1,0 +1,38 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Thu, 10 Dec 2026 17:40:14 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "306",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-pnrlSb0a6RzWly3qd0tuTw=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"9a9023dcf04a23ca15662e86ae461708\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/posts/301065",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "278",
+    "x-ratelimit-reset": "4",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=aLEBiAMu9YlyNp2Z7MjhPDWpZVzYYp0LSWhAve%2BG6D3uHwbwda2sLH010WVdWPKVcz1AePdLKy8je5zgrW6glJTAQ8c%2BBXaXtsS5hU83BglcS8VWq8A1A%2Bc6ZR0cjyE%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a67e08975e23f0b2-DFW",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 301065,
+    "user_id": 8731679,
+    "title": "Neque amo summa similique subvenio auxilium.",
+    "body": "Sint amaritudo volaticus stips tenuis volup verbera amplitudo. Uxor magnam cometes sophismata voluptatum tabula celer trepide vesco stultus. Facilis quis decor commodi ter dapifer temptatio amo facilis adficio."
+  }
+}

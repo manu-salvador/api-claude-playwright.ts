@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Jeremy Cremin",
+    "email": "user.1796924439119617qci@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

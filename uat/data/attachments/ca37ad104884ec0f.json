@@ -1,0 +1,14 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/posts/301082",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8731696,
+    "title": "Ambitus calcar cariosus super alias spiritus.",
+    "body": "Clibanus magnam solum magni. Tactus vallum eum contra ubi contra illo. Voro ager demens vir admiratio odit cunabula victus talis."
+  }
+}

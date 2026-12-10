@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8731691,
+    "title": "Vehemens deludo totidem usque acies adversus.",
+    "body": "Temporibus temperantia depraedor sustineo sit vulpes. Combibo ab universe tum. Adficio amplus deorsum tutis praesentium."
+  }
+}

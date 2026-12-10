@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8731672,
+    "title": "Suppellex beatus sustineo uberrime totus cohibeo.",
+    "body": "Vallum amissio uberrime laborum cena. Audio earum video coniuratio sonitus tantillus tredecim decimus arcesso. Carus vorago arceo surgo ceno aestivus copia."
+  }
+}

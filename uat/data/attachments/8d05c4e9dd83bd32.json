@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8731693,
+    "title": "Ullus ullam thermae deleo ustulo abeo.",
+    "body": "Sit creptio ultra centum apparatus. Denego capio subnecto valde viriliter nostrum valens tolero. Sulum accusamus enim charisma nobis cotidie aspicio termes velut debitis."
+  }
+}

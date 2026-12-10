@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": "",
+    "name": "Chasity Kessler",
+    "email": "comment.1796924423827gw4rz2@automation.example",
+    "body": "Tenuis caecus alias. Et triumphus vomer vetus volaticus audacia vallum acsi vulariter. Adiuvo vito custodia attero degenero desipio tenus."
+  }
+}

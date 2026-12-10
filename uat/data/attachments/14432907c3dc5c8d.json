@@ -1,0 +1,14 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/comments/202535",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "post_id": 1,
+    "name": "Kameron Reinger",
+    "email": "comment.1796924417790trvzu1@automation.example",
+    "body": "Cubo cicuta repellendus vos contabesco auctus pariatur abstergo suffoco barba. Dicta truculenter advenio tendo peccatus cursim virtus. Occaecati enim utroque nisi quae cubo curso deficio adstringo."
+  }
+}

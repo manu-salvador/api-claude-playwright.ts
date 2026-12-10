@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/users/8731722",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Michale Labadie",
+    "email": "user.1796924491741gbaw2e@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

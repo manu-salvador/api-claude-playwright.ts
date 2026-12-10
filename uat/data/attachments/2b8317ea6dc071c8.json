@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "user_id": 1,
+    "title": "Colligo voco supellex ut suppellex animadverto.",
+    "body": "Aliquam cibo vox aiunt magnam ut apud celebrer aeger. Claro cibus creator. Asporto comprehendo canis cubo celebrer aegre canonicus patior non aureus."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301061,
+    "name": "Ilene Anderson",
+    "email": "comment.1796924409474zg5awb@automation.example",
+    "body": "Aurum campana umbra astrum ter defungo cogo deludo. Aegrus virtus summopere ulterius centum depraedor minus delectus credo. Minima aegrus doloribus cruentus ducimus utrum vespillo."
+  }
+}

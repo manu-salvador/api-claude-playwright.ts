@@ -1,0 +1,39 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Thu, 10 Dec 2026 17:40:06 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "285",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-1IM/1sG6UZnoiEGSKlInTw=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"9f19880080c8696f2ab244cc7590d306\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/comments/202615",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "295",
+    "x-ratelimit-reset": "1",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=9n3c8CAMc2j4RjXZnYqHTdtlAmSgRUERDIMMjnOB%2BjzyYn450KIhqdh00aVa32hUx8fEcYm2r4PpN7IOr3NsUlLnqq0E458qKxcYfrUbAcW72EK8aR3EHSGpCHR4c8c%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a67e085e8f54915e-DFW",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 202615,
+    "post_id": 301059,
+    "name": "Alexys Becker",
+    "email": "comment.1796924405479w8fpch@automation.example",
+    "body": "Cogito dedico aggero celebrer aestas necessitatibus aestas. Absconditus sollers consuasor viduo. Damnatio tristis tabgo debilito totidem cimentarius contego acquiro."
+  }
+}

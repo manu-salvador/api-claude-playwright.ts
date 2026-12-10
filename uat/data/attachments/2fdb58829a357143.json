@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": "abc",
+    "name": "Garrett Rutherford-Nitzsche",
+    "email": "comment.17969244257723l47a1@automation.example",
+    "body": "Tergum tempore demoror censura. Ciminatio animadverto provident cupiditas. Tener sufficio attollo tam degenero bellicus unde."
+  }
+}

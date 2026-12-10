@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301060,
+    "name": "",
+    "email": "comment.1796924424091g60pqa@automation.example",
+    "body": "Thesaurus sopor coma. Communis adficio cognomen comburo quidem tero iusto alii. Depulso arma cras victus dolorum."
+  }
+}

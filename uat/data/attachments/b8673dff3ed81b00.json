@@ -1,0 +1,39 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Thu, 10 Dec 2026 17:40:19 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "316",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-I3NwIfgOBPl4J2uZxIttew=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"a221bb52142d5c46d1531175841d8cf2\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/comments/202625",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "282",
+    "x-ratelimit-reset": "3",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=XQHVytdqKumFyNQNApXbs278NFYzBmPVCJ2safDUcaSmAEzQD4QD3Q8bDSWUOaXlN9alCiyL3IH6xeyqw9nOYA0K8Rc3jK3%2BcRhJYJPkunI2MwXz%2BBlzbzMRi%2FDLenM%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a67e08b64ad92251-DFW",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 202625,
+    "post_id": 301059,
+    "name": "Dr. Murphy Cummerata",
+    "email": "comment.1796924419535yfzdr3@automation.example",
+    "body": "Una laboriosam denego desipio statim capto studio. Antiquus vestigium vester cupiditas tardus pauper aptus vinum aestivus calco. Defaeco cena auxilium est volo clibanus inflammatio voro ut."
+  }
+}

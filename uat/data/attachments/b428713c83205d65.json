@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": -1,
+    "title": "Nulla adsuesco aureus quasi facere thymum.",
+    "body": "Tener magni summisse ultio. Textilis molestias suppono aer desino depulso confero ratione abscido accendo. Amita denuncio ocer suscipit cetera."
+  }
+}

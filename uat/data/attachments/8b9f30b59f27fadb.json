@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301059,
+    "name": "Dr. Murphy Cummerata",
+    "email": "comment.1796924419535yfzdr3@automation.example",
+    "body": "Una laboriosam denego desipio statim capto studio. Antiquus vestigium vester cupiditas tardus pauper aptus vinum aestivus calco. Defaeco cena auxilium est volo clibanus inflammatio voro ut."
+  }
+}

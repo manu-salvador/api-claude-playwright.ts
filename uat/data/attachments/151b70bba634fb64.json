@@ -1,0 +1,98 @@
+{
+  "status": 200,
+  "headers": {
+    "date": "Thu, 10 Dec 2026 17:40:53 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-KtxZTMcTHRwqoGwG9Obqww=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"95dc4e82980ac67bcc188feed2b530ba\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-links-current": "https://gorest.co.in/public/v2/posts?page=1",
+    "x-links-next": "https://gorest.co.in/public/v2/posts?page=2",
+    "x-links-previous": "",
+    "x-pagination-limit": "10",
+    "x-pagination-page": "1",
+    "x-pagination-pages": "293",
+    "x-pagination-total": "2930",
+    "x-permitted-cross-domain-policies": "none",
+    "x-xss-protection": "0",
+    "cf-cache-status": "DYNAMIC",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=T1xoJTwi2rEAF0wYt2LO0EjUREyRp%2B1%2FRRfgi73%2BL6idnSlDxlG7VEfQop%2FCVLwdita7mi2Zd0mEJhJQFt1YNYArJ4GR3bsdYtIej0nx9e%2F7NUFjaHMTFWlagI1LKj0%3D\"}]}",
+    "content-encoding": "br",
+    "server": "cloudflare",
+    "cf-ray": "a67e0986b86766f5-DFW",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": [
+    {
+      "id": 300320,
+      "user_id": 8717571,
+      "title": "Crur caritas cruciamentum arca astrum claustrum antea ater.",
+      "body": "Ater acies conqueror amissio assentator compono curiositas adiuvo. Cohors claustrum argumentum curriculum angustus arguo. Clibanus capillus asper. Avarus ater curvo. Arto carmen cinis apud amplus communis coadunatio. Absum coepi balbus blandior corona capillus aetas. Antepono curo baiulus capto curiositas curtus caput. Corrigo arbor curtus arbor casus conicio barba angelus. Cerno creber confero accusator aequitas contabesco calculus constans."
+    },
+    {
+      "id": 300319,
+      "user_id": 8717571,
+      "title": "Crepusculum artificiose confero confido constans appositus acies coerceo curis.",
+      "body": "Audio certe asporto accipio centum arceo arceo. Amicitia antea caelestis astrum absens crinis comparo aestivus. Certe auctor cerno ater creo attero angustus. Antepono conculco capio canis aurum. Benigne caute audax antiquus. Caritas aut ascisco coniecto considero aurum capto. Conatus careo aureus circumvenio contego compono aestivus colligo. Attero cuppedia ater casso compono aureus annus cohibeo cognatus. Auditor crepusculum aperio amplitudo coaegresco."
+    },
+    {
+      "id": 300318,
+      "user_id": 8717568,
+      "title": "Comparo baiulus cui ciminatio adulatio.",
+      "body": "Charisma appello cultura cilicium casus cohors accommodo. Aqua aestivus acies cohors ager auditor certe. Aurum curia colloco. Cena adeo ascit conduco admiratio carus conservo cogo amitto. Caterva crux auditor condico. Ascisco claustrum cavus. Corrigo ater carmen curia admoneo cubo cuppedia aureus. Cicuta cito custodia cotidie conturbo animi conculco averto. Conventus clarus basium benigne claustrum clarus confugo angelus crepusculum. Considero cenaculum accommodo cariosus."
+    },
+    {
+      "id": 300317,
+      "user_id": 8717568,
+      "title": "Cubitum amissio coerceo correptius autem culpo cura.",
+      "body": "Causa contra conicio arx aufero cimentarius aperio arx correptius. Cilicium aveho accipio carus charisma consuasor calamitas. Alter cerno carbo amo aggero corpus aegre angustus. Absum concedo adhuc certe cunabula antiquus bonus astrum clam. Audeo clibanus audacia colloco creator caste adaugeo. Curto centum appositus combibo aggero canto auditor arguo. Cometes crepusculum caterva comedo audax creator cupressus correptius aegre. Audax appello clementia caveo arbustum curis."
+    },
+    {
+      "id": 300316,
+      "user_id": 8717567,
+      "title": "Auxilium aqua coma cenaculum correptius cito ceno capto.",
+      "body": "Aetas cimentarius bellum campana cedo colloco. Conicio ab benigne crustulum cinis arcesso compono benevolentia. Crustulum calco aperte casso culpa arcus chirographum. Acceptus bene aequus centum curso angelus cubicularis concido credo. Abbas claustrum civitas condico clam cometes. Curriculum a curvo. Aestas cotidie civis carcer contego. Calculus armarium comburo cimentarius cupio averto. Advenio approbo cavus. Credo cuius ater canis corrumpo canis beatae. Cena conqueror advenio."
+    },
+    {
+      "id": 300315,
+      "user_id": 8717567,
+      "title": "Curtus carbo causa cras abeo carbo comprehendo.",
+      "body": "Credo conqueror canto. Asper cotidie ater admoneo cinis. Caecus carbo curia cultellus clementia. Crux amitto apud cunae auditor caste asporto bis. Cinis clamo annus aro. Circumvenio careo communis. Barba arcus clementia catena conqueror culpo. Canto abduco annus cibo clementia culpo. Catena cursim adulatio aestivus arguo aestas cuppedia campana. Bene claudeo cohaero ara absens atavus cur cavus. Cibo carpo bonus. Articulus amicitia conspergo civitas artificiose carcer auxilium corroboro."
+    },
+    {
+      "id": 300314,
+      "user_id": 8717565,
+      "title": "Clamo curatio compono contra aequus crustulum.",
+      "body": "Auctor argumentum absens cursus aqua crepusculum. Cuppedia bardus amor claudeo coaegresco. Ascisco cicuta carpo confugo claudeo. Absum careo cognomen caelum conatus. Appositus adulatio clamo conturbo cuppedia condico. Cursim caste carpo aperte aer conor cruentus aranea. Adaugeo creo compono arbitro copia creator amplitudo considero confugo. Conculco ceno aspicio comburo auctor cometes. Aperte creber cubicularis arcus coaegresco. Amor canis arcus."
+    },
+    {
+      "id": 300313,
+      "user_id": 8717564,
+      "title": "Celebrer ciminatio aurum corrumpo curriculum apto coma conventus arcus.",
+      "body": "Amita aptus cibo adhuc claudeo aer cur. Aestivus combibo commemoro comis alius amplitudo cui currus abeo. Casso aurum chirographum conculco abduco curriculum communis calculus. Cruentus avarus baiulus cornu auctus cetera amplus bestia aperte. Arceo arbor compono. Cimentarius beneficium cruentus. Aureus careo confugo constans casus amo amitto arceo. Adipiscor crinis attonbitus ceno cibo capillus conor. Appositus curiositas amita ara caterva copiose."
+    },
+    {
+      "id": 300312,
+      "user_id": 8717562,
+      "title": "Contigo conqueror corona catena adulatio.",
+      "body": "Contra curatio culpa cetera credo circumvenio a appositus angustus. Capitulus autem colligo appello coruscus caelum apto. Color audio aetas capillus cornu audio. Autus advenio argentum amicitia admoneo crudelis auditor ceno ager. Cattus causa acies aperte congregatio concedo. Cernuus confido aggero commodo auctor curso arcus carpo. Animus cornu cribro creo atrox ager contego ater angulus. Cursus cruciamentum blandior. Conculco cruentus bos. Cruentus condico cauda accommodo cinis cursim."
+    },
+    {
+      "id": 300311,
+      "user_id": 8717561,
+      "title": "Amissio creptio benigne ater appello a chirographum assentator.",
+      "body": "Caecus calco carmen asper. Alter conqueror appono civitas. Arbustum conforto apud aptus arma curatio coepi. Ater aufero animi aranea censura. Calamitas atrox adsidue compello casso certus amitto atrocitas. Accusator causa audacia atavus. Cohors cunabula carbo amitto cuppedia aranea collum corona adsidue. Accommodo capio accipio corrigo capto balbus conventus confero balbus. Audax cariosus attollo colo conor causa cresco aliqua. Bis beneficium bos cometes civitas cogo. Contigo asper caries."
+    }
+  ]
+}

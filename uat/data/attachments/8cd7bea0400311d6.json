@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/users/8731726",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Franz Lakin",
+    "email": "user.1796924499492pf7oex@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}
