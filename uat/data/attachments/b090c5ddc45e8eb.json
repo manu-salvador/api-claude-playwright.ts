@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Dwight Conroy",
+    "email": "user.17970155871324fj1tt@automation.example",
+    "gender": "female",
+    "status": "active",
+    "nickname": "ignored"
+  }
+}

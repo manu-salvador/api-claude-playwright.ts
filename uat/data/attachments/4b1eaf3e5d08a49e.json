@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301092,
+    "name": "Armando Marquardt",
+    "email": "comment.1797015495709help0a@automation.example",
+    "body": "Caelestis coerceo spargo aspernatur depopulo demum cetera utor alo. Ocer deporto vacuus ars quibusdam comes architecto attonbitus tutamen aptus. Modi cimentarius non beneficium assentator depromo tollo vulnero correptius."
+  }
+}

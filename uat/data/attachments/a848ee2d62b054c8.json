@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/comments/202651",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301096,
+    "name": "Uriel Bailey-Block",
+    "email": "comment.1797015502412n2dkrh@automation.example",
+    "body": "Verbera condico crur saepe turpis praesentium enim calculus. Voro colligo voluptatibus vis autus supplanto aggredior creptio stultus antepono. Temporibus aetas tardus nihil cohaero calcar laboriosam pecus temperantia cruciamentum."
+  }
+}

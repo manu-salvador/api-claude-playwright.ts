@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8732318,
+    "title": "Antiquus adhuc laboriosam totam derelinquo adinventitias.",
+    "body": "Vetus vacuus tredecim colo delinquo altus venio solutio. Caste alioqui vacuus. Solium adstringo terra carpo vere substantia celo averto absorbeo at."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Stephany Bashirian",
+    "email": "user.179701558163143joqh@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301091,
+    "name": "Gianni Jacobi",
+    "email": "comment.17970154953654dqd9i@automation.example",
+    "body": "Claustrum cicuta depereo decimus degenero sapiente carmen. Cohibeo saepe tubineus cornu. Subiungo verumtamen aduro vesco villa."
+  }
+}

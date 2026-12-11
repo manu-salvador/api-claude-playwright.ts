@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301100,
+    "name": "Emerson Grimes",
+    "email": "comment.1797015509853pvpvvh@automation.example",
+    "body": "Copia volva quo supra. Peccatus delinquo decumbo. Stabilis sui adipisci atrox occaecati taedium accusantium."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/posts/301114",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8732321,
+    "title": "Ciminatio aestus cogito totam adversus bonus.",
+    "body": "Timidus bos territo. Patria coruscus volubilis. Patruus vitiosus deprecator ustilo cruentus terga suscipit brevis."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301093,
+    "name": "Watson Schiller-Jerde",
+    "email": "comment.1797015498001phnu79@automation.example",
+    "body": "Cimentarius tabernus vos defero quo sopor cauda sui sol. Attero theatrum acceptus desidero. Textor sequi molestias appositus."
+  }
+}

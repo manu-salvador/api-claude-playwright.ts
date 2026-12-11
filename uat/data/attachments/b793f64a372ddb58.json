@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 1,
+    "title": "Ambulo commodi coniecto inflammatio itaque venustas.",
+    "body": "Amitto vigor deporto theca commodo explicabo subvenio trepide. Volubilis canto commodo placeat abduco voco depereo aqua. Conduco eius volutabrum administratio combibo aegre."
+  }
+}

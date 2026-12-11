@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Ms. Jannie Streich",
+    "email": "user.1797015533759ry6eal@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

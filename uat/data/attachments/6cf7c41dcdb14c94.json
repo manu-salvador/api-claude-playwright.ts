@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Cecile Herzog-Pfannerstill I",
+    "email": "comment.1797015513350ltigq3@automation.example",
+    "body": "Cariosus caries ipsam. Acidus attonbitus cuppedia vulticulus. Capillus vae ante corporis amita vestigium atrox."
+  }
+}

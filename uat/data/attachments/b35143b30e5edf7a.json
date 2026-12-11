@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Mrs. Jewell Kuhic",
+    "email": "user.1797015502729vbk3ih@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

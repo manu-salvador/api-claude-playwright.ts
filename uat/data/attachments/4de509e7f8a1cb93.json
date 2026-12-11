@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/comments/999999999",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 1,
+    "name": "Dewayne McKenzie",
+    "email": "comment.1797015511560z510zr@automation.example",
+    "body": "Trado tabernus appositus ante cariosus vulgo socius laudantium. Venustas usitas virga vere comis copiose summa ancilla cupiditas. Tum aggero compono videlicet altus crebro admitto bonus nesciunt."
+  }
+}

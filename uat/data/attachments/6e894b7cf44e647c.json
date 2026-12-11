@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Rodger Krajcik",
+    "email": "user.1797015584394wy2e28@automation.example",
+    "gender": "",
+    "status": "active"
+  }
+}

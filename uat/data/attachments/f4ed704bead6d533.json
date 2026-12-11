@@ -1,0 +1,38 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Fri, 11 Dec 2026 18:58:49 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "253",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-dOF0Gftdc8FUfqK/DaOScw=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"5d02ad47e586fc1a845036333165c606\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/posts/301112",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "243",
+    "x-ratelimit-reset": "11",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=u5F1bo%2FYDI7NvQW0jkIZdtH8mtsu8oj2E%2BKjxb9EZn2%2FN2ptP2H5FHbc4%2BpWjbUdzphhVTsVi0G9SRVoYZybBHF%2F4o7zFbiBE0R6JwJAY25a0POS3pocPtKm%2BbVlzKU%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a686b913e949da1e-DFW",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 301112,
+    "user_id": 8732320,
+    "title": "Quis tepesco laboriosam debilito umquam color.",
+    "body": "Termes volva avarus thermae placeat somnus voro infit deprecator deprecator. Synagoga aperio apud copia aliquam vobis. Facilis suscipio aspernatur uterque."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Ms. Imelda Swift",
+    "email": "user.1797015524566l2f240@automation.example",
+    "gender": "male",
+    "status": "inactive"
+  }
+}

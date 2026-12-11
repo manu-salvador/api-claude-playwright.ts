@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/todos",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8732330,
+    "title": "Curiositas stipes tardus cariosus desipio denique.",
+    "due_on": "2026-12-21",
+    "status": "completed"
+  }
+}

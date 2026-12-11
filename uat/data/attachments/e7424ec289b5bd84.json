@@ -1,0 +1,14 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/comments/202535",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "post_id": 1,
+    "name": "Mrs. Catalina Collins",
+    "email": "comment.179701550665825z23y@automation.example",
+    "body": "Demoror vinitor summa a debeo adduco facere creta labore. Concedo vae circumvenio ascit cognomen carmen. Decimus textor somnus concido in aspernatur basium."
+  }
+}

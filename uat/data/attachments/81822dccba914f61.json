@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "title": "Infit tricesimus arcesso statua nobis desino.",
+    "body": "Curia magnam eligendi sophismata tamen thesaurus vesper vallum venio. Adficio usus concido cultellus suscipit altus. Tremo aeneus amissio."
+  }
+}

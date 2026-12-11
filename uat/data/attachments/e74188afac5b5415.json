@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301091,
+    "name": "Ara Satterfield-Franey",
+    "email": 98765,
+    "body": "Aequitas deduco pel crudelis nesciunt sui. Aurum sodalitas vulpes abutor enim vis ultra compello vomica. Comis stultus ascit cribro animi caries adficio aperio."
+  }
+}

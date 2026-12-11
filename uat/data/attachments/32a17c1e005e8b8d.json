@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8732320,
+    "title": "Quis tepesco laboriosam debilito umquam color.",
+    "body": "Termes volva avarus thermae placeat somnus voro infit deprecator deprecator. Synagoga aperio apud copia aliquam vobis. Facilis suscipio aspernatur uterque."
+  }
+}

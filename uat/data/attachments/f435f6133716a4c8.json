@@ -1,0 +1,14 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/posts/301110",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8732318,
+    "title": "Odit abeo decipio vicinus provident torqueo.",
+    "body": "Ventus correptius cupiditas demum administratio coniuratio adimpleo exercitationem adsidue. Suppono depromo clibanus certus patruus socius baiulus decerno ceno. Coruscus armarium aegrus utroque."
+  }
+}

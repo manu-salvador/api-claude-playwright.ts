@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301090,
+    "name": "Wilbur Rempel",
+    "email": "comment.1797015493137xr7zrs@automation.example",
+    "body": "Minima apud annus assumenda desino canis tutamen enim ambulo. Verto adduco vix. Caterva tepesco harum accusator deripio trans asporto cerno coniecto summa."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Jim Schiller",
+    "email": "user.179701558869283407r@automation.example",
+    "gender": "MALE_X",
+    "status": "inactive"
+  }
+}

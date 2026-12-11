@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 999999999,
+    "name": "Jeanette Davis",
+    "email": "comment.1797015514705ibws5g@automation.example",
+    "body": "Aspernatur claro alioqui sodalitas deficio. Attonbitus summisse basium uredo quia quidem. Tyrannus volva verecundia."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301097,
+    "name": "Mr. Hassie Gusikowski",
+    "email": "comment.1797015503425i9yrw8@automation.example",
+    "body": "Contra vomito calco vobis atavus absorbeo suffragium voco. Apud sordeo commemoro admiratio viriliter aetas officiis cui eligendi stultus. Abutor quisquam suffoco volaticus cena decet aurum vulpes."
+  }
+}

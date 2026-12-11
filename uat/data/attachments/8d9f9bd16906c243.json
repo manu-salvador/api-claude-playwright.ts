@@ -1,0 +1,56 @@
+{
+  "status": 200,
+  "headers": {
+    "date": "Fri, 11 Dec 2026 18:58:38 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-Xo0RaIlb/9j9t1opsBW3hQ=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"4e2b5b2977a05c3ea1def1a20fb4a94b\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-links-current": "https://gorest.co.in/public/v2/posts?page=1",
+    "x-links-next": "https://gorest.co.in/public/v2/posts?page=2",
+    "x-links-previous": "",
+    "x-pagination-limit": "3",
+    "x-pagination-page": "1",
+    "x-pagination-pages": "977",
+    "x-pagination-total": "2930",
+    "x-permitted-cross-domain-policies": "none",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=haUX4PS%2F2Qyi5ktJsiep0YZHcATk06nb5%2ByRYzvFDTK14cAK5D2V6i32Pu8910%2BtY8tVSnUsJypDvYf82nZQb53XCukZzVoAI9C3Fur8bzAhWMLFpZNRliyH8oKExaM%3D\"}]}",
+    "content-encoding": "br",
+    "server": "cloudflare",
+    "cf-ray": "a686b8ca8d7a18aa-CMH",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": [
+    {
+      "id": 300320,
+      "user_id": 8717571,
+      "title": "Crur caritas cruciamentum arca astrum claustrum antea ater.",
+      "body": "Ater acies conqueror amissio assentator compono curiositas adiuvo. Cohors claustrum argumentum curriculum angustus arguo. Clibanus capillus asper. Avarus ater curvo. Arto carmen cinis apud amplus communis coadunatio. Absum coepi balbus blandior corona capillus aetas. Antepono curo baiulus capto curiositas curtus caput. Corrigo arbor curtus arbor casus conicio barba angelus. Cerno creber confero accusator aequitas contabesco calculus constans."
+    },
+    {
+      "id": 300319,
+      "user_id": 8717571,
+      "title": "Crepusculum artificiose confero confido constans appositus acies coerceo curis.",
+      "body": "Audio certe asporto accipio centum arceo arceo. Amicitia antea caelestis astrum absens crinis comparo aestivus. Certe auctor cerno ater creo attero angustus. Antepono conculco capio canis aurum. Benigne caute audax antiquus. Caritas aut ascisco coniecto considero aurum capto. Conatus careo aureus circumvenio contego compono aestivus colligo. Attero cuppedia ater casso compono aureus annus cohibeo cognatus. Auditor crepusculum aperio amplitudo coaegresco."
+    },
+    {
+      "id": 300318,
+      "user_id": 8717568,
+      "title": "Comparo baiulus cui ciminatio adulatio.",
+      "body": "Charisma appello cultura cilicium casus cohors accommodo. Aqua aestivus acies cohors ager auditor certe. Aurum curia colloco. Cena adeo ascit conduco admiratio carus conservo cogo amitto. Caterva crux auditor condico. Ascisco claustrum cavus. Corrigo ater carmen curia admoneo cubo cuppedia aureus. Cicuta cito custodia cotidie conturbo animi conculco averto. Conventus clarus basium benigne claustrum clarus confugo angelus crepusculum. Considero cenaculum accommodo cariosus."
+    }
+  ]
+}

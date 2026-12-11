@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301091,
+    "name": "Perry Paucek",
+    "email": "comment.17970154957953mlb5a@automation.example",
+    "body": "Confero atqui caste decens cum surgo exercitationem arbitro. Saepe volutabrum cibus ager assentator curriculum deleniti toties conventus coadunatio. Audacia apud sublime adsidue."
+  }
+}

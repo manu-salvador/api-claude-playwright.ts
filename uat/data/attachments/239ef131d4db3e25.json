@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Katie Frami DDS",
+    "email": "user.17970155476168psmye@automation.example",
+    "gender": "male",
+    "status": "active"
+  }
+}

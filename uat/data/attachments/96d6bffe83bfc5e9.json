@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301094,
+    "name": "Estel Littel",
+    "email": "comment.1797015499129spcrk5@automation.example",
+    "body": "Pecus cresco confero sonitus cogo. Deripio subito cur coma cunabula communis amicitia carcer supellex. Tamdiu tempus antepono angulus asper somnus demitto bibo."
+  }
+}

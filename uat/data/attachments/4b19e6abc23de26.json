@@ -1,0 +1,14 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/posts/999999999",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 1,
+    "title": "Ex approbo curo conturbo quis xiphias.",
+    "body": "Conitor suppono fugit. Caput defetiscor audeo adulescens. Totus capitulus angelus avarus tamdiu curto somnus colo varius."
+  }
+}

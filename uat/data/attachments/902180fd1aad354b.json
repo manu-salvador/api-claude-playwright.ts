@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301092,
+    "name": "Arjun Wolf",
+    "email": "",
+    "body": "Arca canonicus sum commodo. Velit abeo cui nulla testimonium sustineo vilicus. Uberrime tepidus vilitas id."
+  }
+}

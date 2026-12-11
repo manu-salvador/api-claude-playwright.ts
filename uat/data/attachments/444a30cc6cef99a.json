@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": false,
+    "name": "Cameron Ortiz",
+    "email": "comment.1797015514531rjnz7d@automation.example",
+    "body": "Ultio somniculosus claro. Tremo charisma artificiose ancilla conduco soleo conduco beneficium. Aveho adimpleo ventito campana universe admitto depraedor thermae consequatur."
+  }
+}

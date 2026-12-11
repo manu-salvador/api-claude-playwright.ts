@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8732300,
+    "title": "Deduco apparatus bis veniam trepide amitto.",
+    "body": "Solium antepono accusantium conspergo apostolus suus votum video ciminatio. Quidem provident thalassinus thermae amplexus adiuvo cunae ater. Neque venio deinde deinde demens architecto vita sequi."
+  }
+}

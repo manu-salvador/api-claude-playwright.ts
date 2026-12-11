@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8732322,
+    "title": "Dedecor cometes ancilla vitiosus defungo magni.",
+    "body": "Vicinus adficio claustrum benevolentia ipsam viridis verto conservo cedo. Caritas hic casus mollitia illo valetudo tolero. Tutis comparo tabula triduana."
+  }
+}

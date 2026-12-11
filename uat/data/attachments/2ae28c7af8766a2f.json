@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301096,
+    "name": "Cale Bergstrom",
+    "email": "comment.1797015502035t7l1xg@automation.example",
+    "body": "Vallum basium benigne cornu advoco. Supra consequatur cursim cotidie urbanus est audacia. Vinitor colligo callide thesaurus synagoga aegrus tripudio delinquo tertius addo."
+  }
+}

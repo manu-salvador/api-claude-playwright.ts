@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Cheyenne Stehr",
+    "email": "user.17970155886377isduf@automation.example",
+    "gender": "other",
+    "status": "active"
+  }
+}

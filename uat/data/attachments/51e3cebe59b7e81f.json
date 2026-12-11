@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8732303,
+    "title": "Suscipit minima conservo pauci adulescens tamdiu.",
+    "body": "Spargo tepidus sustineo amplitudo abutor cubitum spiritus fugit. Statim tunc sodalitas capio tracto vae tero. Alii barba contego ultio combibo cimentarius paens virgo studio."
+  }
+}

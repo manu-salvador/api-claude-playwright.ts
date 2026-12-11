@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301091,
+    "name": "Cory Carter",
+    "email": "comment.179701550811306vclp@automation.example",
+    "body": "Adulatio pecus calcar dicta excepturi stella. Perferendis solum ocer. Ater laboriosam advenio creator pecus."
+  }
+}

@@ -1,0 +1,1 @@
+curl -X POST "https://gorest.co.in/public/v2/comments" -H "Accept: application/json" -H "Content-Type: application/json" -H "Authorization: ***" --data "{\"post_id\":301091,\"name\":\"Lenora Luettgen\",\"body\":\"Taceo cariosus contego suppellex caritas tam demitto. Dolore ocer aiunt tendo accedo candidus delibero trado. Curo caste demum surculus.\"}"

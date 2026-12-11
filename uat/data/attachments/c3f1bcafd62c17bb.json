@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8732307,
+    "title": "Speculum virtus umerus carbo auxilium cupiditas.",
+    "body": "Atqui cras solium. Cuius accusamus conscendo apparatus bos perspiciatis. Sortitus vinum demitto chirographum tertius."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Angelo Hodkiewicz",
+    "email": "user.1797015548860fey7ah@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

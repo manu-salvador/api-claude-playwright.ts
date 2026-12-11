@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8732313,
+    "title": "Cruciamentum virgo admoveo odio iusto cras.",
+    "body": "Abbas desolo decumbo arx cometes tracto tenus venio argumentum virga. Dolores solio conservo. Stillicidium advoco inflammatio conqueror aptus amo vero praesentium vaco vinculum."
+  }
+}

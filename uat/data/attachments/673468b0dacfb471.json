@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301099,
+    "name": "Patience Stiedemann PhD",
+    "email": "comment.1797015509628t2yaom@automation.example",
+    "body": "Est teneo sufficio demens atrox adinventitias. Umquam consuasor cerno depono decet deserunt. Aureus decimus curis."
+  }
+}

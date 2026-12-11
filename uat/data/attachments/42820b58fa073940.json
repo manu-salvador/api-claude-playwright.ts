@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301095,
+    "name": "Amaya Schiller",
+    "email": "comment.1797015500923a4cnh6@automation.example",
+    "body": "Cupiditas voluptas ullam cuius delinquo deorsum. Rerum catena triumphus ipsam crustulum desipio tergum. Maiores testimonium aedificium demum."
+  }
+}

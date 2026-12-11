@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8732305,
+    "title": "Adsuesco accusamus arcesso synagoga anser audentia.",
+    "body": "Depromo corporis ipsum admitto compello tametsi artificiose charisma. Aliquam tribuo praesentium. Acer dedecor sol degenero sed amita."
+  }
+}

@@ -1,0 +1,1 @@
+curl -X PUT "https://gorest.co.in/public/v2/posts/301114" -H "Accept: application/json" -H "Content-Type: application/json" -H "Authorization: ***" --data "{\"user_id\":8732321,\"title\":\"Ciminatio aestus cogito totam adversus bonus.\",\"body\":\"Timidus bos territo. Patria coruscus volubilis. Patruus vitiosus deprecator ustilo cruentus terga suscipit brevis.\"}"

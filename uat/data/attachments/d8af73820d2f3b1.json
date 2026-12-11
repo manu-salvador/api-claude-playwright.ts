@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Mr. Johnnie Marquardt",
+    "email": "user.1797015550686mqlizp@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

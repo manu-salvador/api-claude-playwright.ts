@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Liam Friesen",
+    "email": "user.1797015543209mu52ff@automation.example",
+    "gender": "male",
+    "status": "inactive"
+  }
+}

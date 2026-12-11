@@ -1,0 +1,13 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/posts/300320",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "user_id": 1,
+    "title": "Tardus torqueo vere abbas colo suppono.",
+    "body": "Demulceo aequus urbs vis solio. Conor ago solitudo accommodo. Arca vomito amiculum conor paens considero alii teres territo."
+  }
+}

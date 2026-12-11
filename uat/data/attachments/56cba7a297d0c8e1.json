@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301089,
+    "name": "Dr. Jeanie Koss",
+    "email": "comment.1797015492226qv8wup@automation.example",
+    "body": "Acsi atqui dolorum cruciamentum supellex absens. Constans carmen aperte praesentium excepturi territo sumptus ambulo turba aliqua. Baiulus cubitum congregatio."
+  }
+}

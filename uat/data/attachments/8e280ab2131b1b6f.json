@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/users/8732347",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Donavon Koch",
+    "email": "user.1797015575048n1h24l@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301105,
+    "name": "Mr. Doyle Kautzer Jr.",
+    "email": "comment.1797015522770cutb97@automation.example",
+    "body": "Vester subseco vulnero urbs autem tamquam baiulus. Adimpleo conspergo tabernus. Adflicto ullam volup victus."
+  }
+}

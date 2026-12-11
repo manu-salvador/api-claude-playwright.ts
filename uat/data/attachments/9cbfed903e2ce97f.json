@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Rosella Nikolaus V",
+    "email": "user.1797015581010rmiqeq@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8732315,
+    "title": "Volo tenax cognatus atavus arbor debilito.",
+    "body": "Valeo ciminatio fuga basium virga aro spes volaticus tametsi spiculum. Quia decimus aranea adsum. Sublime voveo civitas timor cubitum thymbra cauda vere sint vestrum."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8732302,
+    "title": "Recusandae commemoro umquam totus auxilium ratione.",
+    "body": "Stella umquam caveo. Tremo vulariter tamquam harum illo qui. Audentia consuasor beatus supplanto depromo odit iusto depono creta amiculum."
+  }
+}

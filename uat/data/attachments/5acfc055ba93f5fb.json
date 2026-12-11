@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301091,
+    "name": "Lenora Luettgen",
+    "body": "Taceo cariosus contego suppellex caritas tam demitto. Dolore ocer aiunt tendo accedo candidus delibero trado. Curo caste demum surculus."
+  }
+}
