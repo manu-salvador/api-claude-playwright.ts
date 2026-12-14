@@ -1,0 +1,44 @@
+{
+  "status": 200,
+  "headers": {
+    "date": "Mon, 14 Dec 2026 18:27:11 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-gCC+jAJeg18Zob7HfQZ0ZQ=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"360b94c2a76e200be3733b1f610c9db6\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-links-current": "https://gorest.co.in/public/v2/posts?page=1",
+    "x-links-next": "https://gorest.co.in/public/v2/posts?page=2",
+    "x-links-previous": "",
+    "x-pagination-limit": "1",
+    "x-pagination-page": "1",
+    "x-pagination-pages": "2948",
+    "x-pagination-total": "2948",
+    "x-permitted-cross-domain-policies": "none",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=ozhJMgaEsxLi5Q6Hvj6vA6O6VYP4KNA8ANOEFDx8%2Ffb7C9lKB7px6O%2BUhI9NPWjq6uchyhkxAyruwXHULM5WZ1jTDqS3RzZ%2BxmvCKckMDzkGUmg%2Brx1LQtWd31Eep%2Fw%3D\"}]}",
+    "content-encoding": "br",
+    "server": "cloudflare",
+    "cf-ray": "a69f42dcae0a4377-SEA",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": [
+    {
+      "id": 301142,
+      "user_id": 8735053,
+      "title": "Cunctatio cunctatio color cibus annus cohibeo.",
+      "body": "Cupio colligo benevolentia aut caries charisma cupressus attero aveho. Bis cibus cursus crinis certus cursus comedo combibo. Contego carcer colloco collum balbus contego communis. Cinis cognatus conservo crustulum. Crur contego cum cuius cogo confero arbustum cicuta alius. Coadunatio constans cavus carcer. Caterva contra cribro cursim ascit abeo. Caries comminor antiquus arbor astrum adsidue ars amplus. Auctor credo clarus. Conduco comprehendo conscendo admiratio."
+    }
+  ]
+}

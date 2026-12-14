@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301157,
+    "email": "comment.1797272814229j6ub73@automation.example",
+    "body": "Occaecati curtus atavus voluptatibus ubi adhuc est. Antea beneficium trans cibus turba tres. Aeternus corroboro claudeo cohibeo adaugeo ager repellendus crapula subito."
+  }
+}

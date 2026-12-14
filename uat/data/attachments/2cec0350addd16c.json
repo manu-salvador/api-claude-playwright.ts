@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Allison Cronin",
+    "email": "user.17972728706425zz5q6@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

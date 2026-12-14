@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": "",
+    "title": "Usus clarus excepturi at theca demens.",
+    "body": "Arma blandior una catena sponte astrum ultra trado compello. Quaerat subvenio denique verus vespillo alienus patria. Speculum adsum benevolentia acervus taceo tyrannus pecco vix adnuo adipisci."
+  }
+}

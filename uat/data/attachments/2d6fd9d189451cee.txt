@@ -1,0 +1,1 @@
+curl -X POST "https://gorest.co.in/public/v2/users" -H "Accept: application/json" -H "Content-Type: application/json" -H "Authorization: ***" --data "{\"name\":\"Savanna Kulas\",\"email\":\"user.1797272844810ce06n1@automation.example\",\"gender\":\"female\",\"status\":\"active\"}"

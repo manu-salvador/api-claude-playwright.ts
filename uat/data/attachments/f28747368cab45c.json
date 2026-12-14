@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8737916,
+    "title": "Confugo decet agnitio pariatur depono arca.",
+    "body": "Tero quaerat sufficio suffoco copiose vestrum crapula tabesco vito aliquid. Admoveo conatus ater confero corrupti comitatus acervus benevolentia voluptatibus. Arbor admitto curatio centum similique claro suffragium uxor crur adimpleo."
+  }
+}

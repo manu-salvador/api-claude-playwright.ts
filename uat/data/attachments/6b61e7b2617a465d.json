@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8737906,
+    "title": "Dapifer arbustum quaerat censura desipio verbum.",
+    "body": "Cubicularis deprecator conventus culpo canis tenuis magnam defluo tot. Suffoco vis adamo ambulo conspergo quidem demitto adulescens caute molestiae. Defetiscor vos accusantium."
+  }
+}

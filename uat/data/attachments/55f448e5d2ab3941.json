@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "title": "Acceptus culpo accommodo viridis surculus ullam.",
+    "body": "Demo concedo vicinus. Venia tum supplanto tametsi amiculum altus. Speciosus decretum auxilium."
+  }
+}

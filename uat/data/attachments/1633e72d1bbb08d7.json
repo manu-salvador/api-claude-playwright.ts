@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8737928,
+    "title": "Crepusculum ante vulgivagus animi curiositas adipiscor.",
+    "body": "Titulus cupiditas virga coaegresco cervus aufero ubi. Vitae denego delectatio timor. Tertius acsi civitas armarium cunae solio."
+  }
+}

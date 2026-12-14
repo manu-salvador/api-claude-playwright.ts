@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301157,
+    "name": "Mrs. Caterina Toy",
+    "email": "comment.1797272795455he2dhy@automation.example",
+    "body": "Pauper creator super. Aestas addo sonitus nisi uterque. Creator totam vicinus vilis voveo tamisium."
+  }
+}

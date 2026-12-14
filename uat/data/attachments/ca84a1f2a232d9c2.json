@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8737915,
+    "title": "Talio suspendo desolo paens votum viscus.",
+    "body": "Desipio tendo ut summa verus cavus tempus aufero. Conservo cogo reprehenderit demergo aeneus. Fuga cerno cumque vulnus causa alienus."
+  }
+}

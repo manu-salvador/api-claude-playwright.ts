@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301157,
+    "name": "Kyler Cruickshank",
+    "email": "comment.17972728145929iso5z@automation.example"
+  }
+}

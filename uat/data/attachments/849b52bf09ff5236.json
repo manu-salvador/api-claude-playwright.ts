@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301158,
+    "name": "Breana Rolfson",
+    "email": 98765,
+    "body": "Pecco crur vulnus voveo subito est asper peior. Artificiose via callide adversus calcar. Laboriosam vigor sumptus demonstro virga conicio angulus maxime apto."
+  }
+}

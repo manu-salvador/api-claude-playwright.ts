@@ -1,0 +1,14 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/users/8735044",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "name": "Louvenia Schulist",
+    "email": "user.17972728775107v4cz0@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

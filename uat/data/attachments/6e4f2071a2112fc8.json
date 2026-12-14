@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": "abc",
+    "name": "Cesar Hahn",
+    "email": "comment.1797272814981bgelal@automation.example",
+    "body": "Bestia averto copiose canis. Confugo tardus vae timidus laudantium vergo caveo aliquam utor. Ab deprecator capillus."
+  }
+}

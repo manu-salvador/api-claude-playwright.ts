@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301161,
+    "name": "Henriette Krajcik",
+    "email": "comment.1797272802041ll8bl8@automation.example",
+    "body": "Alter nemo cunae argentum sponte. Terror vere careo validus defessus crudelis. Degenero copia tremo."
+  }
+}

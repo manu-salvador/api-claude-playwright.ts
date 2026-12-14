@@ -1,0 +1,14 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/comments/202683",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "post_id": 1,
+    "name": "Charlotte Green I",
+    "email": "comment.1797272807116b6ea32@automation.example",
+    "body": "Aiunt crustulum caterva cura degenero uredo taceo desidero. Adfero amoveo victus cui. Absorbeo termes abstergo iste teres solvo cresco."
+  }
+}

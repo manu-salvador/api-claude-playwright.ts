@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301163,
+    "name": "Laisha Fay V",
+    "email": "comment.17972728046156i1jzw@automation.example",
+    "body": "Decor aureus blandior defluo celebrer totam tam cubo derelinquo. Architecto arbustum sed argentum. Crux tam similique carmen amiculum."
+  }
+}

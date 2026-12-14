@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8737931,
+    "title": "Thermae alii celebrer laboriosam eaque tribuo.",
+    "body": "Allatus deficio vorago temporibus super creptio vel defluo. Vinco absconditus illum animadverto animi vulpes torqueo utilis. Creta turba deludo armarium cauda denego thermae atrocitas teneo quam."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8737908,
+    "title": "",
+    "body": "Denique adsum corona ipsa urbs supplanto. Alii stillicidium teres comparo allatus suscipit. Cunae crur tenax cetera cresco coaegresco quos vigor ullam."
+  }
+}

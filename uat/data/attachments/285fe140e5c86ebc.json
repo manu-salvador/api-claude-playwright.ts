@@ -1,0 +1,38 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Mon, 14 Dec 2026 18:26:59 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "209",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-gXH1RJuOpp7XmQOaPSGpdQ=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"18e140ea704575aac21cc2c60a6bb920\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/posts/301167",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "278",
+    "x-ratelimit-reset": "4",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=nu5P1Xgz0nefhkw8FUlRP8i3otrQFnY%2FlnjuXr0oLzcf4SyoAOu%2FqIt82GWqwv1IVkZMT7dRuOZY%2BLSkGhR%2B660%2BfL63gIGCd6XVKPUNjAjSxkeqTZ9mwIo5JjG%2FGZ8%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a69f4290aac898b2-SEA",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 301167,
+    "user_id": 8737918,
+    "title": "Vallum textilis acervus aureus patrocinor maxime.",
+    "body": "Alias odio conforto desparatus fugiat dolores. Abutor stultus valeo thymbra. Vociferor crux ocer verumtamen."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 1,
+    "name": "Carlee Douglas",
+    "email": "comment.1797272807826w4hyse@automation.example",
+    "body": "Verecundia comptus abeo aiunt. Cimentarius aut acsi contabesco tamisium validus. Cursus clarus repellat."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8737923,
+    "title": "Spes valde vulgo voro cedo tergiversatio.",
+    "body": "Triduana ascisco et viriliter. Utrimque calco tero subiungo aeneus carcer suggero volo. Curto laboriosam iste adduco cometes."
+  }
+}

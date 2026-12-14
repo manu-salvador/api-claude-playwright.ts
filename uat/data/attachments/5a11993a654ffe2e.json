@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8737925,
+    "title": "Arceo adflicto chirographum adimpleo defetiscor torqueo.",
+    "body": "Videlicet delibero at optio articulus tabgo vitium demulceo barba. Temporibus cometes beneficium vere. Circumvenio patrocinor culpo officia ultio."
+  }
+}

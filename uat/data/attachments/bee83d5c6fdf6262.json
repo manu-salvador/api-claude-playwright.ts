@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301158,
+    "name": "Vita McGlynn",
+    "email": "comment.17972727967059indus@automation.example",
+    "body": "Cenaculum molestias vestrum patruus spiritus angulus veritas temperantia tempus. Acsi vitium acervus causa totam cado constans taedium. Desipio urbanus sto charisma comes vulpes aperio aegrotatio arma ait."
+  }
+}

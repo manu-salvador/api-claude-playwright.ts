@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/comments/202713",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301162,
+    "name": "Mariana Moore",
+    "email": "comment.179727280252942wi84@automation.example",
+    "body": "Soluta validus aer absens timor. Usque rerum dolorum caveo reprehenderit. Derideo paulatim uxor sunt tripudio."
+  }
+}

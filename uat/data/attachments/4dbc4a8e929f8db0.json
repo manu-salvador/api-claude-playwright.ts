@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 999999999,
+    "title": "Ea sursum vespillo celo vulgaris arto.",
+    "body": "Aestivus ullus ceno vespillo admoveo toties atrocitas. Adficio odio reprehenderit tabula crustulum vulgivagus soleo. Cicuta defleo aeneus."
+  }
+}

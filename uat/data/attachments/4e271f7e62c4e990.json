@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301160,
+    "name": "Eloise Kohler",
+    "email": "comment.1797272799862fmhaoh@automation.example",
+    "body": "Carpo tego attonbitus teneo fugit deorsum illum universe comburo. Thema clamo asper. Bestia quibusdam illum."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/posts/301180",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8737931,
+    "title": "Decumbo itaque convoco subito candidus iste.",
+    "body": "Aeneus theatrum suffragium alius convoco ustulo spiritus corpus. Vado sint maxime possimus. Depereo denego accedo conforto tracto ipsam."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8737921,
+    "title": "Certus delectus amaritudo cibo optio allatus.",
+    "body": "Supra sum succurro bestia hic pauci appono vivo sint. Asperiores ambitus ait creptio tenax usitas. Decet vulgivagus desidero."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301164,
+    "name": "Thea Klein Sr.",
+    "email": "comment.1797272804911eltwni@automation.example",
+    "body": "Arcesso urbs aedificium repellat tantum abeo temptatio velut volutabrum blanditiis. Adfero attollo aedificium clibanus tam defungo conscendo terreo accusantium exercitationem. Capio commodo quam."
+  }
+}

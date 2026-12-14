@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301158,
+    "name": "Abigale VonRueden",
+    "body": "Creptio vito tenetur careo cena modi cohibeo tempore sollers arceo. Caste acsi tamisium tametsi vigilo. Avarus vetus delectatio peccatus placeat."
+  }
+}

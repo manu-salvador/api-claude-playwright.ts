@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Tate Wehner-Wyman",
+    "email": "user.1797272809436bwn54t@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

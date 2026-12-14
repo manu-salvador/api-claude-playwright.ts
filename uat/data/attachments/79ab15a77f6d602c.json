@@ -1,0 +1,39 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Mon, 14 Dec 2026 18:26:45 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "316",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-H3/0Heh6H8t7JwUgUezf4Q=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"612c30ad7b7b22eeadf76e8d1dc40036\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/comments/202715",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "278",
+    "x-ratelimit-reset": "4",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=StDX1YHtQaO1VvR9ClH%2F3UUr6UIFQB0AOJz5jbUVKr25zibMD9VSOS90y%2BE9j%2FvCCQ%2Bc2FrDfVoNcs3NxynRkRJZJeL%2F1WnwCBvbCp2B2xZ8MS5Wfq6kKVskuxBh2oE%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a69f4236bfe9532b-SEA",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 202715,
+    "post_id": 301164,
+    "name": "Thea Klein Sr.",
+    "email": "comment.1797272804911eltwni@automation.example",
+    "body": "Arcesso urbs aedificium repellat tantum abeo temptatio velut volutabrum blanditiis. Adfero attollo aedificium clibanus tam defungo conscendo terreo accusantium exercitationem. Capio commodo quam."
+  }
+}

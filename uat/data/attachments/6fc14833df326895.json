@@ -1,0 +1,38 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Mon, 14 Dec 2026 18:26:42 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "240",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-E+b1NfEhS20Iw13wvBLmvA=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"a7706a794bb0c9793adcbd4f6bef024c\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/posts/301162",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "285",
+    "x-ratelimit-reset": "3",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=zvQk5F7wJshBK86fW4Br4aMc8dFSJ9xWsW7IEZiS%2Bmk0vcy2nO8tqi6UPIWx7u5dvehaQ%2FC%2BEJ3mpIO6AvOIW7LI6uxXjPV%2FXtdQtQwlzjQeqnb1%2BNIs%2BMF6abZt2fE%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a69f42237d4c5191-SEA",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 301162,
+    "user_id": 8737913,
+    "title": "Usus blandior abstergo ante agnitio absconditus.",
+    "body": "Deleo cinis vulnero laborum textilis pauper claro thesaurus cometes. Decor calculus animadverto usitas velum theatrum. Laudantium ago porro."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/comments/999999999",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 1,
+    "name": "Kenyon Greenfelder",
+    "email": "comment.1797272811991lklz5m@automation.example",
+    "body": "Paens via bonus solium sublime amplitudo amplitudo sum asperiores tero. Error sub corroboro non arcesso. Textor acies ater alioqui vindico ara quibusdam."
+  }
+}

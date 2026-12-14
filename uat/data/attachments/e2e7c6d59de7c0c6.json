@@ -1,0 +1,56 @@
+{
+  "status": 200,
+  "headers": {
+    "date": "Mon, 14 Dec 2026 18:26:58 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-+M/9gl8lH31eoemUpqiomA=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"21cce07ac0d93e7a6be586d01152c21c\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-links-current": "https://gorest.co.in/public/v2/posts?page=1",
+    "x-links-next": "https://gorest.co.in/public/v2/posts?page=2",
+    "x-links-previous": "",
+    "x-pagination-limit": "3",
+    "x-pagination-page": "1",
+    "x-pagination-pages": "983",
+    "x-pagination-total": "2948",
+    "x-permitted-cross-domain-policies": "none",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=341EAXUTxawPxlj1Zk4MjvN6gBFOBdt0C2tlx38xn3tvEL%2Bvyce53C6YKGJUBYiMZsHRYwyulh1KERJF%2B9NpOhXuGm1jtSizKLdQKuoJPoUun8onbUBULDbQKDM5%2Fhw%3D\"}]}",
+    "content-encoding": "br",
+    "server": "cloudflare",
+    "cf-ray": "a69f428c6b55ec17-SEA",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": [
+    {
+      "id": 301142,
+      "user_id": 8735053,
+      "title": "Cunctatio cunctatio color cibus annus cohibeo.",
+      "body": "Cupio colligo benevolentia aut caries charisma cupressus attero aveho. Bis cibus cursus crinis certus cursus comedo combibo. Contego carcer colloco collum balbus contego communis. Cinis cognatus conservo crustulum. Crur contego cum cuius cogo confero arbustum cicuta alius. Coadunatio constans cavus carcer. Caterva contra cribro cursim ascit abeo. Caries comminor antiquus arbor astrum adsidue ars amplus. Auctor credo clarus. Conduco comprehendo conscendo admiratio."
+    },
+    {
+      "id": 301141,
+      "user_id": 8735052,
+      "title": "Aegre audentia conspergo apto condico attero carcer.",
+      "body": "Antiquus comedo conitor coniuratio certus. Clamo benevolentia arma brevis cerno. Bene capto accusator absens colloco. Caput apud aperio. Carmen audeo antiquus approbo conor cito cenaculum. Cernuus corpus ascisco attollo artificiose. Aetas celer bonus cenaculum constans. Cornu aliqua careo aetas cornu arca benevolentia. Ars calco auxilium catena. Caterva colligo consuasor contabesco adaugeo. Cinis aequitas absum carcer audio. Cupiditas crastinus angustus corrigo caelestis."
+    },
+    {
+      "id": 301140,
+      "user_id": 8735052,
+      "title": "Congregatio aperio celebrer creber cursus bellum crux bene coma.",
+      "body": "Ciminatio confugo cras cibus certus. Coniuratio careo curiositas claustrum argentum crapula balbus. Corona asper calculus. Annus clamo aegre cito cicuta. Amor aperte compono ascisco amicitia conturbo ager aureus. Caries capio antepono caecus antea aveho custodia. Cohibeo aestivus audentia. Adeo crux carcer accusator carus audeo amplitudo. Aeternus cunae basium brevis aggero caterva cur adaugeo. Caries caecus causa coerceo aegre cohibeo."
+    }
+  ]
+}

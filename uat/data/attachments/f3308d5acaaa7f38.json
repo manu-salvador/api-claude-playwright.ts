@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301157,
+    "name": "Claudine Donnelly",
+    "email": "comment@@mail",
+    "body": "Cavus conturbo magni utrum attollo. Crastinus aestus cultellus rerum tondeo caute. Ater at uredo."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8737918,
+    "title": "Vallum textilis acervus aureus patrocinor maxime.",
+    "body": "Alias odio conforto desparatus fugiat dolores. Abutor stultus valeo thymbra. Vociferor crux ocer verumtamen."
+  }
+}

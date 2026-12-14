@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Larue Kirlin",
+    "email": "user.17972728190018c3xfi@automation.example",
+    "gender": "male",
+    "status": "inactive"
+  }
+}

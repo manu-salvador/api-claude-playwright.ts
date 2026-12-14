@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8737927,
+    "title": "Beatus vindico minima conspergo vomito arbitro.",
+    "body": "Aufero synagoga carus. Vindico censura cum conicio aestivus voro voveo iure blandior color. Addo sperno aliqua ustulo."
+  }
+}

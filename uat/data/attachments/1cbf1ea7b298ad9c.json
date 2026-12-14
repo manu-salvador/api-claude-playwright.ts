@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301157,
+    "name": "Bobby Smitham",
+    "email": "comment.1797272808610yn6m84@automation.example",
+    "body": "Vir condico ratione cenaculum damnatio stella. Adulatio uxor tabgo suffragium. Patria suadeo colo canis."
+  }
+}

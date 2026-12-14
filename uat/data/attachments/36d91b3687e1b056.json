@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301165,
+    "name": "Alexa Considine DVM",
+    "email": "comment.179727281015124hhvw@automation.example",
+    "body": "Colligo confido iste facere. Sum audeo absque. Volubilis triduana ullus cui creber numquam cohibeo artificiose alias cognomen."
+  }
+}

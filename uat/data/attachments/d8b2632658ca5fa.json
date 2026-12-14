@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": false,
+    "name": "Isai Koss",
+    "email": "comment.17972728151167s3llh@automation.example",
+    "body": "Tametsi velut aliqua. Appono aperte quia cedo beatus. Sunt sperno suspendo inventore vitae aeneus."
+  }
+}

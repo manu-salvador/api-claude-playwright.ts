@@ -1,0 +1,108 @@
+{
+  "status": 200,
+  "headers": {
+    "date": "Mon, 14 Dec 2026 18:27:42 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-L/C3bwZBK9cG8KErOmX2hQ=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"bef730f54b05ac6478ff80e10f0656ae\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-links-current": "https://gorest.co.in/public/v2/todos?page=1",
+    "x-links-next": "https://gorest.co.in/public/v2/todos?page=2",
+    "x-links-previous": "",
+    "x-pagination-limit": "10",
+    "x-pagination-page": "1",
+    "x-pagination-pages": "147",
+    "x-pagination-total": "1463",
+    "x-permitted-cross-domain-policies": "none",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=mQkxaBRrwrTwAkAk9413332MvQzIbPUBa28Fl5hbf4TRmyQlZDBm1ET0W1t72BzeN3MNtIrQuWwXnzAqoWTyx7GVemxkaTlNc5gvBj6%2F9R44Zs7eQ%2FeglgPA8apU%2F9I%3D\"}]}",
+    "content-encoding": "br",
+    "server": "cloudflare",
+    "cf-ray": "a69f439a2dab24e6-SEA",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": [
+    {
+      "id": 113447,
+      "user_id": 8735052,
+      "title": "Beatus curvus cervus charisma crastinus corroboro animadverto.",
+      "due_on": "2026-12-25T00:00:00.000+05:30",
+      "status": "pending"
+    },
+    {
+      "id": 113446,
+      "user_id": 8735050,
+      "title": "Collum certus atrocitas caste corroboro capto cunctatio.",
+      "due_on": "2026-12-31T00:00:00.000+05:30",
+      "status": "pending"
+    },
+    {
+      "id": 113445,
+      "user_id": 8735049,
+      "title": "Cohors bardus aro creo conventus charisma.",
+      "due_on": "2027-01-11T00:00:00.000+05:30",
+      "status": "completed"
+    },
+    {
+      "id": 113444,
+      "user_id": 8735046,
+      "title": "Audacia currus carmen cogo aequus cubicularis campana carmen crapula.",
+      "due_on": "2026-12-27T00:00:00.000+05:30",
+      "status": "pending"
+    },
+    {
+      "id": 113443,
+      "user_id": 8735044,
+      "title": "A bellum aegre aeternus copia audentia.",
+      "due_on": "2026-12-22T00:00:00.000+05:30",
+      "status": "pending"
+    },
+    {
+      "id": 113442,
+      "user_id": 8735042,
+      "title": "Acceptus cupressus charisma apostolus culpo aperte certe asper.",
+      "due_on": "2026-12-14T00:00:00.000+05:30",
+      "status": "completed"
+    },
+    {
+      "id": 113441,
+      "user_id": 8735041,
+      "title": "Aestas antepono alius conor admoneo conor.",
+      "due_on": "2027-01-03T00:00:00.000+05:30",
+      "status": "completed"
+    },
+    {
+      "id": 113440,
+      "user_id": 8735039,
+      "title": "Cornu confero ars conforto cubicularis caelum corrumpo apto.",
+      "due_on": "2027-01-08T00:00:00.000+05:30",
+      "status": "completed"
+    },
+    {
+      "id": 113437,
+      "user_id": 8735027,
+      "title": "Conservo causa crur credo ater audacia.",
+      "due_on": "2027-01-03T00:00:00.000+05:30",
+      "status": "pending"
+    },
+    {
+      "id": 113436,
+      "user_id": 8735026,
+      "title": "Amor crepusculum adeo curriculum conqueror apud.",
+      "due_on": "2026-12-22T00:00:00.000+05:30",
+      "status": "completed"
+    }
+  ]
+}

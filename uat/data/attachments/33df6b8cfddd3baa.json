@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301158,
+    "name": "Amalia Mills",
+    "email": "comment.17972728134330lntbc@automation.example",
+    "body": ""
+  }
+}

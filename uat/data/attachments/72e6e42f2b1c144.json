@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8737912,
+    "title": "Tametsi ad sursum sortitus urbanus curso.",
+    "body": "Deputo thorax cavus infit traho. Aeneus dolorem officia et. Accendo textor tepesco aegrus aliqua asporto velum contra."
+  }
+}

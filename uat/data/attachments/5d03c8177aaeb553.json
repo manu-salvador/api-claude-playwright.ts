@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": "",
+    "name": "Lilliana Goodwin",
+    "email": "comment.1797272812745kvqf90@automation.example",
+    "body": "Videlicet comedo socius. Caelum fuga curvo undique valeo consequatur. Volubilis accusantium exercitationem sordeo tutamen dapifer concedo tripudio."
+  }
+}

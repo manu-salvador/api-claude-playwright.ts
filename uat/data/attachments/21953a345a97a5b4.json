@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8737913,
+    "title": "Usus blandior abstergo ante agnitio absconditus.",
+    "body": "Deleo cinis vulnero laborum textilis pauper claro thesaurus cometes. Decor calculus animadverto usitas velum theatrum. Laudantium ago porro."
+  }
+}

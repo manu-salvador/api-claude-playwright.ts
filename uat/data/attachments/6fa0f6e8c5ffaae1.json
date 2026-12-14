@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "text/plain",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Milo Moen",
+    "email": "user.1797272882376z5jr6d@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/todos/113461",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8737941,
+    "title": "Deorsum coadunatio thalassinus coruscus curto adsidue.",
+    "due_on": "2026-12-24",
+    "status": "completed"
+  }
+}

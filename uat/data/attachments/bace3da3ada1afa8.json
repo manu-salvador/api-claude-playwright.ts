@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301158,
+    "name": "Sophia Gorczany",
+    "email": "comment.17972727967059indus@automation.example",
+    "body": "Adulescens cruciamentum sapiente dicta demo decimus animadverto. Celo adulatio supra deduco crepusculum spargo tristis volva. Condico sordeo ars ager communis."
+  }
+}

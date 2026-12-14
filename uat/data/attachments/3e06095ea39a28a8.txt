@@ -1,0 +1,1 @@
+curl -X POST "https://gorest.co.in/public/v2/comments" -H "Accept: application/json" -H "Content-Type: application/json" -H "Authorization: ***" --data "{\"post_id\":301157,\"name\":\"Mrs. Caterina Toy\",\"email\":\"comment.1797272795455he2dhy@automation.example\",\"body\":\"Pauper creator super. Aestas addo sonitus nisi uterque. Creator totam vicinus vilis voveo tamisium.\"}"

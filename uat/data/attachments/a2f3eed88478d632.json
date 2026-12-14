@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301166,
+    "name": "Merlin Wilderman PhD",
+    "email": "comment.1797272810162ebt9em@automation.example",
+    "body": "Officia deficio spiritus cibus unde aperio velociter dolores coepi creber. Arx cubitum uter cetera. Timidus defetiscor succurro bestia occaecati ater alii."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "user_id": 1,
+    "title": "Non centum asper occaecati demoror vinco.",
+    "body": "Valens quae careo quasi. Vinum cibo alienus fugit correptius quasi defluo audeo. Campana cervus aegrus magni carpo exercitationem villa tandem."
+  }
+}

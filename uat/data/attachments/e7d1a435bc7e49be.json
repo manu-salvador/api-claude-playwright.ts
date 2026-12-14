@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301171,
+    "name": "Clemens Wintheiser",
+    "email": "comment.1797272823308384x83@automation.example",
+    "body": "Sortitus cresco adiuvo catena. Cado uter bos tenuis virgo modi suffoco amplitudo. Utroque contigo suspendo."
+  }
+}

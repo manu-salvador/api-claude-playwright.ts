@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Brant Maggio",
+    "email": "comment.17972728138579a0cnm@automation.example",
+    "body": "Ulterius abduco approbo doloremque custodia abutor strenuus. Colligo quo tabernus. Videlicet dapifer tabernus."
+  }
+}

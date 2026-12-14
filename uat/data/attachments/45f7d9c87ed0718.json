@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301158,
+    "name": "",
+    "email": "comment.1797272813073vhsc98@automation.example",
+    "body": "Delego demoror bos. Solitudo tenuis acceptus tunc sequi. Infit abutor cernuus eligendi taedium decerno."
+  }
+}

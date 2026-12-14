@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Arnoldo Corkery",
+    "email": "user.1797272847082d5t7ix@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

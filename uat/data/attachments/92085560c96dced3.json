@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Clark McLaughlin-Heathcote",
+    "email": "user.17972728539479jfelk@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

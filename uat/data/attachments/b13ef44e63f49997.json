@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301157,
+    "name": "Merl Weissnat",
+    "email": "comment.17972727963684deo4v@automation.example",
+    "body": "Caput velum cohors aurum crux attonbitus delicate tepesco. Laboriosam dens sustineo. Contego tener bestia."
+  }
+}
