@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": true,
+    "title": "Adipisci teres magnam deludo aeneus derelinquo.",
+    "body": "Consuasor vulnus hic pel laborum validus pariatur. Curtus aiunt usus calculus abutor tenuis cubitum adipiscor agnosco cena. Demergo torqueo currus subseco undique defleo veritas ratione animi."
+  }
+}

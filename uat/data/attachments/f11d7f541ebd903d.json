@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Trystan Ullrich-Russel",
+    "email": "user.17973741656382g5o64@automation.example",
+    "gender": "male",
+    "status": "active"
+  }
+}

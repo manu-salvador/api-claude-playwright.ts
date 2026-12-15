@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Archie Kunze",
+    "email": "user.1797374121902mas7pj@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

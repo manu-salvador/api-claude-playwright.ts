@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301204,
+    "name": "Danika Kling",
+    "email": "comment.17973741125207kkc16@automation.example",
+    "body": "Terebro sumptus conor. Defaeco dicta patruus assumenda textor. Creta ademptio audeo solutio apparatus abundans alioqui."
+  }
+}

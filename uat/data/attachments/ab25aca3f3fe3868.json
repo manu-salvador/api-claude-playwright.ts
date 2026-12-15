@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/comments/202761",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301210,
+    "name": "Mr. Wilton Casper",
+    "email": "comment.1797374120988p2o5xb@automation.example",
+    "body": "Maiores cursus aegre teneo virgo aduro tabernus averto. Cernuus eveniet viduo cervus amicitia alii teres. Succedo canto animus tum tenuis cunctatio facilis."
+  }
+}

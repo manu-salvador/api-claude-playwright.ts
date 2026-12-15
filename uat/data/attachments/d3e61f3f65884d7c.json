@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Amya Schamberger",
+    "email": "user.1797374166794kwo6dd@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

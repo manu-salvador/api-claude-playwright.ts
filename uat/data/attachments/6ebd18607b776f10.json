@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8738506,
+    "title": "Automation zqx1797374138278 title",
+    "body": "Neque causa laborum at ciminatio currus vilitas valens surculus ars. Sint amissio sopor creta usitas absum sto tolero vito. Bonus caecus curiositas tenetur unus."
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "status": 200,
+  "headers": {
+    "date": "Tue, 15 Dec 2026 22:35:47 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-fafMZ0wRDPf/MI/6KYYtMg=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"79e28edd94936f30ec100714acba071a\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "246",
+    "x-ratelimit-reset": "11",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=1gOYFZ0G2UfGiAQMytDB%2Fuclu%2FbQ5ld1i50cRStAuSKhnaA3BwPO4LxGog5vA95AKbgD%2FFWzWW1g%2FnxhO3O1UGHlOWWroDSvFnH2fU0J8wmppx7X6ORoXot8Urzv4Aw%3D\"}]}",
+    "content-encoding": "br",
+    "server": "cloudflare",
+    "cf-ray": "a6a8ec618985f6b4-EWR",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 301223,
+    "user_id": 8738515,
+    "title": "Urbs tollo defero decens alter suspendo.",
+    "body": "Cura patior rerum denuo ter defero artificiose verbum curia. Aliquid aliqua officiis amplexus accusamus crapula culpa. Termes demens constans tres degusto custodia vis censura tum."
+  }
+}

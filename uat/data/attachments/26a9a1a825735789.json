@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/todos",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8738526,
+    "title": "Clam creber cunae curia textus abutor.",
+    "due_on": "2026-12-25",
+    "status": "pending"
+  }
+}

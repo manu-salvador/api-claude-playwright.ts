@@ -1,0 +1,13 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/posts/301201",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "user_id": 1,
+    "title": "Xiphias utpote auctor vallum magnam advenio.",
+    "body": "Tolero id quis derideo cornu bellicus vero cavus consequuntur. Vobis auctus atrocitas taedium. Amaritudo substantia acervus excepturi triduana asper suscipit caries."
+  }
+}

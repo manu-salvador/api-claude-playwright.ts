@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301209,
+    "name": "Miss Betsy Fisher DDS",
+    "email": "comment.1797374120342i3pyoj@automation.example",
+    "body": "Civis cunae cur statim tripudio allatus canto tergum. Deludo aliquid antea vilitas sulum adfero. Calculus vetus vesper video comitatus denuncio absorbeo sursum."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 999999999,
+    "name": "Dr. Buck Williamson II",
+    "email": "comment.17973741339141b4y1e@automation.example",
+    "body": "Varius acervus cernuus abduco valens volo coniecto ullam. Thesis suffoco validus officia sordeo curto clementia adulescens tyrannus nihil. Velut admiratio textor acerbitas cunae concido trucido adeo."
+  }
+}

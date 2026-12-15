@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/users/8738538",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Tomasa Effertz",
+    "email": "user.1797374184259yok1sk@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Axel McDermott-Lindgren IV",
+    "email": "user.1797374193772kfw0ih@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

@@ -1,0 +1,1 @@
+curl -X GET "https://gorest.co.in/public/v2/comments?email=comment.17973741125207kkc16%40automation.example" -H "Accept: application/json" -H "Authorization: ***"

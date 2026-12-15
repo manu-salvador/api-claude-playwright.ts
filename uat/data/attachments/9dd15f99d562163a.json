@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "post_id": 1,
+    "name": "Dallas Gleichner",
+    "email": "comment.1797374124816op7tpy@automation.example",
+    "body": "Correptius valde talus ademptio. Surgo corrumpo auctor vere vinum curatio denuncio amita tamen. Ambitus coadunatio libero ager."
+  }
+}

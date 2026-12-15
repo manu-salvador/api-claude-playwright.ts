@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Zachariah Ferry",
+    "email": "user.17973741702013p60hg@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

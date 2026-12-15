@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 1,
+    "title": "Absque ut canonicus caries cenaculum succedo.",
+    "body": "Vestrum harum tabernus. Concedo crustulum vis illo totus custodia comprehendo conscendo addo. Suppellex tricesimus canis vester vilicus dicta vae votum surgo vestigium."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301207,
+    "name": "Kallie Mayer DVM",
+    "email": "comment.1797374117430s0oqi3@automation.example",
+    "body": "Aeger teres velum spiritus conicio torqueo terminatio vos. Verto totam subito thesaurus thorax subiungo. Impedit coerceo corrumpo solitudo coaegresco."
+  }
+}

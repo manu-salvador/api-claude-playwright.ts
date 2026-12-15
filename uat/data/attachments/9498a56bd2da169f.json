@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/comments/202765",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301213,
+    "name": "Ford Runolfsson",
+    "email": "comment.1797374128266s8xe0d@automation.example",
+    "body": "Ullam talio arma. Absum aegrus cubo toties deleniti est villa cattus. Centum alo valens conscendo."
+  }
+}

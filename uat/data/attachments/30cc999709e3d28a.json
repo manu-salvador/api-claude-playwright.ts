@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "user_id": 1,
+    "title": "Terga termes error crepusculum vilicus temperantia.",
+    "body": "Vorago depono attero arbor. Carpo defluo omnis adficio cauda sophismata quas acceptus aggero. Vetus titulus explicabo cuius patria amitto."
+  }
+}

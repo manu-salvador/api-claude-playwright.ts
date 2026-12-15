@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301206,
+    "name": "Kris Kessler",
+    "email": "comment.17973741151688wljpy@automation.example",
+    "body": "Cunctatio thorax quam carmen. Aveho teres sustineo. Termes tero traho ter claustrum."
+  }
+}

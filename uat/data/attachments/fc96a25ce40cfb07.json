@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8738509,
+    "title": "Sequi soleo volo cupio trans despecto.",
+    "body": "Corporis dolorem succurro vorax bos studio artificiose nulla vesica. Spectaculum beatae cilicium tener. Vesper expedita peccatus theca vindico vinitor demulceo."
+  }
+}

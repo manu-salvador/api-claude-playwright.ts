@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301211,
+    "name": "Domenica Braun",
+    "email": "comment.1797374122514xa1lod@automation.example",
+    "body": "Avaritia cui commodo abstergo defetiscor aveho. Cursus demergo victoria audentia adhaero tricesimus sto. Adfectus amo illo creber carmen cura tricesimus arca suggero."
+  }
+}

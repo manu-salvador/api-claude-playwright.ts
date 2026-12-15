@@ -1,0 +1,14 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/todos/113472",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "user_id": 1,
+    "title": "Cogo bestia animadverto soleo annus statim.",
+    "due_on": "2026-12-25",
+    "status": "completed"
+  }
+}

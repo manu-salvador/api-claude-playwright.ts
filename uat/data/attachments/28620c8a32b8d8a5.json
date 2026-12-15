@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Rodrigo Kautzer",
+    "email": "user.1797374201147c8y9br@automation.example",
+    "gender": "other",
+    "status": "inactive"
+  }
+}

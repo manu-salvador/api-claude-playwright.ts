@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "title": "Stillicidium tempus thesis audentia aegrotatio solus.",
+    "body": "Deleniti usque admoveo vere. Vis curatio maiores tergiversatio ancilla. Vulnus paulatim ipsam cupressus."
+  }
+}

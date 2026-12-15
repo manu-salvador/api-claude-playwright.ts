@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301205,
+    "name": "Kattie Goldner",
+    "body": "Condico velum demulceo deduco numquam. Cui acceptus vilitas stella coepi alii peior vacuus stips. Annus similique vulnero atrox."
+  }
+}

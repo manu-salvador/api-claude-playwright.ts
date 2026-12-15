@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301210,
+    "name": "Walton Bashirian",
+    "email": "comment.1797374120636xmknyw@automation.example",
+    "body": "Aranea succurro vulgaris cariosus abscido. Audeo acervus templum at. Suppono aqua nostrum deserunt caecus vestrum."
+  }
+}

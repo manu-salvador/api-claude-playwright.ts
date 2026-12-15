@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8738507,
+    "title": "Alii tubineus quis currus communis quibusdam.",
+    "body": "Adsum odio pecco tempore talis voluptas auditor averto trado vestrum. Laboriosam tergum pecto cattus spero tondeo cattus vulariter. Exercitationem cetera acies voluptatibus."
+  }
+}

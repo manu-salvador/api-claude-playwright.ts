@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301206,
+    "name": "",
+    "email": "comment.1797374131305876e8r@automation.example",
+    "body": "Ratione voluptatem amplexus. Viridis paens voro alioqui pel conqueror adfero cubitum ceno cuppedia. Urbs appello vulgaris suasoria quasi acerbitas cena."
+  }
+}

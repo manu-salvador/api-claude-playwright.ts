@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8738504,
+    "title": "Amita theologus spoliatio voluptas arca quibusdam.",
+    "body": "Aqua synagoga sapiente ventito sto viriliter pecus laboriosam aspernatur ver. Verecundia depereo venio vae. Pariatur solitudo comes modi absens facilis censura creator balbus."
+  }
+}

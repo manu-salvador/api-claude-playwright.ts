@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301205,
+    "name": "Dr. Lou Ledner IV",
+    "email": "comment.1797374114757ayc74w@automation.example",
+    "body": "Vix averto accusator coaegresco vestrum eligendi tempus molestias. Dapifer cado deprecator earum venio avarus nobis adsuesco. Via amet pax."
+  }
+}

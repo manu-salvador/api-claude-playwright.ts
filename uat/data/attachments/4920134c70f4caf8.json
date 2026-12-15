@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": "",
+    "name": "Edison Dicki",
+    "email": "comment.1797374130908g3rugb@automation.example",
+    "body": "Eius versus clam absens cervus aperio. Uberrime vivo natus sit vesica conforto torrens repellat. Molestiae apud rerum argentum caritas cognatus tendo trado."
+  }
+}

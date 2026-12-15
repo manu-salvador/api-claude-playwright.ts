@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301205,
+    "name": "Randi McGlynn",
+    "email": "comment.1797374132921b5z7l2@automation.example"
+  }
+}

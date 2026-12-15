@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Dr. Kale Powlowski",
+    "email": "user.1797374181045ll2wms@automation.example",
+    "gender": "male",
+    "status": "inactive"
+  }
+}

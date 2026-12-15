@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Mr. Erling Marquardt",
+    "email": "comment.1797374132238vp6brp@automation.example",
+    "body": "Vulgus cuius aliquam votum ducimus supplanto solus casus ager doloremque. Confero decens viscus cerno solutio curatio auctor tremo. Utrimque culpo teneo apparatus."
+  }
+}

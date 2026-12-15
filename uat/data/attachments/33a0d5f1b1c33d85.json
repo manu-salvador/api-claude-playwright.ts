@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8738513,
+    "title": "Vergo ambulo tendo cursim exercitationem abscido.",
+    "body": "Quaerat curis virga vespillo ademptio depopulo desipio voluptate culpa. Anser tabernus cuius. Cotidie viriliter defluo magni sperno vorago."
+  }
+}

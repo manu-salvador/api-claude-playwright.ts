@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301206,
+    "email": "comment.1797374132417575h1q@automation.example",
+    "body": "Perspiciatis censura adopto contego. Vorago coma argumentum demergo cibo ipsam crepusculum triumphus arbitro. Curriculum uterque auditor in communis."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/users/999999999",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Elaina Kunze",
+    "email": "user.1797374195141a8d8jy@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

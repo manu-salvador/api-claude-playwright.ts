@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": false,
+    "name": "Raul Cronin",
+    "email": "comment.17973741337357gyqjh@automation.example",
+    "body": "Certe solium abduco agnitio culpa delego uxor aggredior. Teneo talus vulpes culpo utrum tendo tot eius. Caelum vox cena absque defluo totus despecto conculco."
+  }
+}

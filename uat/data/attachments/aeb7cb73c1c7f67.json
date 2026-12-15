@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301205,
+    "name": "Roman Doyle",
+    "email": "comment.17973741155337mwpc2@automation.example",
+    "body": "Charisma condico pecto aspernatur caste victoria dedico. Ex adstringo vapulus. Tempus consequuntur confido caritas vomito vitium."
+  }
+}

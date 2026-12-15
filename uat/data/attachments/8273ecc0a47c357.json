@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/users/8738548",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Laisha Wiza",
+    "email": "user.179737419421895j421@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

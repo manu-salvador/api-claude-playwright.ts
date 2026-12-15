@@ -1,0 +1,38 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Tue, 15 Dec 2026 22:35:48 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "262",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-hWM1sfBfrS3/qWbWMFf8Dg=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"3679d6e5d6f3fb3308474d9df172a6c2\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/posts/301225",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "242",
+    "x-ratelimit-reset": "11",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=z54QkjsrRsgarIRZku8H5%2BOg53bm5yyTfdPDbXgBeTIqvRiKOcg9J5bhcshdE6ShEA4CzCqzmmWA50lEVGp8%2B4t5Ps3x0ry3%2FbuLBy%2FDHP3P16jhhwbTzny7%2BTD7VZo%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a6a8ec69bda5cfa7-EWR",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 301225,
+    "user_id": 8738517,
+    "title": "Vestrum sumo arto derelinquo tandem aliquam.",
+    "body": "Amplus tego stips valeo derelinquo tamquam mollitia repellat conor. Velociter culpo tabesco cursim via valetudo vos veniam valetudo somnus. Stultus adulescens valens."
+  }
+}

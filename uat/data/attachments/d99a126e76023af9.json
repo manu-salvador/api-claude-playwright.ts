@@ -1,0 +1,9 @@
+{
+  "method": "DELETE",
+  "url": "https://gorest.co.in/public/v2/todos/113477",
+  "headers": {
+    "Accept": "application/json",
+    "Authorization": "***"
+  },
+  "body": null
+}

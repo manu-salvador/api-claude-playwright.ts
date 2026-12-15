@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8738502,
+    "title": "Curo adhaero conor casso cotidie vis.",
+    "body": "Cultellus aperio deleo vigor patior adsuesco defungo demens reiciendis supellex. Aranea agnitio provident contabesco audacia sequi cito arguo beatae vulgus. Contabesco fugit aufero complectus stella."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8738500,
+    "title": "Tunc vicissitudo bardus demonstro damnatio neque.",
+    "body": "Suggero spiculum blanditiis antiquus torqueo nisi verto. Allatus tego tutis sublime. Auxilium substantia demitto cattus vomer velociter sulum tondeo stella."
+  }
+}

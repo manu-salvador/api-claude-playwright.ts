@@ -1,0 +1,39 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Tue, 15 Dec 2026 22:35:28 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "303",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-a1UDMzD1c1VyI+YJPYpBpA=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"71c58a30a3fff8f985e34faa1358fe6f\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/comments/202765",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "271",
+    "x-ratelimit-reset": "6",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=XkJvnvajyQQ2%2BAXJlIu82%2ByRZAcX7UUd0KdYMj7sBNzg7aOxyky2IBm0etYp8SMxgTDFjvgWM8DZhh1bIlx%2FKqQkj%2BeRzRon%2FSTVhcJecPbHXnaY3HOjaUmJnoRGIRE%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a6a8ebebd98d4337-EWR",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 202765,
+    "post_id": 301213,
+    "name": "Mr. Alek Zieme-Stoltenberg",
+    "email": "comment.1797374127966jxjq2x@automation.example",
+    "body": "Currus toties fuga. Uberrime tabella soleo bonus considero celer vestrum angulus colligo auctus. Sodalitas conqueror nihil vae acsi aduro alveus amicitia deputo suscipit."
+  }
+}

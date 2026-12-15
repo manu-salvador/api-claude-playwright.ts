@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Deron Ziemann",
+    "email": "user.1797374142030y3b23t@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

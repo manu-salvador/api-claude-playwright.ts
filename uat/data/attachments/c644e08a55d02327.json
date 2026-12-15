@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301219,
+    "name": "Karelle Strosin",
+    "email": "comment.1797374142665o8x56f@automation.example",
+    "body": "Curtus pecto cribro infit sol ademptio aufero. Somniculosus curvo venustas conturbo accommodo coepi non adicio. Alter tamen inflammatio reiciendis venia."
+  }
+}

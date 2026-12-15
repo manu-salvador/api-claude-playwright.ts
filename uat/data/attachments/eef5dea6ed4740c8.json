@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Julius Leannon",
+    "email": "user.17973741854293d2lfw@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

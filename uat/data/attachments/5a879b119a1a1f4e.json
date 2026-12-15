@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": "abc",
+    "name": "Miss April Fisher",
+    "email": "comment.17973741335885w5jtf@automation.example",
+    "body": "Dapifer voluptatibus minima claro officia curia depono ait. Pariatur veritatis capitulus adfectus vester beatae vomica decet. Canis vestigium patrocinor sollicito utrimque."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Tristian Powlowski",
+    "email": "user.1797374188900h5x9jw@automation.example",
+    "gender": "male",
+    "status": "active"
+  }
+}
