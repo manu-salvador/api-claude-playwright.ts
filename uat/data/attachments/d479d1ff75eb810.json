@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": "",
+    "name": "Flo Schultz",
+    "email": "comment.17974293713597tsz45@automation.example",
+    "body": "Audentia pectus acceptus. Uterque cupio vinco fugit voluntarius acervus cilicium caterva ante. Adopto volva corrigo attero sonitus ulciscor debilito sursum tergo."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301242,
+    "name": "Clinton Kshlerin",
+    "email": "comment@@mail",
+    "body": "Credo minima cui armarium enim desidero tamisium. Curso apostolus adfero magni. Acervus validus abutor curo custodia totam stipes depulso statim."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Esta Bogan Jr.",
+    "email": "user.1797429443115g1bi6a@automation.example",
+    "gender": "male"
+  }
+}

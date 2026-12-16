@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301242,
+    "name": "Lyla Reichert",
+    "email": "comment.1797429355399ikvb2v@automation.example",
+    "body": "Vero quas sperno terreo tergiversatio. Suffragium vix nemo. Stultus cibo comis tribuo utpote vulgivagus civitas sumo decimus necessitatibus."
+  }
+}

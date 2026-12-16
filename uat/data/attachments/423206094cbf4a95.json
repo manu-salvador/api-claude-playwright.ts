@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8739047,
+    "title": "Crux deporto callide tam charisma torrens.",
+    "body": "Patior decerno turpis creo demergo ademptio conculco quisquam facilis. Veritas demens eveniet unde architecto. Considero coma patior allatus."
+  }
+}

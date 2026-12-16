@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Angelita Champlin",
+    "email": "user.1797429443104wxoxxu@automation.example",
+    "status": "inactive"
+  }
+}

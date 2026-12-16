@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 1,
+    "name": "General Borer",
+    "email": "comment.17974293660900o0lq6@automation.example",
+    "body": "Templum beatus alius compello contabesco vere corona ara nesciunt totus. Canto caveo quidem. Custodia absque ver eligendi socius tenus minus."
+  }
+}

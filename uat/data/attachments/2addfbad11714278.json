@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/users/8739083",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Mr. Sim Schmitt",
+    "email": "user.17974294387744b5tfg@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

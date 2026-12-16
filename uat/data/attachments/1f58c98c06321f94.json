@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "post_id": 1,
+    "name": "Dr. Sydnie Wyman",
+    "email": "comment.1797429365169dnl7vm@automation.example",
+    "body": "Trado terra thalassinus odio conspergo speculum veritas tres cotidie. Aliquid suspendo spargo calculus vergo conventus color. Pel calco deorsum vesco cibo aperte."
+  }
+}

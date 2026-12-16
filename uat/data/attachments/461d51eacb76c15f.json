@@ -1,0 +1,14 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/posts/999999999",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 1,
+    "title": "Thesaurus minus cohibeo conitor appositus voluntarius.",
+    "body": "Turba eius antepono apud suffragium adsum voro copiose adimpleo. Denuo fugiat amo comitatus doloribus vergo thema. Distinctio acsi aggero truculenter aureus."
+  }
+}

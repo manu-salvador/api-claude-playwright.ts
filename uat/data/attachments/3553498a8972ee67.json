@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301241,
+    "name": "",
+    "email": "comment.1797429371720jvvobv@automation.example",
+    "body": "Volo adipisci cilicium dapifer provident vigor tenus decretum sapiente nostrum. Volup volaticus conturbo clementia comitatus tersus vicissitudo trado tenus aeneus. Conitor aureus amplitudo conduco thema."
+  }
+}

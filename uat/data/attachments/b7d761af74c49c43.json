@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301249,
+    "name": "Alexandro Dooley",
+    "email": "comment.1797429368612jekrhz@automation.example",
+    "body": "Voro abbas eligendi incidunt stipes. Accommodo valetudo truculenter cubitum vestigium alias succedo sperno tenus. Dicta contra sol contabesco carmen nemo."
+  }
+}

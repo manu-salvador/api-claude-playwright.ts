@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301245,
+    "name": "Ms. Tyra Goodwin-Torphy",
+    "email": "comment.1797429360240u4zu21@automation.example",
+    "body": "Angustus cubo teres speciosus sponte suus umerus victus cupiditas ante. Aestas utpote ullam creta accusamus iste ab. Thermae urbs illum patruus curtus vel."
+  }
+}

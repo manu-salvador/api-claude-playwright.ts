@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/todos",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8739026,
+    "title": "Truculenter defetiscor laudantium sequi cena subnecto.",
+    "status": "completed"
+  }
+}

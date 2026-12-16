@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Destini Corwin",
+    "email": "user.1797429387039vr3x2d@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

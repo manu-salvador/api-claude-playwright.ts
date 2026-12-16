@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8739031,
+    "title": "Cattus cena strues defaeco admoveo textor.",
+    "body": "Demo caput vesper quo delicate adsidue cura cohaero. Tertius dicta audeo damnatio suppellex cribro peior audax defetiscor cupiditas. Creator hic vesica campana exercitationem."
+  }
+}

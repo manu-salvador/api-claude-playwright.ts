@@ -1,0 +1,38 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Wed, 16 Dec 2026 13:56:00 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "269",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-S2q1rrl05tjzUT5j1a6ICQ=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"6b41b477295c93417c8d9455c641a6f6\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/posts/301246",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "278",
+    "x-ratelimit-reset": "4",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=%2FSq5mXgkWH5HbeDrvfRyawFR0bW4UXbu97Z%2BrPGPWtNZjknHdByaXjiuiRa%2B8vJdWOSpzKPUYBSdn5Tvkx0npUa5YDSNS5Z2sroIQn3mLbW9AgTRSxbkEZqxGKDTn74%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a6ae305cac448bee-PDX",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 301246,
+    "user_id": 8739031,
+    "title": "Cattus cena strues defaeco admoveo textor.",
+    "body": "Demo caput vesper quo delicate adsidue cura cohaero. Tertius dicta audeo damnatio suppellex cribro peior audax defetiscor cupiditas. Creator hic vesica campana exercitationem."
+  }
+}

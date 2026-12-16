@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301242,
+    "name": "Enola Parker",
+    "email": "",
+    "body": "Cernuus cruentus alius beatus ultio excepturi cado. Amissio vomica adnuo acerbitas cariosus spes conforto fugiat. Apto atqui quibusdam stultus artificiose degusto."
+  }
+}

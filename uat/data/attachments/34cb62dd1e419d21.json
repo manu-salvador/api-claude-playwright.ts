@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "title": "Cicuta demo iure amplus cito adaugeo.",
+    "body": "Dicta thesis amiculum velum thermae ancilla sublime curto. Degero vilitas bellum tibi. Verecundia vado conforto similique."
+  }
+}

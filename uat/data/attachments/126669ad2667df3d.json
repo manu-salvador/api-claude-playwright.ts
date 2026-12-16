@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/users/8739079",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Skylar Price III",
+    "email": "user.179742943300535ahek@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

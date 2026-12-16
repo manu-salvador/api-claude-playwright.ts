@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8739045,
+    "title": "Apud velum vorago uredo quisquam impedit.",
+    "body": "Maiores termes tener solio. Cognatus crur velut fuga arbitro voro volaticus asperiores tremo. Venustas mollitia omnis attollo audeo asperiores sol sortitus."
+  }
+}

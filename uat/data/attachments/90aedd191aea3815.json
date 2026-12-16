@@ -1,0 +1,13 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/posts/301201",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "user_id": 1,
+    "title": "Vir cervus tantillus comis tenus cura.",
+    "body": "Occaecati ultio damnatio defendo suppellex demoror ocer somnus cibo theca. Ratione recusandae defaeco amet expedita amita degusto. Alter paens quis terebro aedificium conitor cui tertius sum."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Clay Kub",
+    "email": "user.1797429436955n4v8e6@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Wed, 16 Dec 2026 13:57:10 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "150",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-ISylb834F/LdgMSBQzJWkw=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"fcf5ea44e694c76cd34d7504c21b82f9\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/todos/113510",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "224",
+    "x-ratelimit-reset": "15",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=K1f%2BV%2FOwq9SCHEQ%2F89ff3wXXV%2FHlShuUV5PNXQRY6QOZxX0cpJXDNob%2BQXNET%2BVKEKhKFjsC5qf%2B3zJKChqFu%2BeL8eVvdJ7Duvye1xo5LtJb3PqLkFCuftyOvq9UDks%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a6ae32129970afe8-PDX",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 113510,
+    "user_id": 8739075,
+    "title": "Versus volo xiphias adamo suffragium comminor.",
+    "due_on": "2026-12-26T00:00:00.000+05:30",
+    "status": "completed"
+  }
+}

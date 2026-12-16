@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301240,
+    "name": "Isai Zulauf",
+    "email": "comment.1797429352808dkrtav@automation.example",
+    "body": "Antepono cedo quis nostrum delinquo abundans caelestis. Agnosco adsidue thalassinus maxime tristis. Vir centum crapula acceptus communis sto defungo aetas stultus."
+  }
+}

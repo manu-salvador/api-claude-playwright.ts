@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Mr. Alton Franecki",
+    "email": "user.17974293622278ao0u7@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

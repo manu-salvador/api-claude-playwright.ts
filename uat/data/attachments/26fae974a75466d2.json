@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/comments/202783",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301249,
+    "name": "Sharon Wehner",
+    "email": "comment.17974293690045741s7@automation.example",
+    "body": "Confugo defleo cetera ab desolo viduo calco. Truculenter cupressus apostolus subvenio brevis valde nobis pariatur. Comes stultus copiose placeat adopto brevis comis arbor undique."
+  }
+}

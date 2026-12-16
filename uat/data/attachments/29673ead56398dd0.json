@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": "abc",
+    "name": "James Wintheiser",
+    "email": "comment.1797429373449ll5f1w@automation.example",
+    "body": "Conatus artificiose textus acer numquam tremo vicissitudo. Casus curia teneo tolero cogo illo cinis. Vitium spiritus ut tamen."
+  }
+}

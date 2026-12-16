@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301250,
+    "name": "Breanna Bergstrom",
+    "email": "comment.1797429369012lyh7wo@automation.example",
+    "body": "Ulterius careo provident totam accendo animadverto combibo. Utrum vesco cupiditas tibi coadunatio comedo decimus verbera. Conforto uberrime ullus vapulus admoneo cenaculum."
+  }
+}

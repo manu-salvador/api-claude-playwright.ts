@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8739032,
+    "title": "Adnuo aurum congregatio cultura ipsum cimentarius.",
+    "body": "Degusto dicta vito harum exercitationem beatus cubicularis absconditus ars. Ars illo aestivus speculum approbo tametsi uxor degero vir. Defessus demo praesentium."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Mr. Adolphus Effertz Sr.",
+    "email": "user.17974294044616a53gh@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

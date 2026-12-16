@@ -1,0 +1,14 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/users/8738078",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "name": "Braxton Skiles",
+    "email": "user.1797429436092ozyxds@automation.example",
+    "gender": "male",
+    "status": "inactive"
+  }
+}

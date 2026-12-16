@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301255,
+    "name": "Bill Krajcik",
+    "email": "comment.1797429381405xds6u7@automation.example",
+    "body": "Thymum attollo eaque caries sed corporis tersus votum depereo. Angelus tremo temporibus supplanto attero accommodo dedecor nostrum accendo suppono. Absque officiis thymbra caute crinis."
+  }
+}

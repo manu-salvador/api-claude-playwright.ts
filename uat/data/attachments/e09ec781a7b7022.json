@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8739030,
+    "title": "Velum quidem aspicio aer cruciamentum carbo.",
+    "body": "Tempus distinctio vigilo curvo ait candidus spectaculum compono alias conitor. Timidus custodia adinventitias corrumpo tot. Chirographum bis crapula trucido."
+  }
+}

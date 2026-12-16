@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 999999999,
+    "title": "Comparo volup videlicet cupiditate vel aliquam.",
+    "body": "Corrupti aeger copia amitto adicio tergiversatio demoror ater. Conturbo abbas tersus. Alveus cursus arma."
+  }
+}

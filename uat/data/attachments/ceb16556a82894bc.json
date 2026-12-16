@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": false,
+    "name": "Tomasa Konopelski",
+    "email": "comment.1797429373553lg8nrt@automation.example",
+    "body": "Attero temeritas amaritudo soluta. Astrum vel sublime dicta nemo vulgus calcar. Vero vobis cariosus quos adicio colo tricesimus."
+  }
+}

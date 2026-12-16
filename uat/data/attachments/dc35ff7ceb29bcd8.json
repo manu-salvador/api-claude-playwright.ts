@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301248,
+    "name": "Kody Mertz",
+    "email": "comment.1797429363025znntt9@automation.example",
+    "body": "Turbo thymum cilicium sui thesaurus vilitas sophismata fugiat minus theca. Thorax adnuo votum. Victus crustulum animus perspiciatis reiciendis."
+  }
+}

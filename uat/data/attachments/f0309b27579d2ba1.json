@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "user_id": 1,
+    "title": "Solum cena amet amita theca caelum.",
+    "body": "Saepe nesciunt dolor adamo aliquam. Acidus statua paulatim vulgivagus dolore ciminatio totidem molestiae talus. Aurum laboriosam civitas canto speciosus subseco ante."
+  }
+}

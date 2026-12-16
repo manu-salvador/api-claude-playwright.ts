@@ -1,0 +1,39 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Wed, 16 Dec 2026 13:56:09 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "296",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-QTJsBkTlUBR7jY2MuOJqQw=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"52d015a8d10c5bfd4f96aec6167b1364\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/comments/202784",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "274",
+    "x-ratelimit-reset": "5",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=5MC2446Z%2BaIqSPp%2B%2BLKnx853ojttX8S6UnWy7%2F3%2Fs8vQ7xbZUA7%2BgO4IX1EYjx6O5ZVg7twAcPAnffFFtXJMGijhUWB35I0kL%2BagsfGEjrnoqR5aXHjCN6EvI%2FqHi8o%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a6ae30945e5861c8-PDX",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 202784,
+    "post_id": 301250,
+    "name": "Breanna Bergstrom",
+    "email": "comment.1797429369012lyh7wo@automation.example",
+    "body": "Ulterius careo provident totam accendo animadverto combibo. Utrum vesco cupiditas tibi coadunatio comedo decimus verbera. Conforto uberrime ullus vapulus admoneo cenaculum."
+  }
+}

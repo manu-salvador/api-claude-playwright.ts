@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Fanny Bashirian",
+    "email": "user.17974294259666enys4@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8739037,
+    "title": "Sumptus textor caute comburo cattus textor.",
+    "body": "Tempora delinquo derelinquo. Recusandae excepturi suffoco. Utroque vetus caritas saepe bestia abeo depraedor fuga."
+  }
+}

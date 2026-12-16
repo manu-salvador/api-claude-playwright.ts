@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8739040,
+    "title": "Consequuntur aedificium atque aggero expedita adstringo.",
+    "body": "Cetera aer laudantium. Torqueo tergeo vehemens celo nobis tergo tergiversatio consectetur temptatio. Spes sumptus culpa tener cuppedia."
+  }
+}

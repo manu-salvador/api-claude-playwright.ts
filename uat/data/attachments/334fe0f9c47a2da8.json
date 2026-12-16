@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301243,
+    "name": "Jane Barton",
+    "email": "comment.1797429357702fvpik4@automation.example",
+    "body": "Nisi ad caritas. Textilis repellendus eum error. Absconditus currus adficio iusto atavus administratio absorbeo."
+  }
+}

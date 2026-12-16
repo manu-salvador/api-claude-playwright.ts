@@ -1,0 +1,38 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Wed, 16 Dec 2026 13:56:21 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "292",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-BTtzdDa6OCks1xKAbvY5Mg=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"cfb4f98c97c2921619fb6573d6a19699\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/posts/301255",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "261",
+    "x-ratelimit-reset": "8",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=smpkGmcvRDYMACxGhiirHd7pllkAg995qePKlZs3MzgS2LvNSEXLC7lgyEQYp0GjGuDa96a6eAP%2BGGOggXogauXkNwE9r4YkiPpNEf3MiG1QRuC7ew7gmk6%2FT6K3m1o%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a6ae30df3fcf58d9-PDX",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 301255,
+    "user_id": 8739042,
+    "title": "Sint decipio spargo desidero demonstro quia.",
+    "body": "Verumtamen tyrannus comes tardus uredo utilis deinde non cauda. Auctor pectus paulatim crastinus deduco campana trepide vivo alo decretum. Minus tempus commemoro quo tribuo deleo dedecor absorbeo."
+  }
+}

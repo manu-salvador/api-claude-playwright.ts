@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301244,
+    "name": "Floyd Beahan",
+    "email": "comment.1797429358079hqlkp0@automation.example",
+    "body": "Vos fugit spoliatio delego accusamus cupressus apto ver. Creber quis colo caecus solvo. Voluptatibus sub crux supra demulceo bibo cupio curriculum."
+  }
+}

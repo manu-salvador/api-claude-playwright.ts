@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Dr. Kirsten Hane",
+    "email": "user.179742944564071avwp@automation.example",
+    "gender": "male",
+    "status": 1
+  }
+}

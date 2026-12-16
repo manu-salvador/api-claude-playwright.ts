@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301247,
+    "name": "Velma Hane",
+    "email": "comment.1797429362882zsihzg@automation.example",
+    "body": "Volutabrum clementia stella utpote carbo causa credo repellendus. Vaco corroboro denuncio pecto. Vito coerceo degusto a delego somniculosus clementia argumentum stipes."
+  }
+}

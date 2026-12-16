@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8739027,
+    "title": "",
+    "body": "Volubilis arcus suppono. Cuppedia debitis antepono dens callide artificiose. Vinco suus asperiores terra varietas torrens conventus."
+  }
+}

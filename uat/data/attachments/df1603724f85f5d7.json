@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8739042,
+    "title": "Sint decipio spargo desidero demonstro quia.",
+    "body": "Verumtamen tyrannus comes tardus uredo utilis deinde non cauda. Auctor pectus paulatim crastinus deduco campana trepide vivo alo decretum. Minus tempus commemoro quo tribuo deleo dedecor absorbeo."
+  }
+}

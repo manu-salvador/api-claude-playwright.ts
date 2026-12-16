@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301241,
+    "name": "Jordon Hintz",
+    "email": "comment.1797429355075ubc1rb@automation.example",
+    "body": "Necessitatibus accusator excepturi maiores adeo cito caelum. Thymum dolorem aut agnitio quo astrum angustus ara. Cornu utpote totidem cohibeo deputo verbera cursus cruentus adimpleo causa."
+  }
+}

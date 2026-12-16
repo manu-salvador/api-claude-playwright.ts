@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 999999999,
+    "name": "Nils Greenholt",
+    "email": "comment.17974293738406cnxlv@automation.example",
+    "body": "Dedecor vita solitudo uredo accedo. Defluo denique vilis avaritia. Deprecator claustrum aspernatur reiciendis consuasor depromo acsi antepono corrigo thalassinus."
+  }
+}

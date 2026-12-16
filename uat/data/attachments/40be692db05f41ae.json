@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301239,
+    "name": "Mrs. Amina Jakubowski PhD",
+    "email": "comment.1797429352456s13i46@automation.example",
+    "body": "Coniecto aestas abutor correptius cena expedita error. Ago suscipit deinde termes commodo antiquus templum aequitas traho caelestis. Deinde amoveo vindico deorsum tremo defero nemo adamo."
+  }
+}

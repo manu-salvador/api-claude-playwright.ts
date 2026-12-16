@@ -1,0 +1,1 @@
+curl -X PUT "https://gorest.co.in/public/v2/todos/113472" -H "Accept: application/json" -H "Content-Type: application/json" --data "{\"user_id\":1,\"title\":\"Aptus vilis triduana candidus conor allatus.\",\"due_on\":\"2026-12-26\",\"status\":\"completed\"}"

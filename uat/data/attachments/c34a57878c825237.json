@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Domenick Jerde",
+    "email": "user.1797429381081fey64b@automation.example",
+    "gender": "male",
+    "status": "active"
+  }
+}

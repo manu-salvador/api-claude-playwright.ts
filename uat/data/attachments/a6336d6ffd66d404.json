@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301241,
+    "name": "Heather Russel",
+    "email": "comment.1797429355470d324li@automation.example",
+    "body": "Adeo beatae contego comminor. Cunae villa demulceo aperio subseco. Vulgivagus causa amissio demens sopor thermae coaegresco spectaculum aggero."
+  }
+}

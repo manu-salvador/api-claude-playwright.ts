@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Everette Watsica",
+    "email": "USER.1797429431209FMVLG8@AUTOMATION.EXAMPLE",
+    "gender": "male",
+    "status": "active"
+  }
+}

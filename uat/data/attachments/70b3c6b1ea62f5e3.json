@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Ottilie Morissette",
+    "email": "user.1797429425709eeo2qz@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

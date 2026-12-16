@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301242,
+    "name": "Ashlynn Mohr",
+    "email": "comment.17974293675281nec4z@automation.example",
+    "body": "Comburo aspicio thesaurus certe adversus carcer bis. Adopto denego compello delinquo ver vado voluptates. Laudantium vociferor vitiosus voluptates confero defungo sollicito certus adamo."
+  }
+}
