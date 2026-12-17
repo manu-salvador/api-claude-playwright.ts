@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301298,
+    "email": "comment.1797498794426horsi3@automation.example",
+    "body": "Vereor tunc thorax. Dolorem communis saepe ter caecus tonsor uxor anser comedo. Depopulo territo comedo bonus vos synagoga consequatur suadeo colo."
+  }
+}

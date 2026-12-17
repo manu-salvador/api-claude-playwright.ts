@@ -1,0 +1,39 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Thu, 17 Dec 2026 09:13:09 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "221",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-oVfPKrut+dXlSBytunwFhw=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"8beb854ca488f1c232fa0311da3e70d3\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/comments/202800",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "270",
+    "x-ratelimit-reset": "6",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=0vYlZrz%2FiLojwklMOqy1VdVCAh%2Bq4bDUMLGVNKw%2FaM61YsvBtKGAoFny6uJtc5Y12CGhzSK112dILGuJdM1Y29H3c6Pg6ObxkJ22r7CtLY3YoRSUViIiCK%2FCBlN1%2BHw%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a6b4cf69ca8bcb57-IAD",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 202800,
+    "post_id": 301298,
+    "name": "Charlotte Rohan",
+    "email": "comment.1797498789381dewzxw@automation.example",
+    "body": "Arbitro eaque curtus cuius. Conservo bibo accusator stips asper creptio. Crebro audax tolero alter."
+  }
+}

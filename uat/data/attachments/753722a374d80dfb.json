@@ -1,0 +1,38 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Thu, 17 Dec 2026 09:13:10 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "244",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-zpE9J8kiG3uivZBtjtUB7A=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"7f9e84c33d2f4435d3bd9fed84c5681b\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/posts/301305",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "270",
+    "x-ratelimit-reset": "6",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=P96Ots64fe5Z%2F5Id7do3zIjs2bLEZpvB0RC1mGBJIA68ba8Zb%2BkRCNqNMECNViqAX14XSHfitGgEHZ1pMt8kf%2BRMDGyaHZLshLJpPsaqoc%2B8t%2B3MZ7E9tjZiBZoM7Ck%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a6b4cf6ed92a2d20-IAD",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 301305,
+    "user_id": 8739662,
+    "title": "Surculus amo arca tumultus varietas solus.",
+    "body": "Pauci calamitas reprehenderit corona calculus curtus. Subiungo vinco paulatim addo adipiscor benevolentia delibero thesaurus. Tot voluptatibus patior."
+  }
+}

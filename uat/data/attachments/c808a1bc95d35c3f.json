@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301297,
+    "name": "Baylee Jacobs PhD",
+    "email": "comment.1797498778576jri9a1@automation.example",
+    "body": "Voluptatibus crepusculum facere. Virtus comitatus strues thermae. Subseco ulterius vinco ducimus usus thesaurus arbustum collum."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/users/8739707",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Otha Upton",
+    "email": "user.1797498850089wql8sq@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

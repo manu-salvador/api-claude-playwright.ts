@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": -1,
+    "title": "Sumo vulgo turba acceptus cunae civitas.",
+    "body": "Collum ipsa curia cognatus impedit animi sui. Appositus vitium aequus aedificium corpus catena. Voluptatem ocer virgo velut usitas."
+  }
+}

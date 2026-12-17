@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "text/plain",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Vivien Hilpert",
+    "email": "user.1797498851645afcac8@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

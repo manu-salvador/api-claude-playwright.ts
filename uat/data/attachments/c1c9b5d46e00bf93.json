@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8739654,
+    "title": "Tamquam vitae summa termes admiratio ubi.",
+    "body": "Crur aranea deprecator advenio taceo thalassinus turba volo canonicus sollers. Supellex sulum demum ter. Decor subseco substantia admitto."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/users/8738078",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "name": "Domenic Gerhold",
+    "email": "user.1797498847631b2h1oc@automation.example",
+    "gender": "male",
+    "status": "inactive"
+  }
+}

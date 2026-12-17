@@ -1,0 +1,48 @@
+{
+  "status": 422,
+  "headers": {
+    "date": "Thu, 17 Dec 2026 09:14:11 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "205",
+    "connection": "keep-alive",
+    "cache-control": "no-cache",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-0gclbSc3QSw4PTNOiP5yDg=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "187",
+    "x-ratelimit-reset": "22",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=lN6zVbhprl1bBX9QL%2F7eI%2FFb7suPtYG5dRfQlZUxVHNjKO6U9aPhgtQ7d2rANe7z1LC%2Bwq3ahJJ1GJ%2B2ShidxEb8yQTb1v9BVx%2Fm4Kx2U8Rjod5N9GFw6q%2F%2Bxs9awf0%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a6b4d0ed0acaaaa5-IAD",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": [
+    {
+      "field": "email",
+      "message": "can't be blank"
+    },
+    {
+      "field": "name",
+      "message": "can't be blank"
+    },
+    {
+      "field": "gender",
+      "message": "can't be blank, can be male of female"
+    },
+    {
+      "field": "status",
+      "message": "can't be blank"
+    }
+  ]
+}

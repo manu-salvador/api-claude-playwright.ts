@@ -1,0 +1,38 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Thu, 17 Dec 2026 09:12:56 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "251",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-xRMy6hs96GarWGGO+DDmpw=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"73563a99d1c923577267df2062a1f37c\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/posts/301296",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "298",
+    "x-ratelimit-reset": "0",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=m83AzNBLmd3rI%2FpNbklznlTe4QqTDStxMNbHipCgN9u6jvrQVqz%2FiMvlG3rgxp2SkRXX6GU9owZ5wwpqJTsExLLVqM%2F9SVO75b4LhITR5%2FIWC7CnWF%2BMLlEUd74hjtw%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a6b4cf146d83c6d5-IAD",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 301296,
+    "user_id": 8739653,
+    "title": "Supra theologus atque comis sulum stabilis.",
+    "body": "Barba tenetur at damno cotidie nulla color considero tutis accusamus. Tener laboriosam virgo deficio delego cubitum advenio. Auditor ascisco asper desidero."
+  }
+}

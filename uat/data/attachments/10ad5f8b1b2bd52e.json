@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301304,
+    "name": "Noe Bosco-Smith",
+    "email": "comment.1797498786009i4ki5c@automation.example",
+    "body": "Tabella veritas texo aggero degenero aeger umquam. Artificiose audacia tener acidus volaticus recusandae caveo. Corrupti ultra calcar corrumpo aveho."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301300,
+    "name": "Myrna Swaniawski-Bailey DDS",
+    "email": "comment.1797498782083wm1d8k@automation.example",
+    "body": "Arx valeo tabgo. Sapiente minus sui baiulus facere ubi odio aureus optio. Quae demum despecto adulatio dedico abstergo cupiditas vero cupressus."
+  }
+}

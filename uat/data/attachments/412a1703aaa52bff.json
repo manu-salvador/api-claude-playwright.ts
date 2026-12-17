@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301311,
+    "name": "Miss Thelma Grant",
+    "email": "comment.1797498802346bx4895@automation.example",
+    "body": "Velociter ulterius adipisci confero aetas charisma. Acidus fugiat thesis eum incidunt tonsor spiculum. Adstringo nulla consectetur acerbitas."
+  }
+}

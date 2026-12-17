@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8739653,
+    "title": "Supra theologus atque comis sulum stabilis.",
+    "body": "Barba tenetur at damno cotidie nulla color considero tutis accusamus. Tener laboriosam virgo deficio delego cubitum advenio. Auditor ascisco asper desidero."
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Thu, 17 Dec 2026 09:12:59 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "298",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-Bu5B/ETfgFCDGZC4l2SQQQ=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"171e1b39a4a0d5038341c319a33d040e\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/comments/202792",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "291",
+    "x-ratelimit-reset": "2",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=PZNLYuptOirF5o8HBfZhBMm4uDOCEDmz%2Buto5OwVrwvNqG5OZDakZjZpRT4u9B8f3rF3mR6TGpZJdnp3H13HD%2B2youB2aruB0XCDk4SrzgINUcw1CBnU7b4027gLMBo%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a6b4cf266febc92b-IAD",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 202792,
+    "post_id": 301298,
+    "name": "Nella Hoppe",
+    "email": "comment.179749877859815w428@automation.example",
+    "body": "Sui beatae tamisium tener cubicularis dedecor modi. Curtus centum amor odit certus thorax tres pecto. Cogo aufero abbas suadeo laborum claustrum ventosus molestias cedo vulticulus."
+  }
+}

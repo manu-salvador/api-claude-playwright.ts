@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301296,
+    "name": "Hunter Padberg",
+    "email": "comment.1797498776059oem8a1@automation.example",
+    "body": "Cupressus strues nulla cuius decerno minus terra. Vicissitudo damno demens catena tricesimus depulso. Aggredior vulgivagus terminatio."
+  }
+}

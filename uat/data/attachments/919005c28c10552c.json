@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Tate Dooley MD",
+    "email": "user.17974987900303vc2la@automation.example",
+    "gender": "male",
+    "status": "active"
+  }
+}

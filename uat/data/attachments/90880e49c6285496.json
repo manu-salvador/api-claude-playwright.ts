@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Nico Padberg",
+    "email": "user.1797498856305t20uv2@automation.example",
+    "gender": "female",
+    "status": "pending"
+  }
+}

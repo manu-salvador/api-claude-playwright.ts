@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301305,
+    "name": "Vicenta Homenick",
+    "email": "comment.1797498790516r8ur8k@automation.example",
+    "body": "Stella volutabrum ademptio cohaero carmen concido. Verumtamen solutio creo terreo crux substantia vilis veritas tempus. Antea stips tendo."
+  }
+}

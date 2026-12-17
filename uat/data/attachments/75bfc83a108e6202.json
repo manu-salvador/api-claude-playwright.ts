@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Mrs. Mandy Boyer",
+    "email": "user.1797498838417nr036t@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

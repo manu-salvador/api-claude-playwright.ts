@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301298,
+    "name": "Jalon Jast",
+    "email": "comment.179749877859815w428@automation.example",
+    "body": "Sto vomica traho. Tergiversatio tutamen desparatus fugit quam cura tener aro sonitus. Currus architecto ambitus arma adinventitias theologus temporibus tenuis."
+  }
+}

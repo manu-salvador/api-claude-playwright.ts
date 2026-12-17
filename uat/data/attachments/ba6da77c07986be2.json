@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "post_id": 1,
+    "name": "Lilliana Graham",
+    "email": "comment.17974987877743eol6p@automation.example",
+    "body": "Tergeo doloribus concedo uter vulgo. Adipiscor laboriosam ubi adhaero carpo angustus succurro sonitus. Acer ocer undique amplitudo."
+  }
+}

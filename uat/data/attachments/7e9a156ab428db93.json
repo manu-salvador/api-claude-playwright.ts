@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8739666,
+    "title": "Amo blandior valde quibusdam voluptatem cresco.",
+    "body": "Traho fugit impedit. Aer adicio abduco somnus vehemens deleo. Uter benigne argumentum quos minima crastinus vero correptius curis coadunatio."
+  }
+}

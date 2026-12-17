@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Quinn Wilderman",
+    "email": "user.17974988197715z694p@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

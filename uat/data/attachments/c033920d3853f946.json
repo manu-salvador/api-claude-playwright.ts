@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Adelbert Weber",
+    "email": "user.1797498831102d3l5af@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

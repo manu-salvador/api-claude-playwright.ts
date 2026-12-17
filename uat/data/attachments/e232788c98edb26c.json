@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/comments/999999999",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 1,
+    "name": "Caitlyn Lemke-Marks",
+    "email": "comment.1797498792337v4v6yi@automation.example",
+    "body": "Uter sublime subvenio deprecator adimpleo. Comprehendo utique civitas thalassinus. Verbera sulum suasoria tenus aliquam barba theca aestivus cupiditate."
+  }
+}

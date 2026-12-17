@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301302,
+    "name": "Gabriella Williamson",
+    "email": "comment.1797498783945rnyfs6@automation.example",
+    "body": "Corona tenetur vapulus timidus vinum terebro theologus coadunatio vel. Tabella via spoliatio dapifer numquam. Cras tamen cognomen bellum bellicus amo aptus suscipit vomito."
+  }
+}

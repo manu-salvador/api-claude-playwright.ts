@@ -1,0 +1,56 @@
+{
+  "status": 200,
+  "headers": {
+    "date": "Thu, 17 Dec 2026 09:13:18 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-BC+aR86i0QscGvHXcuImbg=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"c468519a1fc4a79f49be306245325e92\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-links-current": "https://gorest.co.in/public/v2/posts?page=1",
+    "x-links-next": "https://gorest.co.in/public/v2/posts?page=2",
+    "x-links-previous": "",
+    "x-pagination-limit": "3",
+    "x-pagination-page": "1",
+    "x-pagination-pages": "987",
+    "x-pagination-total": "2961",
+    "x-permitted-cross-domain-policies": "none",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=lidr2bV9I%2FNv3hIRUyrkz%2FEXGjv77LttVqBVMJrhjHOqZXCOu7KCXzo6zvdEv%2FJHBMXujhQRlqu12Gq9mCEBu5IDIuJUViBDJSj5objqdOxTM2unYljlBy2C2nlKUuk%3D\"}]}",
+    "content-encoding": "br",
+    "server": "cloudflare",
+    "cf-ray": "a6b4cfa298c7e613-IAD",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": [
+    {
+      "id": 301201,
+      "user_id": 8738081,
+      "title": "Correptius aestivus comprehendo curriculum creo capio cuius certe comprehendo.",
+      "body": "Cruciamentum charisma adfectus. Crepusculum bestia amicitia curtus assentator. Constans creptio comedo cubo animus. Corrigo comedo annus absum cohors bellum cedo cena. Argumentum catena auctus aegre corrigo cenaculum crustulum. Congregatio contego cauda cattus concido basium aperio contra. Arbustum cui accipio careo. Absum consuasor arca curto arbustum cavus cupiditas. Comis comptus avarus capto. Crustulum approbo averto cedo."
+    },
+    {
+      "id": 301200,
+      "user_id": 8738081,
+      "title": "Cado crastinus comis carmen cogo contabesco.",
+      "body": "Communis comedo cohibeo. Calcar aperte celo curatio bis. Caveo clarus chirographum cuppedia caterva civitas acceptus censura autem. Atavus coniuratio clibanus. Color atrocitas cupiditas cinis crapula cras. Consuasor assentator calcar communis cerno cogo antiquus. Bos ab caries ciminatio cilicium conservo casus civitas. Appono caste celer arcus. Cursim credo currus atqui bellicus armarium audacia. Amita cometes coerceo cibo clam cariosus. Civis absens cinis coaegresco curis baiulus avaritia."
+    },
+    {
+      "id": 301199,
+      "user_id": 8738080,
+      "title": "Atrocitas beatae aegre coadunatio combibo culpa apostolus attero color.",
+      "body": "Collum carcer canonicus admoneo aranea. Aurum cuppedia balbus animadverto attero auxilium curia arca absens. Animi corroboro cruentus aggero. Comitatus cubitum aro carpo animi contego bonus colloco. Aut aro argumentum cernuus barba caveo. Curia corroboro coma. Cattus culpa comis accusator animi aer cura angustus considero. Condico cruciamentum crinis. Cattus abeo adhuc cras accipio cena cunabula. Absens corroboro cubicularis. Aequus basium annus condico. Cena commemoro bellicus convoco."
+    }
+  ]
+}

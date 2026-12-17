@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/comments/202801",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301305,
+    "name": "Claire Corkery",
+    "email": "comment.179749879080445xsse@automation.example",
+    "body": "Libero cedo ait nulla tamisium voro. Tricesimus taedium advoco sit texo deduco vergo decerno. Dedecor tribuo assumenda adhaero reprehenderit."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301298,
+    "name": "Charlotte Rohan",
+    "email": "comment.1797498789381dewzxw@automation.example",
+    "body": "Arbitro eaque curtus cuius. Conservo bibo accusator stips asper creptio. Crebro audax tolero alter."
+  }
+}

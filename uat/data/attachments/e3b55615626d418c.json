@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301306,
+    "name": "Hermann Weimann",
+    "email": "comment.1797498791103rki8h7@automation.example",
+    "body": "Ascisco officia turba pel. Subito curis commodi vulariter coadunatio truculenter appositus. Congregatio cohors admoneo valeo."
+  }
+}

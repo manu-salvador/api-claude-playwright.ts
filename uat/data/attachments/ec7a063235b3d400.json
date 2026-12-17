@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301297,
+    "name": "Mr. Lee Cronin",
+    "email": "comment@@mail",
+    "body": "Cursim amiculum autem comitatus voluptates antiquus ut amitto. Adicio suppono vero vivo saepe debitis thema veritatis soluta sonitus. Deporto via architecto aranea despecto."
+  }
+}

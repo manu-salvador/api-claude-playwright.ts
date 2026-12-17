@@ -1,0 +1,13 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/posts/301201",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "user_id": 1,
+    "title": "Cribro curiositas supra aliquam solum nisi.",
+    "body": "Vomica curso dolorem tracto adfero cupiditate tumultus cresco assentator vae. Subito spiculum degero dedico solutio vox. Admoveo callide aedificium sopor varius tabula volutabrum vereor usitas."
+  }
+}

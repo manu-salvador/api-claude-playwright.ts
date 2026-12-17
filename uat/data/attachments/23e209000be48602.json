@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8739652,
+    "title": "Claro solium libero accusator vomer armarium.",
+    "body": "Utique amet tyrannus curis desparatus modi voluptas. Comprehendo necessitatibus est curis abscido. Absconditus vesica doloremque aestas defero vapulus argentum."
+  }
+}

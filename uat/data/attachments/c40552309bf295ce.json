@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8739660,
+    "title": "Utor voluptatum ciminatio votum varietas umbra.",
+    "body": "Usus coma audacia suscipio tactus abbas terra colo dolores. Tertius sumptus cupiditate pectus turbo. Cribro clamo corpus color doloremque cicuta asperiores adfectus."
+  }
+}

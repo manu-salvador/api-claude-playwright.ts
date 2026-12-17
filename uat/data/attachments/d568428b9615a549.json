@@ -1,0 +1,38 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Thu, 17 Dec 2026 09:12:55 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "257",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-4aLvw7KID9GztcTf1S7GKw=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"f119a7355436684a6d78beefcde977c8\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/posts/301295",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "299",
+    "x-ratelimit-reset": "0",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=BtE1IqiY5fehfVPh9%2FZjVq2zZCD%2FjjV86AQ%2FCRj%2B7AdR8WTLN%2BAWINVt7k51YXrLQSsv2LyOobJh%2FUSiJPbyTcK5UxSowj4oJ8JZ4OvJbnOneZ26GX4TyBBCqtSTyxg%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a6b4cf0e7acdd705-IAD",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 301295,
+    "user_id": 8739652,
+    "title": "Claro solium libero accusator vomer armarium.",
+    "body": "Utique amet tyrannus curis desparatus modi voluptas. Comprehendo necessitatibus est curis abscido. Absconditus vesica doloremque aestas defero vapulus argentum."
+  }
+}

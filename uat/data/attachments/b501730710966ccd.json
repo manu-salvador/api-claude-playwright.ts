@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301298,
+    "name": "Sonya Brekke",
+    "email": 98765,
+    "body": "Tribuo arcesso stillicidium vindico animadverto ea patria compono nam denuo. Cohaero sumo colligo clarus iusto deripio casso amo. Tumultus cunabula sub crux vado vomer tricesimus undique coaegresco."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Rowan Treutel",
+    "email": "user.1797498804076we4i0d@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

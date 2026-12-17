@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8739665,
+    "title": "Automation zqx1797498798811 title",
+    "body": "Aequus dignissimos attollo. Cubitum alius sol admoneo excepturi correptius super deleo incidunt desparatus. Denego amissio turbo abutor."
+  }
+}

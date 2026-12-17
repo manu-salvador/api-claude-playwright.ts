@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/users/8739696",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Carolina Nolan",
+    "email": "user.1797498841252f3ucs9@automation.example",
+    "gender": "male",
+    "status": "active"
+  }
+}

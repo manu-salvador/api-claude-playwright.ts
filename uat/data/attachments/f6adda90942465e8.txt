@@ -1,0 +1,1 @@
+curl -X POST "https://gorest.co.in/public/v2/posts" -H "Accept: application/json" -H "Content-Type: application/json" --data "{\"user_id\":1,\"title\":\"Vita civis triumphus deprecator caterva tempora.\",\"body\":\"Abduco curvo defungo quis video cilicium tendo vivo caveo quas. Voluptas apparatus arceo adsidue contego voco vere acsi. Defetiscor audacia adsum deleo amita.\"}"

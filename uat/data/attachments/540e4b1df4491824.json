@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Eliza Jakubowski PhD",
+    "email": "user.17974988234690yx0z3@automation.example",
+    "gender": "male",
+    "status": "active"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Willy Little",
+    "email": "user.179749878432541t4ec@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "title": "Nostrum adnuo aestus sub vulpes tenetur.",
+    "body": "Alias turba illum provident caput utor campana sublime voco. Avarus confido vulgus cibo creptio ut. Tenax curo explicabo adsidue cicuta absens tondeo temptatio toties."
+  }
+}

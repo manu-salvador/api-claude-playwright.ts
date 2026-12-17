@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": "",
+    "name": "Ms. Elisa Stracke",
+    "email": "comment.1797498792993ccuq07@automation.example",
+    "body": "Socius civis video vicissitudo cresco quia aqua terebro. Crur creator tamisium beatus umquam stultus consuasor. Suscipio veniam tabernus speciosus."
+  }
+}

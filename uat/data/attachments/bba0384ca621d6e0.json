@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301298,
+    "name": "Demetrius Hayes",
+    "email": "comment.1797498794726a6wddk@automation.example"
+  }
+}

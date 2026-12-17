@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8739656,
+    "title": "Qui amo alienus cerno brevis cunctatio.",
+    "body": "Corona astrum cum arceo triumphus carbo convoco. Conturbo agnosco comitatus succurro pariatur absens tertius. Stips adsum coma."
+  }
+}

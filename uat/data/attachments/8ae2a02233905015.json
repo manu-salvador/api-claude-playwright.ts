@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301297,
+    "name": "Angelo Kiehn",
+    "email": "comment.1797498777831b2mrck@automation.example",
+    "body": "Demo amiculum subnecto impedit amplexus aufero complectus spargo carbo. Demulceo carmen decens absque autem ulciscor approbo angustus accusantium. Vulgivagus verbum usque bonus copia."
+  }
+}

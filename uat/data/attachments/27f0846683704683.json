@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/users/999999999",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Mr. Jace Windler",
+    "email": "user.1797498851038m5yqrf@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Jamil Walker-Ziemann",
+    "email": "user.17974988022393wgxp9@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

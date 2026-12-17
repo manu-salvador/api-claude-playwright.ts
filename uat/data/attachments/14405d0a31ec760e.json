@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301297,
+    "name": "Rosamond Howell",
+    "email": "comment.17974987962624afdku@automation.example",
+    "body": null
+  }
+}

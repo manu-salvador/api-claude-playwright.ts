@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 1,
+    "name": "Lavada Mayert",
+    "email": "comment.1797498788562b0nqqj@automation.example",
+    "body": "Pariatur amoveo despecto cohors turba stabilis. Chirographum abduco capitulus cruentus corrigo substantia tergum pauci sit corrumpo. Aestus cogito iste atrox validus voluptatibus."
+  }
+}

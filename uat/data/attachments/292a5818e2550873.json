@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301303,
+    "name": "Alize Mann II",
+    "email": "comment.17974987855331wg4a8@automation.example",
+    "body": "Vindico quia vinum confugo ait. Apud atqui damno nihil minima. Calculus bestia iure alii cilicium solus solum tener."
+  }
+}

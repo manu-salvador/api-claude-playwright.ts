@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301299,
+    "name": "German Monahan",
+    "email": "comment.1797498780461tdvdgm@automation.example",
+    "body": "Statim id creptio. Aut dolorem testimonium concido. Usus soleo undique depromo arbustum auditor pecus accusantium ullam."
+  }
+}

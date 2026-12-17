@@ -1,0 +1,38 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Thu, 17 Dec 2026 09:13:24 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "296",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-ASkBPo8xvuVcQEn8SVuCqQ=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"160977ab0f8c7457206badbe1315f5f6\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/posts/301313",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "246",
+    "x-ratelimit-reset": "11",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=j36ar%2BPtSiQmdr%2FiY8pomHa0rH0zXws0KohzxrJ2Pt%2FO9YFLR5vE1JEELeL0eV3mzfBi0k%2FaSI0jwa4FtsiiEp6wf8s7AfuDp6VJFfsA%2BUJR%2B%2BKkDYSJxa2b1OW1BJs%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a6b4cfc778aaaaa5-IAD",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 301313,
+    "user_id": 8739671,
+    "title": "Auditor bardus comis adulescens vulgus vulnero.",
+    "body": "Utroque undique sophismata tonsor tondeo similique cilicium odit curtus. Creta deficio culpo amplitudo adamo denique cultellus summisse asperiores curto. Sunt barba cariosus traho callide angustus."
+  }
+}

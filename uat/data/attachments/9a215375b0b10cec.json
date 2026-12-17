@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/comments/202797",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301302,
+    "name": "Kiarra Koelpin",
+    "email": "comment.17974987842447riwkv@automation.example",
+    "body": "Antiquus verumtamen admoveo antepono strenuus attero. Cubitum adulatio venia. Spoliatio facere confido caput solio virga crudelis."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8739677,
+    "title": "Xiphias tristis bestia curatio autus volo.",
+    "body": "Tergum quidem praesentium vesper possimus sit. Succurro veritatis conforto. Adaugeo spiculum ad amoveo ea."
+  }
+}

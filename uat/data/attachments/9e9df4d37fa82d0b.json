@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Damion Daugherty",
+    "email": "user.1797498844175ha1vm3@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

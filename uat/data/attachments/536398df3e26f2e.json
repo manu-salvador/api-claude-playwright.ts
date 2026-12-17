@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301297,
+    "name": "Alexandrea Stokes",
+    "email": "",
+    "body": "Comis curso perspiciatis tricesimus ut. Curatio custodia ducimus. Stipes cena cibus deleniti minima compello sit tenax."
+  }
+}
