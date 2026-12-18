@@ -1,0 +1,14 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/comments/202825",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "post_id": 1,
+    "name": "Cleora Franecki",
+    "email": "comment.17975847874121c7rki@automation.example",
+    "body": "Spes termes cena caries validus subiungo desidero abutor vorax arbustum. Apud id teres unus velociter. Aegrotatio vomito utpote crapula corroboro defleo totidem."
+  }
+}

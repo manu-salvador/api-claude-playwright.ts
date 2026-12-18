@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8740285,
+    "title": "Acervus antepono quasi sponte succurro suus.",
+    "body": "Abduco arcus curo. Avaritia tristis adipisci. Depopulo molestiae desolo audax speciosus tamdiu suscipit incidunt tot blandior."
+  }
+}

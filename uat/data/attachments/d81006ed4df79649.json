@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "title": "Amor amoveo sum taedium caritas aestus.",
+    "body": "Volup ventosus umerus aureus. Ambulo ara complectus ustulo. Confugo crapula vindico strues."
+  }
+}

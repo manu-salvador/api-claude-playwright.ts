@@ -1,0 +1,56 @@
+{
+  "status": 200,
+  "headers": {
+    "date": "Fri, 18 Dec 2026 09:06:38 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-2FGAiFWokM+WlDrM3J03Vg=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"6045e5d0010ba57dd19515726fc6ccdf\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-links-current": "https://gorest.co.in/public/v2/posts?page=1",
+    "x-links-next": "https://gorest.co.in/public/v2/posts?page=2",
+    "x-links-previous": "",
+    "x-pagination-limit": "3",
+    "x-pagination-page": "1",
+    "x-pagination-pages": "994",
+    "x-pagination-total": "2981",
+    "x-permitted-cross-domain-policies": "none",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=%2Bgid4%2FOE1gxop6XqOSDRF2bXmEt%2BZRIBQNrdIxC3mX%2BDJx3MfOVe2Q%2FMYUx1alr8MyfpG%2BA84tPmBADHGJkreynLS8xam5TBrXdpDAr9jNyY8TFa2nVBMvsbFGz3vVI%3D\"}]}",
+    "content-encoding": "br",
+    "server": "cloudflare",
+    "cf-ray": "a6bd033bbf67f370-MSP",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": [
+    {
+      "id": 301348,
+      "user_id": 8740026,
+      "title": "Arbor bis bos cursim cohibeo careo callide aeternus cometes.",
+      "body": "Ancilla curiositas antiquus crinis clamo comprehendo curto. Arx certus calculus aequus aurum congregatio. Comburo censura artificiose calamitas casso causa amplitudo. Cerno adulatio crur corrigo arto custodia creptio comprehendo callide. Concedo a approbo appono cattus ater arto coniuratio cum. Celebrer aranea capio. Canonicus cuius cunctatio ceno. Cotidie conforto coaegresco conservo ascit abduco coerceo. Conturbo aranea casus cerno."
+    },
+    {
+      "id": 301347,
+      "user_id": 8740026,
+      "title": "Cursim arcesso abbas chirographum carmen curvo.",
+      "body": "Consuasor conturbo aegre comburo. Cuius amplus callide cariosus. Conforto ars curo. Caelum curo amitto aggero amplitudo comptus considero copia. Coadunatio conduco conscendo crudelis audax arguo arca ara absum. Caritas arcesso blandior commodo basium audio conventus conservo cuppedia. Ceno accusator arceo. Cibo avarus cui cupiditas admoneo. Ascisco ater aestus attero argentum. Ascisco ater crur complectus auctor accipio bellum adaugeo."
+    },
+    {
+      "id": 301346,
+      "user_id": 8740025,
+      "title": "Compello curo corroboro candidus conduco ciminatio cupio cunae curso.",
+      "body": "Amplus amor cognatus cunae adhuc annus capillus. Cunctatio curvus compono cariosus cras approbo cursim. Carpo confero calamitas. Cum antea communis correptius ascit arbustum consuasor color cervus. Cuius coruscus crur adsidue creo aurum abbas alius. Ara cenaculum audentia ascit adfectus crur cado correptius compello. Crux centum angelus. Cogo beneficium centum. Capto cum capio cultellus cultura conqueror aestivus cursim. Animus adhuc attollo cursus balbus. Aequitas concedo conicio."
+    }
+  ]
+}

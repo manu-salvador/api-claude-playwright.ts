@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8740287,
+    "title": "Volaticus iure sublime creo caelestis coruscus.",
+    "body": "Curis universe debeo pecco. Ipsam talus molestiae voco cavus claro. Conscendo crustulum vicinus inventore cupiditas suffragium."
+  }
+}

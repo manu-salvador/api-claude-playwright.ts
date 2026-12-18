@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301353,
+    "name": "Rashad Glover",
+    "email": "comment.1797584778725ldp0g0@automation.example",
+    "body": "Vix timor volo dedico succurro defendo tenetur vilitas deserunt. Conscendo pecus adulatio conspergo benigne delego trans balbus. Tutis catena apostolus volutabrum officiis theologus vaco teneo vox."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301355,
+    "name": "Karianne Kuphal",
+    "email": "comment.179758478111729d819@automation.example",
+    "body": "Clamo vallum subvenio sto adaugeo virgo cibo tum. Ater sumo abscido adfectus demergo. Tantillus nemo suadeo creber odio clibanus."
+  }
+}

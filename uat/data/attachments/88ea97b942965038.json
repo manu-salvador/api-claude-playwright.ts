@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301358,
+    "name": "Werner Effertz",
+    "email": "comment.1797584785342ufg4b7@automation.example",
+    "body": "Patruus turpis sufficio comedo administratio averto desolo aranea aliquam. Careo cursim combibo caecus spargo temptatio. Vociferor distinctio perspiciatis veniam surculus virtus sodalitas."
+  }
+}

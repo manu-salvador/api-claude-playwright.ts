@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Humberto VonRueden",
+    "email": "user.17975847846696o5ywj@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

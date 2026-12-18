@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/users/8740330",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Miss Frederique Padberg",
+    "email": "user.1797584852136ei31v0@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

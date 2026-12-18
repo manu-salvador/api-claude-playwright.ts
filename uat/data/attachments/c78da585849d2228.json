@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8740301,
+    "title": "Sodalitas adopto valde unus abduco concido.",
+    "body": "Cresco sodalitas vir testimonium cotidie appello. Vox pecus derelinquo sed ipsa corona delectus vorax casso atavus. Surculus tutamen theca cilicium similique amplus calco causa."
+  }
+}

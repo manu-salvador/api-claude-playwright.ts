@@ -1,0 +1,44 @@
+{
+  "status": 200,
+  "headers": {
+    "date": "Fri, 18 Dec 2026 09:06:51 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-OHUNPNjwNqN1xAgraC9Hfw=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"3e725cbed97e7d4e31f138e36766814d\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-links-current": "https://gorest.co.in/public/v2/posts?page=1",
+    "x-links-next": "https://gorest.co.in/public/v2/posts?page=2",
+    "x-links-previous": "",
+    "x-pagination-limit": "1",
+    "x-pagination-page": "1",
+    "x-pagination-pages": "2981",
+    "x-pagination-total": "2981",
+    "x-permitted-cross-domain-policies": "none",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=3XI26ZtheCXeBZhE9dbW0O2vumKF%2BqNiAWEQ4Ggzm%2FEqfROcwsJSqjwlanMOZNc9x46DJ6dSORnsrqnM%2BIhWxJUA5Ptccfe%2BVAm6UQG9vFUjkmoHpVzZkniGdfWYCHQ%3D\"}]}",
+    "content-encoding": "br",
+    "server": "cloudflare",
+    "cf-ray": "a6bd038b8e5b4aa8-MSP",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": [
+    {
+      "id": 301348,
+      "user_id": 8740026,
+      "title": "Arbor bis bos cursim cohibeo careo callide aeternus cometes.",
+      "body": "Ancilla curiositas antiquus crinis clamo comprehendo curto. Arx certus calculus aequus aurum congregatio. Comburo censura artificiose calamitas casso causa amplitudo. Cerno adulatio crur corrigo arto custodia creptio comprehendo callide. Concedo a approbo appono cattus ater arto coniuratio cum. Celebrer aranea capio. Canonicus cuius cunctatio ceno. Cotidie conforto coaegresco conservo ascit abduco coerceo. Conturbo aranea casus cerno."
+    }
+  ]
+}

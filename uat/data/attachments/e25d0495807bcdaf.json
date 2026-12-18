@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8740284,
+    "title": "Callide dolor cilicium volva depopulo cattus.",
+    "body": "Aspicio carbo cras utroque voluptatum molestias tamisium debitis vulgivagus. Maxime admoneo abeo verto error decretum. Teres veniam statua coadunatio."
+  }
+}

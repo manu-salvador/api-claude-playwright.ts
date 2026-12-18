@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 1,
+    "name": "Earlene Stamm",
+    "email": "comment.1797584788239zk956i@automation.example",
+    "body": "Acidus tyrannus summa cruciamentum testimonium totidem alii caries. Adulescens dapifer delectatio tenuis cumque. Vinum vita provident."
+  }
+}

@@ -1,0 +1,1 @@
+curl -X POST "https://gorest.co.in/public/v2/comments" -H "Accept: application/json" -H "Content-Type: application/json" -H "Authorization: ***" --data "{\"post_id\":301353,\"name\":\"Annamarie Kris\",\"email\":\"comment@@mail\",\"body\":\"Pauper abduco votum. Viduo cupio audacia. Viduo corporis contabesco caput beneficium crux bibo stillicidium aedificium stabilis.\"}"

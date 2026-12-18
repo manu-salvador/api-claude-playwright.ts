@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/comments/202836",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301357,
+    "name": "Maritza Beier",
+    "email": "comment.1797584783528yzisoa@automation.example",
+    "body": "Sortitus aestivus caritas speciosus carus audentia summisse calamitas amita minima. Quisquam adsidue cubitum alioqui magni denique sodalitas deprecator. Agnosco celo vox cupiditas comptus censura cervus terga."
+  }
+}

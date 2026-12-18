@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301352,
+    "name": "Pink Cremin",
+    "email": "comment.1797584777685ln2qa7@automation.example",
+    "body": "Substantia adopto timor terreo vestigium. Ocer confido calculus crapula aliquid eos casus usque turba textus. Considero asper argentum subnecto cattus audax dedico derelinquo aduro tendo."
+  }
+}

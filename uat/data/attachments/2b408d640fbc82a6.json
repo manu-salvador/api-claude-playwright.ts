@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8740298,
+    "title": "Vitium candidus trans pecto ambitus quam.",
+    "body": "Suppono aestas absconditus subiungo casus cubitum. Ager inventore cur. Ventus error itaque."
+  }
+}

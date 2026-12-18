@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Osborne Christiansen",
+    "email": "user.17975848088619cylp8@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": "abc",
+    "name": "Manuela Zulauf",
+    "email": "comment.179758479477807m9l4@automation.example",
+    "body": "Clamo admiratio corroboro cohors conturbo soluta conscendo subvenio depereo. Aspicio veniam ullus cavus totam adaugeo. Templum deorsum tondeo aer possimus nam verecundia conscendo culpa deleo."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8740299,
+    "title": "Auxilium curvo alioqui credo texo vitiosus.",
+    "body": "Clibanus unde coepi usitas triumphus sulum vilis commemoro velut. Consequuntur cenaculum alo sequi universe agnitio vis taceo debeo. Curvo clarus perspiciatis curto demitto in defleo vester aperiam quas."
+  }
+}

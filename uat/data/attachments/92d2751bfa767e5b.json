@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8740288,
+    "title": "Aspernatur coruscus decimus timidus aranea vinco.",
+    "body": "Thesaurus voluntarius tracto hic apostolus tumultus caveo terror. Stabilis summisse corroboro abbas abundans sono acervus absum vesica teres. Vitae utrum vilis defaeco stillicidium officiis brevis comedo."
+  }
+}

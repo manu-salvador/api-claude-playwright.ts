@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301360,
+    "name": "Aidan Mohr",
+    "email": "comment.1797584790288nu8uzl@automation.example",
+    "body": "Qui sponte stillicidium auditor praesentium conor celo defero conatus demulceo. Adulatio commemoro charisma. Attollo urbs confido tredecim thorax."
+  }
+}

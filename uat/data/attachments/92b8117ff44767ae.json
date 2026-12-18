@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301351,
+    "name": "Reuben Bogan",
+    "email": "comment.17975847750493qdo29@automation.example",
+    "body": "Cauda astrum bellum adulatio tergeo. Usus avarus teneo abstergo. Est turpis suggero in audax sophismata tabula voveo derelinquo."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/posts/301348",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "user_id": 1,
+    "title": "Magni varietas advoco vinum capillus caute.",
+    "body": "Utroque ait aliquid clam viridis celer optio corona comburo. Tamdiu ipsum tui crux chirographum denuo ullam cursus decumbo. Acies tepidus carmen deputo canis arceo coruscus angustus facere deserunt."
+  }
+}

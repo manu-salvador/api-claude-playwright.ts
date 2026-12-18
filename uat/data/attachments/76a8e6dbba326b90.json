@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "user_id": 1,
+    "title": "Ubi usitas strenuus damno sol animi.",
+    "body": "Earum quo sortitus. Abundans adhaero abduco delibero. Verto armarium celer pecco uberrime cunctatio cupio."
+  }
+}

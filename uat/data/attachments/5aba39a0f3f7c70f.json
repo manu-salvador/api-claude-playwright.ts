@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301359,
+    "name": "Ms. Edith Leffler Jr.",
+    "email": "comment.17975847854456bvw6j@automation.example",
+    "body": "Tristis crur clamo expedita adhaero. Canonicus solutio tendo. Sponte conqueror caveo odio denego vicinus."
+  }
+}

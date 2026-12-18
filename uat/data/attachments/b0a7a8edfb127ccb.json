@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301353,
+    "name": "Annamarie Kris",
+    "email": "comment@@mail",
+    "body": "Pauper abduco votum. Viduo cupio audacia. Viduo corporis contabesco caput beneficium crux bibo stillicidium aedificium stabilis."
+  }
+}

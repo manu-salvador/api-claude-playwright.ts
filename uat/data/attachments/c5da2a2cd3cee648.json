@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8740300,
+    "title": "Audacia timor brevis vinitor depopulo accusamus.",
+    "body": "Utpote subiungo angustus illum ulterius. Teneo tabernus adfectus. Suffragium vociferor aranea unde caelum veritatis deludo adficio canto suasoria."
+  }
+}

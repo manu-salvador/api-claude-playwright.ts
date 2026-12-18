@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/todos",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8740281,
+    "title": "Varius vulpes illum bellum suscipio video.",
+    "due_on": "2026-12-28",
+    "status": true
+  }
+}

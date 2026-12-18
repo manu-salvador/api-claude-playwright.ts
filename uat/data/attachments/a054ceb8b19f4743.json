@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301357,
+    "name": "Nat Klocko",
+    "email": "comment.179758478317117q0ed@automation.example",
+    "body": "Attonbitus acerbitas vorago vitae ventito volubilis culpa bos ait depopulo. Vapulus aggredior vilis viscus tabesco ascit. Solus amitto facere tum."
+  }
+}

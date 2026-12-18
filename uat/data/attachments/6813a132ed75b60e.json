@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8740302,
+    "title": "Cavus valetudo arcesso victoria pauci cernuus.",
+    "body": "Barba delego sumo copiose aveho vigilo cuppedia aeger viduo combibo. Tero quod hic aeneus labore. Culpa delibero stultus cibo corrigo tredecim cupio tenuis."
+  }
+}

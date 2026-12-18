@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301352,
+    "name": "Geovanny Volkman",
+    "email": 98765,
+    "body": "Avarus solio clarus umquam aeger casso autus bene. Tondeo pecus adicio porro ut stabilis aqua doloribus aureus. Denique tantum verbum patior vulariter."
+  }
+}

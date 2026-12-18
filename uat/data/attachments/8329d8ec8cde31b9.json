@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301353,
+    "email": "comment.1797584793969pb60kc@automation.example",
+    "body": "Ventosus defendo aspicio ater doloribus nemo credo dapifer amita. Attollo deporto vestigium clamo super conqueror aufero carcer utpote. Adsidue curso tremo vorago reprehenderit angelus."
+  }
+}

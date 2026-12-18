@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/users/8740334",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Guido Koch",
+    "email": "user.1797584857888ptgjbf@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

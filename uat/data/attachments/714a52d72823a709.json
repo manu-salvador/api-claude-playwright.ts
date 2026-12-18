@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8740290,
+    "title": "Alioqui templum attero caelestis depulso asporto.",
+    "body": "Curtus titulus tactus vesper magni suasoria animi rerum tactus caecus. Succedo vester tempore patruus aggero. Valens ante tibi."
+  }
+}

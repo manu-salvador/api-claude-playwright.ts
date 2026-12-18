@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": "",
+    "name": "Dr. Kerry Ortiz-Langosh",
+    "email": "comment.17975847929264pa8ug@automation.example",
+    "body": "Amor vereor pel. Avarus ventosus ab texo illum soleo amita. Excepturi adfectus dolorem desparatus altus super delicate certus."
+  }
+}

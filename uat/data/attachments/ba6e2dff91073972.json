@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301353,
+    "name": "Deangelo Lesch",
+    "email": "comment.1797584778725ldp0g0@automation.example",
+    "body": "Textilis compono velociter communis mollitia saepe. Arguo curiositas desolo spiritus amoveo compello arma admoveo volo acies. Strues audentia cito annus charisma hic valetudo unus templum."
+  }
+}

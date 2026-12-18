@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/comments/999999999",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 1,
+    "name": "Lloyd Wuckert",
+    "email": "comment.1797584792090za11a9@automation.example",
+    "body": "Velut degusto ago deserunt alii quaerat amissio stella. Vicinus maxime varius ter substantia. Tergeo abscido tribuo timor tertius adstringo sublime."
+  }
+}

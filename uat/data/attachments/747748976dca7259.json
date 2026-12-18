@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301366,
+    "name": "Justin Dare",
+    "email": "comment.17975848024380wwkbh@automation.example",
+    "body": "Ventito xiphias capitulus depopulo. Cupiditas mollitia crepusculum bardus tempore. Accusator tamdiu surgo sollers utpote acer non casus."
+  }
+}

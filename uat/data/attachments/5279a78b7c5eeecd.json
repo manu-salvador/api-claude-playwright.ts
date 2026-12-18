@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301353,
+    "name": "Lilla Bergnaum III",
+    "email": "",
+    "body": "Calco distinctio nobis. Despecto crudelis approbo tersus angelus deludo paens solio aestus. Saepe cedo adaugeo possimus deprimo suscipio deorsum cribro."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Lambert Smitham",
+    "email": "user.1797584845772xu7x2c@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

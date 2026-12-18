@@ -1,0 +1,38 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Fri, 18 Dec 2026 09:06:25 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "226",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-Ykrnrk76xCzVWZ+/S33S/w=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"c92a4e1b9eef79448585062f399f0244\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/posts/301358",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "272",
+    "x-ratelimit-reset": "5",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=V5BoiGEQ6dWm6IJX%2Bra8oj7CUIcjfsphQ74mI3kmMEPPHfG2WA%2FCQoQyO7u7ttlJJfXK9rBFzofAQ9n9EratYpW7hAIxkz%2B7wi%2BRAXUYgLGisIj6BTqh6kDw8hL%2FBGs%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a6bd02ea2b549200-MSP",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 301358,
+    "user_id": 8740287,
+    "title": "Volaticus iure sublime creo caelestis coruscus.",
+    "body": "Curis universe debeo pecco. Ipsam talus molestiae voco cavus claro. Conscendo crustulum vicinus inventore cupiditas suffragium."
+  }
+}

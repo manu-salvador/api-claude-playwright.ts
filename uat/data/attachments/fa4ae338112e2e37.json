@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Mr. Alan Torp",
+    "email": "user.17975847848211m95kv@automation.example",
+    "gender": "male",
+    "status": "active"
+  }
+}

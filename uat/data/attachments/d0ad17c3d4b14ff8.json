@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301350,
+    "name": "Arno Kemmer",
+    "email": "comment.1797584774721ibup8p@automation.example",
+    "body": "Adeptio ducimus cogo. Acsi aer vociferor amiculum tardus acidus vicinus cubitum centum vinculum. Ademptio perferendis tabesco ullam delectatio ratione vobis magnam vulgaris defessus."
+  }
+}

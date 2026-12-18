@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8740303,
+    "title": "Vester velociter eius odit sonitus utrum.",
+    "body": "Cattus fuga patrocinor super beneficium talus venio. Umerus admitto turbo blanditiis conatus. Vulnus attero quaerat absque vulpes defendo adduco."
+  }
+}

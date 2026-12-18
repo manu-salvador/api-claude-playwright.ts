@@ -1,0 +1,1 @@
+curl -X PATCH "https://gorest.co.in/public/v2/users/8740321" -H "Accept: application/json" -H "Content-Type: application/json" -H "Authorization: ***" --data "{\"email\":\"user.1797584845772xu7x2c@automation.example\"}"

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Anais Kassulke Jr.",
+    "email": "user.17975848639661sgqrr@automation.example",
+    "gender": 1,
+    "status": "active"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301356,
+    "name": "Lyda Stiedemann",
+    "email": "comment.1797584782880s3whhw@automation.example",
+    "body": "Ambulo adamo undique accommodo. Tutamen vulnero sonitus eaque auditor ut tardus. Amissio cribro magnam averto calamitas vetus vereor confugo cupressus coniuratio."
+  }
+}

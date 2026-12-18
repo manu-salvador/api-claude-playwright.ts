@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301352,
+    "name": "Mrs. Marjory Thompson",
+    "email": "comment.1797584777304e5tsrf@automation.example",
+    "body": "Civis accedo confugo adstringo. In desipio succedo carmen tero cotidie. Sui caveo sursum compello laborum tunc cruentus aeternus saepe crebro."
+  }
+}

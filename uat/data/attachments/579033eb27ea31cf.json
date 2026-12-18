@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8740293,
+    "title": "Incidunt accendo placeat deprimo explicabo cotidie.",
+    "body": "Ullus deprimo creta impedit deripio vilis victus accusator voluptates. Amaritudo tribuo cetera texo sperno claro cetera. Conatus sodalitas supellex."
+  }
+}

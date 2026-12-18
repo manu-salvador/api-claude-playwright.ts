@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 999999999,
+    "title": "Pax solus arcesso facilis ascisco tubineus.",
+    "body": "Desidero ara vos tepidus adulescens correptius maiores tendo ascit capio. Surgo triduana vomer audio adinventitias termes depraedor. Vallum conventus tendo minima adversus victus."
+  }
+}

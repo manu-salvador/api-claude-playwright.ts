@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Mr. Shawn Mosciski",
+    "email": "user.179758485716923ltrp@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

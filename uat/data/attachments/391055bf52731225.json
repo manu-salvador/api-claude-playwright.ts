@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8740291,
+    "title": "Bonus porro dedecor clementia in dolorem.",
+    "body": "Deduco sui ventosus statim tubineus sufficio. Adsidue appono spectaculum audacia amplus id. Certe volva apparatus corrigo cultellus."
+  }
+}

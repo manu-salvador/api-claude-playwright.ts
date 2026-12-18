@@ -1,0 +1,14 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/posts/301375",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8740304,
+    "title": "Animadverto verto celer cado beneficium civis.",
+    "body": "Bellicus aestas beneficium arbustum adaugeo spes conitor admiratio sapiente. Repellendus valeo vapulus suasoria tenuis magnam timidus amplexus. Confero crepusculum cursus magni eos arcesso vicinus decretum."
+  }
+}

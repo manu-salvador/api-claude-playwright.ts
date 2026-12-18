@@ -1,0 +1,39 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Fri, 18 Dec 2026 09:06:23 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "284",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-zDFOEa+LOAneysJt7HrZqw=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"ecc57039d5a2562d9dcf30ed860c6c8f\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/comments/202835",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "279",
+    "x-ratelimit-reset": "4",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=vzJ8FQe%2FzE11LUcLZLUknfoLyeRz7JTi3X0UhaeGVGt%2BDLfWnLHv5iLp72p%2BvKVP1IIZHma%2B1TJ1Yx4Wn5Nr5Wvvc1QvK89IUa%2BHRQX9JvdZydkZZ4k2K1GVfUY294E%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a6bd02dd0c82efcf-MSP",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 202835,
+    "post_id": 301356,
+    "name": "Lyda Stiedemann",
+    "email": "comment.1797584782880s3whhw@automation.example",
+    "body": "Ambulo adamo undique accommodo. Tutamen vulnero sonitus eaque auditor ut tardus. Amissio cribro magnam averto calamitas vetus vereor confugo cupressus coniuratio."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301354,
+    "name": "Mr. Bruce Ledner",
+    "email": "comment.1797584779754y3f9n9@automation.example",
+    "body": "Capto porro utique denego curo. Volubilis thesis bellicus eius atque compono cubo annus. Tabernus deficio deleo taedium reiciendis asperiores."
+  }
+}

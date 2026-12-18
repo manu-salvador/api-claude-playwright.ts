@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301352,
+    "name": "Arlo Flatley II",
+    "email": "comment.1797584793466bfgayk@automation.example",
+    "body": ""
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301352,
+    "name": "Joaquin Little",
+    "body": "Carbo denique sumptus alveus. Thorax vicissitudo acidus. Deleniti subvenio vespillo deinde vulgivagus."
+  }
+}

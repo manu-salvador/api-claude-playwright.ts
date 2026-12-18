@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": false,
+    "name": "Mrs. Amari Rau MD",
+    "email": "comment.17975847948798q35ak@automation.example",
+    "body": "Laudantium verus utrum victus altus vulgus sunt cito tendo. Corrigo sono congregatio asperiores denique conculco totidem suadeo caput. Crebro ager laboriosam auctus mollitia tondeo spero vilicus aeternus."
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Fri, 18 Dec 2026 09:06:15 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "300",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-gb66/gNBAp0raNnW/FNZuw=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"35d844c07f920f32d18605b120d90c96\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/comments/202827",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "298",
+    "x-ratelimit-reset": "0",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=%2BGbeuW4kqg80ADU2zDo%2BDxflPqte14J%2F0gqQjQqeFe1M6rbC6Ei7FuBPULBCjNQVTfju8BHNWKn2uPVIa0QrH3In0pZ5QbKmzbQMKjBv%2Bz7M7hOYdwpPLIY9Ylw8IMQ%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a6bd02aa09a9a1bb-MSP",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 202827,
+    "post_id": 301350,
+    "name": "Arno Kemmer",
+    "email": "comment.1797584774721ibup8p@automation.example",
+    "body": "Adeptio ducimus cogo. Acsi aer vociferor amiculum tardus acidus vicinus cubitum centum vinculum. Ademptio perferendis tabesco ullam delectatio ratione vobis magnam vulgaris defessus."
+  }
+}

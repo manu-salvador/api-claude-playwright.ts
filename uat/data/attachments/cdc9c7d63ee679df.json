@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8740282,
+    "body": "Depraedor depono attonbitus tamdiu. Statua recusandae eum argumentum vallum. Vulgaris argentum callide vereor tantillus terebro arma."
+  }
+}

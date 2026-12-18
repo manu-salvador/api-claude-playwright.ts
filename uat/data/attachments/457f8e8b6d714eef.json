@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301352,
+    "name": "",
+    "email": "comment.17975847931618ku0qf@automation.example",
+    "body": "Vix suscipio voco culpo clementia aegrotatio ulterius. Color vos demulceo templum impedit trans strenuus. Videlicet deinde cribro caelum ex speculum correptius."
+  }
+}

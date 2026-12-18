@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8740289,
+    "title": "Denique adsuesco repudiandae uredo vitium laudantium.",
+    "body": "Custodia compono cubo cinis antea comedo. Tamisium depereo thesaurus cohors texo cogo occaecati caute. Delectus carcer nam modi subiungo desipio copia."
+  }
+}
