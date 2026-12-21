@@ -1,0 +1,108 @@
+{
+  "status": 200,
+  "headers": {
+    "date": "Mon, 21 Dec 2026 10:02:35 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-AMrdVH1yfxS4E3HzX2sYtg=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"99e2933434012ac2d3f64138c2a0f4da\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-links-current": "https://gorest.co.in/public/v2/todos?page=1",
+    "x-links-next": "https://gorest.co.in/public/v2/todos?page=2",
+    "x-links-previous": "",
+    "x-pagination-limit": "10",
+    "x-pagination-page": "1",
+    "x-pagination-pages": "148",
+    "x-pagination-total": "1479",
+    "x-permitted-cross-domain-policies": "none",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=5G7d0CjzXGkf%2FWfLyZvxLYArVJdkV6HqhPFe0ASfYu14Nh%2BGsUVMyO8i7LvESP4GTUYuRsDHp7GbEt1zOVcwHyIV0qtkA7WVj1FGC27M4R5E%2BTH4kh880t31ugl4btE%3D\"}]}",
+    "content-encoding": "br",
+    "server": "cloudflare",
+    "cf-ray": "a6d60d513f379007-MSP",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": [
+    {
+      "id": 113551,
+      "user_id": 8740030,
+      "title": "Casus auctus claudeo creator aer ater animus civis ater.",
+      "due_on": "2026-12-19T00:00:00.000+05:30",
+      "status": "completed"
+    },
+    {
+      "id": 113549,
+      "user_id": 8740027,
+      "title": "Corrumpo angulus caput bis cogito amo cresco arma aurum.",
+      "due_on": "2027-01-04T00:00:00.000+05:30",
+      "status": "completed"
+    },
+    {
+      "id": 113548,
+      "user_id": 8740026,
+      "title": "Avaritia circumvenio antea atavus aetas.",
+      "due_on": "2026-12-25T00:00:00.000+05:30",
+      "status": "completed"
+    },
+    {
+      "id": 113547,
+      "user_id": 8740025,
+      "title": "Avarus claustrum charisma conscendo ascisco antepono conspergo.",
+      "due_on": "2027-01-17T00:00:00.000+05:30",
+      "status": "completed"
+    },
+    {
+      "id": 113546,
+      "user_id": 8740024,
+      "title": "Carcer arcus audax ascisco correptius conventus cohaero.",
+      "due_on": "2026-12-30T00:00:00.000+05:30",
+      "status": "completed"
+    },
+    {
+      "id": 113545,
+      "user_id": 8740021,
+      "title": "Bos bestia adulatio arcus cultellus curtus.",
+      "due_on": "2026-12-25T00:00:00.000+05:30",
+      "status": "pending"
+    },
+    {
+      "id": 113544,
+      "user_id": 8740020,
+      "title": "Artificiose arbitro arma adeo ancilla cohaero.",
+      "due_on": "2027-01-14T00:00:00.000+05:30",
+      "status": "completed"
+    },
+    {
+      "id": 113542,
+      "user_id": 8740017,
+      "title": "Acervus caecus absum comparo alter articulus commodo.",
+      "due_on": "2026-12-26T00:00:00.000+05:30",
+      "status": "pending"
+    },
+    {
+      "id": 113541,
+      "user_id": 8740016,
+      "title": "Cursim balbus curvus cedo cruentus arguo clibanus absum.",
+      "due_on": "2026-12-19T00:00:00.000+05:30",
+      "status": "completed"
+    },
+    {
+      "id": 113540,
+      "user_id": 8740015,
+      "title": "Curo clibanus cohors antiquus correptius.",
+      "due_on": "2027-01-06T00:00:00.000+05:30",
+      "status": "pending"
+    }
+  ]
+}

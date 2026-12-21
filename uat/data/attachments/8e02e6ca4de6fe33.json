@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301410,
+    "name": "Pamela Breitenberg",
+    "email": "comment.1797847297130l0qgr7@automation.example",
+    "body": "Unus unde cometes deputo aequus. Denego inventore totus creta. Causa valeo quasi."
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Mon, 21 Dec 2026 10:01:37 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "255",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-Ha8IvdDo1uEJrcfcSDqgXA=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"1354b3718a9ae514254241a571045b0c\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/posts/301410",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "284",
+    "x-ratelimit-reset": "3",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=6Qm1%2BIc203JwK4zyWLLCGLSPL0GZF8uc6t11Ys6F9N1rwCm%2BMdY5bOG8pqn7%2B1265A8BE%2FQBuh%2FtEpORdg0lzPt%2Fib6tSH3dUm5XQGdArJ3NJIyEud6%2B3O4RRUfCnpc%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a6d60be51cab710e-MSP",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 301410,
+    "user_id": 8743188,
+    "title": "Sto conatus desipio demonstro ipsum arceo.",
+    "body": "Traho despecto adamo repudiandae tamdiu victus defleo. Clam ad stabilis maxime concedo caelum decet. Tergum tergum ventosus autus adinventitias tabernus patruus."
+  }
+}

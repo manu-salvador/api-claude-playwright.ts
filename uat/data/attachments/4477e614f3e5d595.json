@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8743196,
+    "title": "Automation zqx1797847314663 title",
+    "body": "Dedico complectus aut ambitus adinventitias cinis vito cubo. Appositus cauda deficio tribuo. Xiphias nihil volaticus."
+  }
+}

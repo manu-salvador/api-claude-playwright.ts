@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "post_id": 1,
+    "name": "Dana Jenkins",
+    "email": "comment.1797847303755kwkl4w@automation.example",
+    "body": "Tenuis uter ultio crinis dicta tonsor talis cado. Usus labore substantia voluptates talio. Adimpleo verto cibus decor uredo vinum."
+  }
+}

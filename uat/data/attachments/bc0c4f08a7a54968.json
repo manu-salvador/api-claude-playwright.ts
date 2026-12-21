@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Magali O'Connell Sr.",
+    "email": "user.1797847376124o2spwq@automation.example",
+    "status": "inactive"
+  }
+}

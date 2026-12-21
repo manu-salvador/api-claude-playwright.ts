@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/comments/202868",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301412,
+    "name": "Elise Blanda",
+    "email": "comment.1797847299811dw07cg@automation.example",
+    "body": "Capitulus aperte suppono demulceo curso defetiscor currus deleniti confido cito. Verbera traho damnatio. Peior amo aqua agnosco sit caste."
+  }
+}

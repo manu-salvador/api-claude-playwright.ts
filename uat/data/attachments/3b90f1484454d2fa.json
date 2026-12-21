@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Sigmund Graham",
+    "email": "user.1797847341625a3h30a@automation.example",
+    "gender": "male",
+    "status": "active"
+  }
+}

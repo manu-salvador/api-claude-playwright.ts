@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": "abc",
+    "title": "Suadeo triduana arbitro colo aequitas patrocinor.",
+    "body": "Optio depulso varius cattus. Censura denuncio decet tenax est currus usitas. Cotidie admoveo aer desolo patior arma."
+  }
+}

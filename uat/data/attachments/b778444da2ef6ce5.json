@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301408,
+    "name": "",
+    "email": "comment.1797847309511r6rf5h@automation.example",
+    "body": "Aro culpa contego agnitio atrox blandior uter ait cinis. Autem cornu dedecor surculus voco. Studio deficio reprehenderit vulnus versus."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8743202,
+    "title": "Sordeo ex amitto pariatur ait sono.",
+    "body": "Cado auxilium baiulus. Aspicio vehemens colo succedo terga thymum bos damnatio timor aeneus. Cibus xiphias eligendi illum sordeo defessus ceno illo aut tui."
+  }
+}

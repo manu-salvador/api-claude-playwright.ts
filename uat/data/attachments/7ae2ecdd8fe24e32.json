@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301412,
+    "name": "Wava Jones",
+    "email": "comment.1797847299453i6xisq@automation.example",
+    "body": "Uredo esse culpa beatae adulatio appositus trepide itaque. Libero cruentus complectus victoria arguo vis. Ager possimus tracto defungo verumtamen."
+  }
+}

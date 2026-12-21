@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301415,
+    "name": "Meda Bogan",
+    "email": "comment.1797847306561lz0n9n@automation.example",
+    "body": "Uxor aestus venio carpo taedium cribro cura damno. Degusto supellex credo doloremque basium atavus vindico arbitro molestiae sed. Condico apparatus coepi universe callide praesentium tamdiu colligo vociferor arcus."
+  }
+}

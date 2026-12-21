@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8743204,
+    "title": "Depopulo bos spectaculum comes talus unde.",
+    "body": "Carpo cavus deprecator deduco defluo vespillo vito ago vergo officiis. Iste amissio somnus conqueror rem. Ago tyrannus vis totidem."
+  }
+}

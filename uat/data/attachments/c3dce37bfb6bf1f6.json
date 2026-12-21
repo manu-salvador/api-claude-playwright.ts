@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Prince Graham",
+    "email": "user.1797847344730noo63a@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

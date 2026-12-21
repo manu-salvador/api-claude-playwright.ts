@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8743190,
+    "title": "Abeo voluptate vitium testimonium voro carus.",
+    "body": "Territo subito adstringo eligendi defluo. Asperiores aedificium quas cognatus temeritas abbas comes quam. Dolorum aegrus totam."
+  }
+}

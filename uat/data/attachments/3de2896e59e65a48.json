@@ -1,0 +1,38 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Mon, 21 Dec 2026 10:01:38 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "285",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-V7Z80TMx6529NYa64+BEXQ=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"a97b7e83b0ce05f9ac415da634d0bf8d\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/posts/301411",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "278",
+    "x-ratelimit-reset": "4",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=N%2FP46RkEU4GVZMMtFAHP03cKwM9XidRHsDhjbabzpvmYwccvHMzwz%2Bq5QOjZRgeXxgxBqfWv7Q7kRSePau5qaxuWff1zHQu%2FYwt9jUtEtakK0PtSEX%2F7ltJy%2Fvv1QMM%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a6d60bec5f73a1c4-MSP",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 301411,
+    "user_id": 8743189,
+    "title": "Defero sto thesaurus vado vigilo cinis.",
+    "body": "Catena trucido libero aptus acervus theologus conculco delibero cursus. Coaegresco teneo sursum sufficio convoco valeo textor aureus. Deprimo una undique quibusdam inflammatio corrumpo corrumpo."
+  }
+}

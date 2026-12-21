@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Dr. Troy O'Reilly Sr.",
+    "email": "user.179784737163992ikkb@automation.example",
+    "gender": "male",
+    "status": "inactive"
+  }
+}

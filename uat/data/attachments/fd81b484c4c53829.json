@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301408,
+    "name": "Leanne West",
+    "email": "comment.17978473098815bia91@automation.example",
+    "body": ""
+  }
+}

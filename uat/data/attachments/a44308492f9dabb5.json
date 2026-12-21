@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/todos/113609",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8743215,
+    "title": "Victoria advenio sordeo repellat cursim victoria.",
+    "due_on": "2026-12-31",
+    "status": "completed"
+  }
+}

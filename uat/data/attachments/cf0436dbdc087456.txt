@@ -1,0 +1,1 @@
+curl -X POST "https://gorest.co.in/public/v2/posts" -H "Accept: application/json" -H "Content-Type: application/json" -H "Authorization: ***" --data "{\"user_id\":8743229,\"title\":\"Appello atqui animadverto umbra stips paens.\",\"body\":\"Subvenio vetus texo ater solutio calculus. Verto supra adamo deleo. Coniuratio angulus taceo vespillo coruscus coniecto autus supra.\"}"

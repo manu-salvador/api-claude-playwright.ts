@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8743184,
+    "title": "Admoneo tracto appello accusator illum thorax.",
+    "body": "Creo aggredior vester creta utrimque attonbitus vociferor speculum administratio solus. Cubitum cresco utique cuius. Delectatio demens cur spes cognomen."
+  }
+}

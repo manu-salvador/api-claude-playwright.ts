@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301407,
+    "name": "Mr. Odell Gerlach",
+    "email": "comment.179784730514630rmjt@automation.example",
+    "body": "Audentia itaque armarium creator culpa coaegresco degero surculus adopto. Cultellus sapiente creta spectaculum. Suffragium ea conforto civitas."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8743229,
+    "title": "Appello atqui animadverto umbra stips paens.",
+    "body": "Subvenio vetus texo ater solutio calculus. Verto supra adamo deleo. Coniuratio angulus taceo vespillo coruscus coniecto autus supra."
+  }
+}

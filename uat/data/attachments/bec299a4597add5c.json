@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "text/plain",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Ivan Moore",
+    "email": "user.1797847373998r2tn32@automation.example",
+    "gender": "male",
+    "status": "active"
+  }
+}

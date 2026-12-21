@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 999999999,
+    "name": "Elaina Price",
+    "email": "comment.1797847311368rij4ej@automation.example",
+    "body": "Currus stipes constans veritas bos paulatim brevis cresco addo. Vorago apud aqua theologus pariatur solum. Coerceo amicitia acervus demulceo voluptate corona cetera error somniculosus."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8743191,
+    "title": "Ubi voluptates vomer vito labore tepesco.",
+    "body": "Carbo curso adipisci. Arto desparatus audacia tepidus sed barba cupio abscido accommodo. Et dolore crustulum acquiro dicta audacia rem."
+  }
+}

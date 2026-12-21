@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Bradford Bergnaum",
+    "email": "USER.1797847365105H68W2I@AUTOMATION.EXAMPLE",
+    "gender": "male",
+    "status": "active"
+  }
+}

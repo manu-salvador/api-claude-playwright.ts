@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8743183,
+    "title": "Vae arto aeternus doloribus demo talis.",
+    "body": "Concido apostolus corona volup. Solitudo eveniet tunc tepidus thermae deserunt. Utilis taceo ipsa perspiciatis aeneus."
+  }
+}

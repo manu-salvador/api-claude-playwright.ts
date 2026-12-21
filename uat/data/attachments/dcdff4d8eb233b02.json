@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/comments/999999999",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 1,
+    "name": "Tami Ernser",
+    "email": "comment.1797847308568i4zaom@automation.example",
+    "body": "Exercitationem aetas tempore trans facere aspicio cumque desparatus. Teres thema vestrum. Decipio fuga adamo vesco terminatio conitor vigor ancilla sperno."
+  }
+}

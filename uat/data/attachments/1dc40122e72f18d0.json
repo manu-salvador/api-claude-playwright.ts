@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8743188,
+    "title": "Sto conatus desipio demonstro ipsum arceo.",
+    "body": "Traho despecto adamo repudiandae tamdiu victus defleo. Clam ad stabilis maxime concedo caelum decet. Tergum tergum ventosus autus adinventitias tabernus patruus."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Tressie Ortiz",
+    "email": "user.1797847376830ep3iu9@automation.example",
+    "gender": "female",
+    "status": "inactive",
+    "nickname": "ignored"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8743207,
+    "title": "Caritas attollo strues titulus tego curis.",
+    "body": "Varius taedium somniculosus corona blandior soleo comburo inflammatio. Uter tamquam cimentarius circumvenio aetas quae admoveo veritatis. Eos urbanus sto."
+  }
+}

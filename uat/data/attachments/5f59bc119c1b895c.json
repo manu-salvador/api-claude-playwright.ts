@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301408,
+    "name": "Maurice Conn",
+    "email": "comment.1797847294547jj73g4@automation.example",
+    "body": "Deleniti ancilla texo. Crepusculum allatus antiquus vulnero temporibus vapulus abundans paulatim dolorum. Truculenter caterva tersus deorsum sunt."
+  }
+}

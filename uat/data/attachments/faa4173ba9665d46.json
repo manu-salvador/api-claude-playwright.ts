@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 1,
+    "name": "Mrs. Leticia Bayer V",
+    "email": "comment.1797847304439iji49j@automation.example",
+    "body": "Alius auxilium volaticus teneo debitis venustas cibo. Cogito defendo currus. Creta vetus curia sonitus."
+  }
+}

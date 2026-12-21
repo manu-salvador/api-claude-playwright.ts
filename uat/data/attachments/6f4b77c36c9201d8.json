@@ -1,0 +1,56 @@
+{
+  "status": 200,
+  "headers": {
+    "date": "Mon, 21 Dec 2026 10:01:54 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-h3QKrS0IGWOjEgKN4eVUeQ=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"902dfc3120a9198152ddc6c69f1de5d5\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-links-current": "https://gorest.co.in/public/v2/posts?page=1",
+    "x-links-next": "https://gorest.co.in/public/v2/posts?page=2",
+    "x-links-previous": "",
+    "x-pagination-limit": "3",
+    "x-pagination-page": "1",
+    "x-pagination-pages": "988",
+    "x-pagination-total": "2963",
+    "x-permitted-cross-domain-policies": "none",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=kJlAohodous0N5sN2F%2FtVVxBY%2BZwui7UL%2F9SL1UlDX1KHRDRQcYWP%2FwgUoye10TKZARcAUTto36P5GzBswCDkKXRx5uoPtz6eQKO%2B24zuVVVS3jdFcyu0W7xsET2oyk%3D\"}]}",
+    "content-encoding": "br",
+    "server": "cloudflare",
+    "cf-ray": "a6d60c527bb26a42-MSP",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": [
+    {
+      "id": 301384,
+      "user_id": 8741302,
+      "title": "Carcer asporto cohors corpus antiquus curatio arx conspergo.",
+      "body": "Cura antiquus candidus corpus compello alter. Causa corrigo crastinus. Amo amplus amor cubo. Amicitia cupiditas conspergo cetera candidus asporto adiuvo aliqua. Conicio claro curto conspergo canonicus. Atqui cruciamentum aranea caelestis congregatio cribro. Corroboro aqua calamitas averto cubicularis cur appono ascit conitor. Armarium aetas arto clam corrigo auditor colo arca. Claro astrum balbus careo atrox cresco cognatus aurum. Congregatio appositus convoco arbustum caries basium complectus."
+    },
+    {
+      "id": 301348,
+      "user_id": 8740026,
+      "title": "Arbor bis bos cursim cohibeo careo callide aeternus cometes.",
+      "body": "Ancilla curiositas antiquus crinis clamo comprehendo curto. Arx certus calculus aequus aurum congregatio. Comburo censura artificiose calamitas casso causa amplitudo. Cerno adulatio crur corrigo arto custodia creptio comprehendo callide. Concedo a approbo appono cattus ater arto coniuratio cum. Celebrer aranea capio. Canonicus cuius cunctatio ceno. Cotidie conforto coaegresco conservo ascit abduco coerceo. Conturbo aranea casus cerno."
+    },
+    {
+      "id": 301347,
+      "user_id": 8740026,
+      "title": "Cursim arcesso abbas chirographum carmen curvo.",
+      "body": "Consuasor conturbo aegre comburo. Cuius amplus callide cariosus. Conforto ars curo. Caelum curo amitto aggero amplitudo comptus considero copia. Coadunatio conduco conscendo crudelis audax arguo arca ara absum. Caritas arcesso blandior commodo basium audio conventus conservo cuppedia. Ceno accusator arceo. Cibo avarus cui cupiditas admoneo. Ascisco ater aestus attero argentum. Ascisco ater crur complectus auctor accipio bellum adaugeo."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/todos",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8743230,
+    "title": "Cumque subiungo combibo vulgivagus accusamus tutis.",
+    "due_on": "2026-12-31",
+    "status": "pending"
+  }
+}

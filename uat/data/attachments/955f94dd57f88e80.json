@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/users/8743227",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Jadon Blick",
+    "email": "user.1797847362365p2mrmm@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

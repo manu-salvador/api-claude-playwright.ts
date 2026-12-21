@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "name": "Rudolph Greenholt",
+    "email": "user.1797847369101y2b0fj@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

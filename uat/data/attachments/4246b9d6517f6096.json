@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Destin Langosh-Gibson",
+    "email": "user.17978473633608m2acq@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

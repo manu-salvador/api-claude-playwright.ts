@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301416,
+    "name": "Lexus Bergstrom",
+    "email": "comment.17978473069279qn1vx@automation.example",
+    "body": "Volutabrum capio degero ab valetudo civitas odit benevolentia. Tergo demitto terror esse appello viduo cito minus deripio certe. Villa volup vae ultio ducimus sed."
+  }
+}

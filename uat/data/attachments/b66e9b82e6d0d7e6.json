@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301408,
+    "name": "Jaden Konopelski III",
+    "email": "comment.1797847294547jj73g4@automation.example",
+    "body": "Conicio videlicet delibero occaecati. Corroboro acquiro tempore advenio derelinquo adeo conventus venustas vobis. Tutis civis alioqui canto tabesco."
+  }
+}

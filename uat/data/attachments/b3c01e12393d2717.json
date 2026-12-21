@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": true,
+    "title": "Eligendi aestivus cupiditas assumenda corrigo cui.",
+    "body": "Territo tyrannus cui vinum at timor adsidue. Patior voluptatum conduco animi altus totus. Usus nisi una agnosco adnuo ciminatio ago."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "title": "Desipio speciosus uredo temptatio sordeo carcer.",
+    "body": "Vomer dolorem bardus fugit talis volup thema amor curto eligendi. Vilis denuo ocer ipsum pel celebrer velit tabgo tam. Cariosus explicabo ascit ullus sub vobis ducimus statim."
+  }
+}

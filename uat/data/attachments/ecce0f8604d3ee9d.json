@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301408,
+    "email": "comment.1797847310261svamqu@automation.example",
+    "body": "Ipsum sollicito subnecto cervus. Adicio cribro cometes. Quisquam tutis coruscus tot depopulo."
+  }
+}

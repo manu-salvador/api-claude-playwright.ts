@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301407,
+    "name": "Patsy Goldner",
+    "email": "comment.17978472931894v063t@automation.example",
+    "body": "Thorax caveo vinculum thymum ait venio thesaurus quo blandior. Theatrum impedit degero caelestis facere. Terra ambitus virgo cupiditate curis demum stillicidium cupio tardus voro."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8743186,
+    "title": "",
+    "body": "Spero ulciscor trado tamquam creber auctor voro pauci admoneo. Cotidie alo averto tamisium. Canonicus exercitationem depono atrox eos pauper verumtamen tactus comes."
+  }
+}

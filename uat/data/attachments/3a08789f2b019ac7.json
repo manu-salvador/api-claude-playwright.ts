@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Rodrigo Mraz",
+    "email": "comment.1797847310248nayfa4@automation.example",
+    "body": "Statim libero ter approbo confido depereo suspendo victoria videlicet vivo. Tribuo praesentium angulus defaeco tandem damno adipisci cattus confugo. Circumvenio corrumpo verbera advenio ars civitas."
+  }
+}

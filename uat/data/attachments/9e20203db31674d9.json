@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": false,
+    "name": "Letha Kihn",
+    "email": "comment.1797847311308zublmp@automation.example",
+    "body": "Spoliatio deprimo sub vallum adiuvo saepe aegre porro uter. Clamo socius facilis suus vester denuo substantia defleo thesaurus. Quidem decipio amoveo ullam convoco dedico sol."
+  }
+}

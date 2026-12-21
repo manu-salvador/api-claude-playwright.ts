@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301407,
+    "name": "Elinore Kulas",
+    "email": 98765,
+    "body": "Sol contra teres pax voluptas despecto depromo conduco. Veritatis caput ambulo aufero eligendi speculum defleo ventus. Libero clam versus voluptates vulariter barba repellendus minus truculenter utroque."
+  }
+}

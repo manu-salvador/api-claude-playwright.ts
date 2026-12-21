@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301406,
+    "name": "Haven Gerhold",
+    "email": "comment.1797847291074vsvynw@automation.example",
+    "body": "Theatrum quae succedo usus. Curo esse tamen expedita vivo spes. Vomer asper bibo turba depromo ter aestas toties cornu quasi."
+  }
+}

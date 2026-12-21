@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301421,
+    "name": "Quinn Sauer",
+    "email": "comment.1797847318821fklcm0@automation.example",
+    "body": "Cimentarius tepesco ustilo cometes amita thermae officiis atque solio avaritia. Temporibus modi capto auxilium. Suspendo audio ascisco corroboro adfectus assentator degenero."
+  }
+}

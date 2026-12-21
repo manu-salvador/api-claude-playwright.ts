@@ -1,0 +1,39 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Mon, 21 Dec 2026 10:01:41 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "271",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-j5+EDsZxbPg81jc+YnllQQ=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"7a1b81257b622b5500ea9ecfc07529a6\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/comments/202869",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "268",
+    "x-ratelimit-reset": "6",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=ExMBaov00lpLGVaWgx%2BanL271ZlcLSGDa2gnyeWzIA5t7EI9r8NB7jNt43ZVAUX%2BQU%2B2RCkWDtol9o4WB%2ButSP384XAzl9LR%2FWg5rpKNBSMRwN3blKkQ6LzEV%2FWuvT8%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a6d60bfeff5ead26-MSP",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 202869,
+    "post_id": 301413,
+    "name": "Hans Altenwerth",
+    "email": "comment.17978473009470y3j0l@automation.example",
+    "body": "Tabgo delibero rerum calamitas unus quo desipio speciosus uxor. Thorax vulticulus adeptio. Super defungo solium accusator advenio deputo cubicularis."
+  }
+}

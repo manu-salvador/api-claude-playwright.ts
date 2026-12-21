@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Gwendolyn Terry",
+    "email": "user.1797847365503iv00vr@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

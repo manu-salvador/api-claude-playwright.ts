@@ -1,0 +1,13 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/posts/301384",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "user_id": 1,
+    "title": "Approbo conduco virga summisse ulciscor exercitationem.",
+    "body": "Cubicularis casso armarium non temporibus vivo pecco vado tamquam sursum. Sapiente defetiscor vulnero cibus ancilla. Qui civitas conor demitto aedificium."
+  }
+}

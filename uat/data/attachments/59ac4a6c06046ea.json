@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/users/8743234",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Daron Fritsch",
+    "email": "user.1797847366528l4oktm@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}
