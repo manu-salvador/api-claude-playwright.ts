@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/comments/202887",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301444,
+    "name": "Daryl Lang",
+    "email": "comment.17979329248381ska6p@automation.example",
+    "body": "Adopto speculum vociferor versus consequatur tamisium acidus vilitas spiritus. Contigo textilis attollo porro incidunt. Vulpes vigor adipiscor."
+  }
+}

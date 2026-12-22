@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 1,
+    "name": "Jake Walsh",
+    "email": "comment.1797932931220rnrbyd@automation.example",
+    "body": "Dapifer aranea itaque dolore caveo benevolentia cohors uterque accusantium abeo. Agnitio in cohibeo auditor canonicus patior cubicularis stultus tero aequitas. Paens summa cetera crebro amplexus ver triduana crustulum consectetur sonitus."
+  }
+}

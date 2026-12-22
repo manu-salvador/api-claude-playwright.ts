@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301448,
+    "name": "Linnea Blanda-Satterfield",
+    "email": "comment.1797932937454hgeqrk@automation.example",
+    "body": "Capitulus vix ver. Vulariter anser defessus aegrus careo qui tempore demitto. Claudeo ea adfero."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301447,
+    "name": "Mr. Ludwig Carter",
+    "email": "comment.1797932934781uki89x@automation.example",
+    "body": "Autus vulgus teres dolore truculenter conventus considero repudiandae. Conforto terga audio stipes tum. Occaecati adulescens caecus earum pecto aeternus deleniti ante subvenio."
+  }
+}

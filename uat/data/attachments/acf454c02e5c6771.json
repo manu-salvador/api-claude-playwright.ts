@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301440,
+    "name": "Archie Goodwin",
+    "body": "Accusator laboriosam amplexus deserunt universe vobis dedico aperte. Sursum vigilo asporto taedium cur super stipes. Tempore sit solus aspernatur."
+  }
+}

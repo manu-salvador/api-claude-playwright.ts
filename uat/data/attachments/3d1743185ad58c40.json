@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/users/8743921",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Llewellyn Senger",
+    "email": "user.179793300342250kaf1@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

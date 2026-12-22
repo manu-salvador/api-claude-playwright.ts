@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Milford Friesen V",
+    "email": "user.17979329882137fs5lv@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

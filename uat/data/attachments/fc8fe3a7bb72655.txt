@@ -1,0 +1,1 @@
+curl -X POST "https://gorest.co.in/public/v2/comments" -H "Accept: application/json" -H "Content-Type: application/json" -H "Authorization: ***" --data "{\"post_id\":301440,\"name\":\"Archie Goodwin\",\"body\":\"Accusator laboriosam amplexus deserunt universe vobis dedico aperte. Sursum vigilo asporto taedium cur super stipes. Tempore sit solus aspernatur.\"}"

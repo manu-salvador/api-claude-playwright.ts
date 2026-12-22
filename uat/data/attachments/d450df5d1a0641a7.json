@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/todos",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "user_id": 1,
+    "title": "Tyrannus suppellex est beatus magni tracto.",
+    "due_on": "2027-01-01",
+    "status": "completed"
+  }
+}

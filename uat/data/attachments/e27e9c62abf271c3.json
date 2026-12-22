@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301453,
+    "name": "Hermann Kuhlman V",
+    "email": "comment.17979329536949bhsmw@automation.example",
+    "body": "Tristis vindico vero triduana occaecati stella ara vis verus. Catena uxor callide audeo voluptas vigilo tredecim tam vindico. Bonus correptius et chirographum tolero trucido."
+  }
+}

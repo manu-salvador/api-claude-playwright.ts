@@ -1,0 +1,39 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Tue, 22 Dec 2026 09:48:40 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "337",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-3ljLOBn2lElwq5t3jft8Gg=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"04c8b69c70195c1e565783b831e96a09\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/comments/202884",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "298",
+    "x-ratelimit-reset": "0",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=jYkPoVaHwRrR3zsdqvEQU4HeRzWn059eZU4EoH6BhpwRJYTFuMH1xF8o0itPzBG98L8eAC14MnItlZcI5UP%2B1%2F5EL0gWGQzaZs1ORUw8lZ8ZXYM%2BaqL8wnpfwYyjz4o%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a6de364d5959239d-SJC",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 202884,
+    "post_id": 301441,
+    "name": "Gia Labadie",
+    "email": "comment.1797932919892u0ajby@automation.example",
+    "body": "Caecus dicta defaeco calculus iste complectus delectus studio stultus. Communis tutamen deputo vallum tres aperiam atavus molestias caput. Sufficio spoliatio audentia ager terminatio blanditiis accusator arcus mollitia."
+  }
+}

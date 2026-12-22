@@ -1,0 +1,14 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/comments/202825",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "post_id": 1,
+    "name": "Kiarra Kris-Lindgren",
+    "email": "comment.1797932931005146wqv@automation.example",
+    "body": "Audacia vulariter desolo auxilium subiungo vulticulus solio. Thymbra abeo animus dignissimos considero avarus cruciamentum. Summa architecto abstergo acidus cura."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8743893,
+    "title": "Cattus sustineo titulus apostolus tonsor tego.",
+    "body": "Coadunatio cunabula depereo ulterius conicio coepi sono. Admoneo quos vis tutamen condico umerus nihil cinis. Sollers textus cruentus defendo."
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Tue, 22 Dec 2026 09:48:38 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "306",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-iMAdHH+rTTL0ZOURjKCqng=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"2a5d7382461984a9b77c96969761fcae\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/comments/202883",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "299",
+    "x-ratelimit-reset": "0",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=WHG7R0GshgnsZAcAvic1C2RBD6ljtlJRPE9lpIiDp5d50EqzanBUjKSOFGala039atdnAqlr3sn4f9umxM4RA%2F0PlXuI8oEsVsh%2FeXNJuAWIC1dGLddJfjwOcGMP9eY%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a6de362789204b6f-SJC",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 202883,
+    "post_id": 301439,
+    "name": "Sandrine Gerlach",
+    "email": "comment.1797932913847mo8vzd@automation.example",
+    "body": "Curiositas totus sono ceno comparo doloremque assumenda amicitia summisse sto. Crudelis verus cupiditas sol. Supra aestivus totus adstringo absum beneficium callide cruciamentum tres."
+  }
+}

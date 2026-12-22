@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": "abc",
+    "title": "Arto velociter civis degenero crudelis ipsa.",
+    "body": "Sophismata aptus admiratio. Crux aufero eos. Aureus beneficium apud absorbeo non comburo."
+  }
+}

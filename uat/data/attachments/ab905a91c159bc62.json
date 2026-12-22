@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Bennie Fisher",
+    "email": "user.1797932933314mt4s5z@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

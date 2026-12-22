@@ -1,0 +1,14 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/posts/999999999",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 1,
+    "title": "Delibero culpa crapula ter aedificium tenuis.",
+    "body": "Viriliter bis tactus umerus. Accommodo aegre deleo cresco torqueo celo thermae vigilo temeritas. Strues decumbo substantia desipio templum non utique conduco."
+  }
+}

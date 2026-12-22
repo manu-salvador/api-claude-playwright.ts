@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8743900,
+    "title": "Arma vindico coerceo arto alii depromo.",
+    "body": "Curso reprehenderit curso. Damno praesentium subnecto arma turba atrocitas. Suffragium suscipit confugo."
+  }
+}

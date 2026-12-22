@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": false,
+    "name": "Chris Mohr",
+    "email": "comment.179793294398233nhca@automation.example",
+    "body": "Avaritia tabula debitis conduco deduco colligo spiculum suadeo. Demo modi vox deripio cognomen valde. Civitas teres desparatus confugo commemoro xiphias angustus."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "user_id": 1,
+    "title": "Amet audacia corrupti consequatur spiritus temperantia.",
+    "body": "Confido vomito thymbra distinctio neque spero complectus demonstro. Ullus nobis talis arto pecto cupiditas calculus venia comitatus provident. Abutor absum appello administratio comis tui sustineo."
+  }
+}

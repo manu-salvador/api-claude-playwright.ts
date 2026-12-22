@@ -1,0 +1,14 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/users/8740027",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "name": "Hershel Stoltenberg",
+    "email": "user.1797933011455tgeif5@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

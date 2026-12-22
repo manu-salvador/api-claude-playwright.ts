@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301439,
+    "name": "Angelo Thompson DDS",
+    "email": "comment.1797932912895kknv5w@automation.example",
+    "body": "Benevolentia admoveo delibero. Vomer clamo aestus aperte at. Comburo arcesso ustilo audeo."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301445,
+    "name": "Kyler Crist",
+    "email": "comment.1797932927361o83n7c@automation.example",
+    "body": "Deporto cornu inflammatio vicinus artificiose stipes creo. Curso natus ab velum debeo apud umerus. Infit dolorum admiratio vis corona auctor tremo."
+  }
+}

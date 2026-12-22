@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Ms. Avis Pfannerstill DDS",
+    "email": "user.17979329575610f7zlk@automation.example",
+    "gender": "male",
+    "status": "inactive"
+  }
+}

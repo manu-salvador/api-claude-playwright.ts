@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": "",
+    "name": "Alfred Bartell",
+    "email": "comment.17979329392872r80o2@automation.example",
+    "body": "Denuncio desino audeo denego volup absum corona. Comis cursus valeo argentum. Cruentus ipsa sollicito vulnero ceno sui."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301440,
+    "name": "",
+    "email": "comment.179793293968627k8fm@automation.example",
+    "body": "Carmen ultio admoveo magni dolorum hic certus amitto cupio. Aetas chirographum apostolus crux cedo libero. Culpa artificiose stipes caput magni convoco stella apto thesaurus."
+  }
+}

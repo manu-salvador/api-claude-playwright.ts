@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/users/8743928",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Ms. Gussie Walsh",
+    "email": "user.17979330079340zayrw@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

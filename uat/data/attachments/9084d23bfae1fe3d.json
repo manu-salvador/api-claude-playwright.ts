@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301440,
+    "email": "comment.1797932941711d3xfme@automation.example",
+    "body": "Cupio tracto desipio dapifer venia incidunt adstringo demonstro. Antea ultra vindico collum depraedor bestia. Asper verumtamen deprecator tollo abeo."
+  }
+}

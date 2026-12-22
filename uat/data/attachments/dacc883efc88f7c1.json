@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Mr. Baron Vandervort",
+    "email": "user.17979330080691jm70e@automation.example",
+    "gender": "male",
+    "status": "active"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Kayley Klein",
+    "email": "USER.1797933006130EX0DEO@AUTOMATION.EXAMPLE",
+    "gender": "male",
+    "status": "inactive"
+  }
+}

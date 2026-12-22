@@ -1,0 +1,38 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Tue, 22 Dec 2026 09:48:57 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "272",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-LYxJmr4a0ak/sHHX0x6PuA=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"0c51494d7f40b50c377b4d3c4e9c496c\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/posts/301448",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "298",
+    "x-ratelimit-reset": "0",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=5%2Bbhb%2B2CgR%2BX0RLvAG2vERO%2BUIXEVVqhCTlKsQ9HeJasUBnC24A%2BRyzVIKcKnk7br0kt%2FCC4qZR73CSZr1a%2FUDiHzAPgEHaSK1%2BorUC9mY19hREpOQGKozwy9gIvMIM%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a6de36b858f6eb20-SJC",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 301448,
+    "user_id": 8743888,
+    "title": "Ter velociter adversus repellat antea appositus.",
+    "body": "Aspicio ea barba vix libero. Voveo eligendi cruciamentum totam pecto velum facere cupressus theologus. Aequitas amo calco virtus vesco tabernus aptus caecus sursum dolorem."
+  }
+}

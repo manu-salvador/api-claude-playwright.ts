@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8743894,
+    "title": "Volaticus pariatur aeternus volva bestia cunae.",
+    "body": "Temporibus harum beatae soluta veritatis debeo charisma bis. Admitto amitto deporto subiungo delectus voluptate. Defetiscor delibero terra arx denique tener."
+  }
+}

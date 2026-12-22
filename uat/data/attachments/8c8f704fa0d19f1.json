@@ -1,0 +1,38 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Tue, 22 Dec 2026 09:48:44 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "257",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-hN3cGDYkRK7Db8U/JVdO3A=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"10e598e61455fd5052ab6d0be4f09092\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/posts/301444",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "294",
+    "x-ratelimit-reset": "1",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=RFyWXu5Mjcmrw7Fzl3fg7OdEZE%2BfH9okEf3EP6FwPohjK%2BfsbURyB7RpmfvMsyj9ZnXm5az7Mr1rMorHyjmoS0nGvaOH%2FZ1WBtI2HSA64hGiY6Jdz8bZ4GOtI3kf7JE%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a6de3667e9a367b3-SJC",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 301444,
+    "user_id": 8743884,
+    "title": "Uterque vinum tres voro cunctatio corrigo.",
+    "body": "Caveo armarium consequuntur timidus. Vulnus comptus accendo attonbitus acidus somnus cuius tum veniam. Dicta deprecator aperiam sol aptus audacia speculum trucido."
+  }
+}

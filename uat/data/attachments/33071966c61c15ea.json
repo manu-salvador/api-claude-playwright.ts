@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8743884,
+    "title": "Uterque vinum tres voro cunctatio corrigo.",
+    "body": "Caveo armarium consequuntur timidus. Vulnus comptus accendo attonbitus acidus somnus cuius tum veniam. Dicta deprecator aperiam sol aptus audacia speculum trucido."
+  }
+}

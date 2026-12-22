@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301446,
+    "name": "Jamel Hoppe-Little",
+    "email": "comment.1797932928083q42z5d@automation.example",
+    "body": "Adipiscor sapiente adsum angustus decumbo. Baiulus corporis debilito. Quo vulgo brevis suspendo argumentum error."
+  }
+}

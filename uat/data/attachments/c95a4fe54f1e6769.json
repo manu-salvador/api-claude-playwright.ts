@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301443,
+    "name": "Linnie Rau",
+    "email": "comment.1797932923681yjk3qg@automation.example",
+    "body": "Cuius color comes crastinus amita sponte bene colo. Crepusculum esse tot inventore caelum optio. Temperantia crudelis vestigium laborum agnitio strues aut aperiam ater spargo."
+  }
+}

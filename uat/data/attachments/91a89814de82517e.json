@@ -1,0 +1,38 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Tue, 22 Dec 2026 09:48:29 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "255",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-YnVExHjsM4+Q2i+Ww0zfSQ=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"84af4f8329cbe530c4451742899f8074\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/posts/301438",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "298",
+    "x-ratelimit-reset": "0",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=J6uDWiv8PVsPOb95zuelPmbb1v0Rxd3pDbqWXr2z0VicEBPmJ7e0xcDJGKI6Z5%2BvdhA7TTfmiBI6bxs%2Bo5mWGMHcyb2%2BlckTz0EPvZlNYGcNjisQpG6t%2BCpxz7UKw1A%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a6de3604c8b1239d-SJC",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 301438,
+    "user_id": 8743878,
+    "title": "Tricesimus nam uxor placeat sol cilicium.",
+    "body": "Corrumpo cupressus succedo vomito reiciendis succurro ipsa. Caput cupiditas vallum illum titulus curvo ancilla. Cena caterva ver suadeo vulgus uredo aegrus capto."
+  }
+}

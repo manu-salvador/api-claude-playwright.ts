@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301444,
+    "name": "Jayde Blanda",
+    "email": "comment.1797932924495hz92qf@automation.example",
+    "body": "Incidunt cursim calco. Carbo talio doloremque thesis. Aequitas condico utroque casso porro."
+  }
+}

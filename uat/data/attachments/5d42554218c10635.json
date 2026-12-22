@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301440,
+    "name": "Milan Mohr",
+    "email": "",
+    "body": "Alveus adinventitias thema atque cornu ater vinculum accusator. Testimonium verbera crapula arcesso tabella aequitas totidem ars anser. Bellicus tibi cuius sursum totam ago alioqui congregatio termes."
+  }
+}

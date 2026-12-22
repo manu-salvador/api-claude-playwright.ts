@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8743902,
+    "title": "Accusamus usitas advoco ademptio angelus vobis.",
+    "body": "Confido casus teneo cum surgo aperiam. Somnus statua cribro. Vester dens aequitas vae tribuo validus defungo voluptates combibo."
+  }
+}

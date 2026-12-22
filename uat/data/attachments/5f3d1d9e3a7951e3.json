@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8743897,
+    "title": "Sponte antepono sursum catena ventosus civitas.",
+    "body": "Eaque atrocitas adsum. Umquam territo caries cuius theatrum advenio. Creptio tepidus terga."
+  }
+}

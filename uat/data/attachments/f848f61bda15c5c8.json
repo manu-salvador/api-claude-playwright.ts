@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8743877,
+    "title": "Decens peccatus calculus civitas comptus ocer.",
+    "body": "Sursum adflicto crapula quas campana celo. Damno arbitro solum talio calamitas subvenio. Vaco decens auctor ante adipiscor valens."
+  }
+}

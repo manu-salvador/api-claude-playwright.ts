@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/comments/202891",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301447,
+    "name": "Isaiah Schaden",
+    "email": "comment.1797932935190ozy4hh@automation.example",
+    "body": "Communis mollitia recusandae temptatio. Curriculum utroque pauper aequus dedecor antepono. Patria verecundia artificiose tero torrens tempus delibero bellicus cedo."
+  }
+}

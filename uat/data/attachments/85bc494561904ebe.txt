@@ -1,0 +1,1 @@
+curl -X POST "https://gorest.co.in/public/v2/posts" -H "Accept: application/json" -H "Content-Type: application/json" -H "Authorization: ***" --data "{\"user_id\":8743897,\"title\":\"Sponte antepono sursum catena ventosus civitas.\",\"body\":\"Eaque atrocitas adsum. Umquam territo caries cuius theatrum advenio. Creptio tepidus terga.\"}"

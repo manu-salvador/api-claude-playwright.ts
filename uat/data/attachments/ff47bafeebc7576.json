@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301441,
+    "name": "Gia Labadie",
+    "email": "comment.1797932919892u0ajby@automation.example",
+    "body": "Caecus dicta defaeco calculus iste complectus delectus studio stultus. Communis tutamen deputo vallum tres aperiam atavus molestias caput. Sufficio spoliatio audentia ager terminatio blanditiis accusator arcus mollitia."
+  }
+}

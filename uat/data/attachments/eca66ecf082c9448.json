@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 999999999,
+    "name": "Lavada Durgan",
+    "email": "comment.17979329442365k64gn@automation.example",
+    "body": "Uredo tumultus antepono. Ceno tabesco damno spoliatio. Spiritus animadverto commodo vulgo cohaero."
+  }
+}

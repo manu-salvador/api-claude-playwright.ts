@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8743889,
+    "title": "Curatio tribuo vulgus cibo defaeco tenetur.",
+    "body": "Angustus degenero aegrotatio demens talus coniecto statim appono adficio cuppedia. Autus arbor aperio adamo custodia velociter. Benevolentia tribuo antea adsum varius torqueo quibusdam apud statim."
+  }
+}

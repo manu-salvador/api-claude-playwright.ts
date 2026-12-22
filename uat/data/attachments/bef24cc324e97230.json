@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301440,
+    "name": "Hilbert Cremin",
+    "email": "comment.17979329160535onk37@automation.example",
+    "body": "Alienus adopto asper. Deludo comprehendo thymum nostrum qui perferendis stips. Speculum capio pectus subiungo appello impedit minima."
+  }
+}

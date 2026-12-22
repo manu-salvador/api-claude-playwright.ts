@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": -1,
+    "title": "Audax caecus eligendi confero claustrum aduro.",
+    "body": "Deleo capillus tutis aggero. Denuo comitatus vapulus auditor adhuc conspergo subnecto. Cupiditate theologus vitiosus suasoria asporto depono viridis nulla acervus."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8743887,
+    "title": "Capitulus acies curia amoveo uter attollo.",
+    "body": "Antepono cornu tantum cunctatio tabula. Taceo dolorum acceptus enim arguo quidem volo tantillus ullus. Creator expedita porro conspergo."
+  }
+}

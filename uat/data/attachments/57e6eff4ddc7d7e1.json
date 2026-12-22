@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Madilyn Kris",
+    "email": "user.17979329530413j9tse@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301440,
+    "name": "Mr. Hudson Blick",
+    "email": 98765,
+    "body": "Perspiciatis tempora clarus sublime distinctio reiciendis aptus nisi cibo. Ulciscor textilis audax cavus dignissimos ventito quas adeptio admoveo aeger. Supellex ars amet vulgus stultus tametsi."
+  }
+}

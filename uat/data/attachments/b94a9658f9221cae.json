@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Miss Michele Leffler",
+    "email": "comment.1797932941260tluyvq@automation.example",
+    "body": "Tonsor congregatio hic. Surculus depono triduana cerno volup dicta accommodo acceptus. Spiritus thema carpo aeternus facilis repellat virga vehemens."
+  }
+}

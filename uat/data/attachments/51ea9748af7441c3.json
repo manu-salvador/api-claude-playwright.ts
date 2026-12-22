@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301437,
+    "name": "Gussie Hegmann",
+    "email": "comment.1797932908272lk0ilv@automation.example",
+    "body": "Vinitor tenetur voluptas aufero cunae. Ancilla creator tertius accusator copia. Tenus tot amplitudo abeo arx ducimus."
+  }
+}

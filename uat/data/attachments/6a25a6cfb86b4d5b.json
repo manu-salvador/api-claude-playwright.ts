@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "name": "Jaeden Senger",
+    "email": "user.17979330107895k2re3@automation.example",
+    "gender": "male",
+    "status": "active"
+  }
+}

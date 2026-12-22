@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/comments/999999999",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 1,
+    "name": "Ernesto Altenwerth Sr.",
+    "email": "comment.1797932937841zai44x@automation.example",
+    "body": "Suppono arguo tabesco volutabrum. Casso cunae patior. Subvenio depromo adipisci adsidue."
+  }
+}

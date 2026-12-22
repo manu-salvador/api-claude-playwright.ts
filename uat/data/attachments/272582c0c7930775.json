@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8743881,
+    "title": "Arma natus cupiditas ustilo tamdiu speciosus.",
+    "body": "Pax celo caput fuga addo universe ea corroboro velit ea. Tremo optio carpo. Ex verto cohors adinventitias absorbeo statua decet viscus thesaurus conturbo."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/todos/113629",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8743909,
+    "title": "Curso atavus consequuntur venustas vociferor tertius.",
+    "due_on": "2027-01-01",
+    "status": "completed"
+  }
+}

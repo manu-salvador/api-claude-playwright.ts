@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/todos",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8743914,
+    "title": "Adfero sustineo clibanus delego antepono terga.",
+    "due_on": "2027-01-01",
+    "status": "completed"
+  }
+}

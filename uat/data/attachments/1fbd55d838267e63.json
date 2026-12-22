@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301442,
+    "name": "Tamia Hudson DDS",
+    "email": "comment.179793292109841ze9i@automation.example",
+    "body": "Vicissitudo suasoria dedico vinco umbra. Textus sublime vulpes corrigo claro cupio. Cinis depulso aequitas adfero."
+  }
+}

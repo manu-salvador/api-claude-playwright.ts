@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Jerrell Quigley",
+    "email": "user.1797933007060t5c93m@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

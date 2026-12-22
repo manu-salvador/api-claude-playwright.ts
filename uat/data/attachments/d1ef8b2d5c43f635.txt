@@ -1,0 +1,1 @@
+curl -X POST "https://gorest.co.in/public/v2/posts" -H "Accept: application/json" -H "Content-Type: application/json" -H "Authorization: ***" --data "{\"user_id\":8743877,\"title\":\"Decens peccatus calculus civitas comptus ocer.\",\"body\":\"Sursum adflicto crapula quas campana celo. Damno arbitro solum talio calamitas subvenio. Vaco decens auctor ante adipiscor valens.\"}"

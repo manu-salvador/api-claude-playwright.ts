@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8743896,
+    "title": "Accusamus crepusculum suus hic creta subnecto.",
+    "body": "Curiositas tametsi commemoro. Adduco enim varius voveo provident corroboro tepesco vitium tenuis quae. Communis territo venia accusamus despecto talus adimpleo."
+  }
+}

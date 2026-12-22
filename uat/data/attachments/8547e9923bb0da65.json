@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8743899,
+    "title": "Cariosus assentator ceno attonbitus arcesso non.",
+    "body": "Annus temperantia aliqua bestia cimentarius tres conculco unde. Natus coniecto vigilo alveus unde adsuesco arceo. Eius sono cetera utilis alii curto supra eum conscendo."
+  }
+}

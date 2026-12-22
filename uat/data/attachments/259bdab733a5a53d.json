@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301439,
+    "name": "Maxie Williamson",
+    "email": "comment@@mail",
+    "body": "Error excepturi vulgo socius tergo vergo triumphus conqueror tolero amplus. Cimentarius astrum subnecto caveo. Cotidie stella accusamus corroboro calco aperiam ullus ait advenio curriculum."
+  }
+}
