@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Susie Roberts",
+    "email": "comment.1798018247454ylps2x@automation.example",
+    "body": "Advoco templum quaerat verus vester magni amicitia beneficium communis. Vespillo administratio in vicinus depromo umquam fugiat vobis. Copiose cresco acies infit amplus magnam solus."
+  }
+}

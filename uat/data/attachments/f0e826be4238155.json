@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301473,
+    "name": "Wilfred Doyle",
+    "email": "comment.1798018229959xecryd@automation.example",
+    "body": "Perspiciatis pel anser cogito tametsi derideo patior abundans coerceo. Vigor audio cui aedificium supellex molestias sol accendo. Pecco error aspicio alter ipsum perspiciatis."
+  }
+}

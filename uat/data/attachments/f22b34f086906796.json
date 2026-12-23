@@ -1,0 +1,44 @@
+{
+  "status": 200,
+  "headers": {
+    "date": "Wed, 23 Dec 2026 09:31:07 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-Zs0s3J+CKcNxLbL3A/rklg=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"268e659bf7eea23054186967622d3847\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-links-current": "https://gorest.co.in/public/v2/posts?page=1",
+    "x-links-next": "https://gorest.co.in/public/v2/posts?page=2",
+    "x-links-previous": "",
+    "x-pagination-limit": "1",
+    "x-pagination-page": "1",
+    "x-pagination-pages": "2963",
+    "x-pagination-total": "2963",
+    "x-permitted-cross-domain-policies": "none",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Tonpdsnvb1Wb5BO5PUTja0Z9403JCPQYGvgLU1%2BAMcKJAfE2U9cjWHZ0%2BTWmJW76Q5C1%2FtnsdpWh1TndP%2FDESSiB4Pn50woIWUBuiznTw93XufI%2BRY41S7XjAmmQV1Y%3D\"}]}",
+    "content-encoding": "br",
+    "server": "cloudflare",
+    "cf-ray": "a6e659f8b808a102-LAX",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": [
+    {
+      "id": 301384,
+      "user_id": 8741302,
+      "title": "Carcer asporto cohors corpus antiquus curatio arx conspergo.",
+      "body": "Cura antiquus candidus corpus compello alter. Causa corrigo crastinus. Amo amplus amor cubo. Amicitia cupiditas conspergo cetera candidus asporto adiuvo aliqua. Conicio claro curto conspergo canonicus. Atqui cruciamentum aranea caelestis congregatio cribro. Corroboro aqua calamitas averto cubicularis cur appono ascit conitor. Armarium aetas arto clam corrigo auditor colo arca. Claro astrum balbus careo atrox cresco cognatus aurum. Congregatio appositus convoco arbustum caries basium complectus."
+    }
+  ]
+}

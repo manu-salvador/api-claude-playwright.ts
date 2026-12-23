@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301472,
+    "name": "Erich Stroman-Nolan IV",
+    "email": "comment.179801824707166iv96@automation.example",
+    "body": ""
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Trever Herzog",
+    "email": "user.1798018322227r7ybqv@automation.example",
+    "gender": "MALE_X",
+    "status": "inactive"
+  }
+}

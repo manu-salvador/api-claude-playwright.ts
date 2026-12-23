@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Heath Ankunding",
+    "email": "user.1798018257852n3wiup@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

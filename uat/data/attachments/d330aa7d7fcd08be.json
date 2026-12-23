@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301480,
+    "name": "River Greenfelder IV",
+    "email": "comment.1798018243496vr7f25@automation.example",
+    "body": "Quasi timor venustas aliquam amet tepidus. Vinitor tot tres laboriosam. Addo aliqua ducimus coaegresco vetus."
+  }
+}

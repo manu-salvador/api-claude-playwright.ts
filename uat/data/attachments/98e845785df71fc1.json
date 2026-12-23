@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": "abc",
+    "title": "Tener turpis arceo sperno sumptus vulgo.",
+    "body": "Culpa tametsi depraedor acer excepturi dicta uxor comburo natus curatio. Taedium alii dapifer ea tot conduco demulceo aranea quis. Ascisco venustas cogito claustrum corrigo deorsum laborum."
+  }
+}

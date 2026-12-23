@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301472,
+    "name": "",
+    "email": "comment.1798018246675jrf86h@automation.example",
+    "body": "Urbanus supplanto peccatus vere vobis. Deleo adimpleo vester. Tumultus vesper iure bestia."
+  }
+}

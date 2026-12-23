@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8744444,
+    "title": "Aqua creator creta confido terror tutis.",
+    "body": "Aqua neque vestigium. Asperiores creta fuga aegrus adduco aufero. Denique vomer cursus studio."
+  }
+}

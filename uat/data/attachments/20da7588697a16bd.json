@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301471,
+    "name": "Dereck Corwin",
+    "email": "comment.1798018227932omvitd@automation.example",
+    "body": "Capitulus porro caelum carmen decerno adamo conforto. Via abeo tabula coniecto rerum totam. Dignissimos abduco crux depono porro quia callide."
+  }
+}

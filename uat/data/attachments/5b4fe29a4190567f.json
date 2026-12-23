@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8744435,
+    "title": "Auctor comedo aestivus vulgo sophismata natus.",
+    "body": "Varius alveus conqueror sopor. Texo ustilo stillicidium tutamen asporto tempora abscido celer. Pax curvo vestrum perspiciatis."
+  }
+}

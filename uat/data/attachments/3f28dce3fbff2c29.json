@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Kirsten Pouros",
+    "email": "user.17980182536893srv5l@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

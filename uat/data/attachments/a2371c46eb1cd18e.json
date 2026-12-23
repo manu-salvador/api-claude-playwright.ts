@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301472,
+    "name": "Mable Considine",
+    "email": "comment.17980182408045pq8f6@automation.example",
+    "body": "Quis sordeo apud distinctio torrens ad annus. Tutamen thalassinus avarus in sono. Certus calcar pecto artificiose cruciamentum asper usque uter adsidue audio."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301474,
+    "name": "Odell Smith",
+    "email": "comment.1798018232113chka1y@automation.example",
+    "body": "Cauda aestivus degenero ademptio constans stillicidium arcus comitatus civitas bis. Tero valde tamdiu subnecto verto aptus teres umerus. Audax at illum crur surculus aeger quia uter verto."
+  }
+}

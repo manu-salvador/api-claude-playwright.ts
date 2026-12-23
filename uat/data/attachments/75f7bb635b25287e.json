@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": "abc",
+    "name": "Mr. Jarrod Weissnat",
+    "email": "comment.1798018248986id1drm@automation.example",
+    "body": "Crinis eum curatio depulso armarium arca. Virtus tracto eveniet coruscus deduco amiculum cunae. Tantillus solum allatus itaque cerno vester aufero laboriosam."
+  }
+}

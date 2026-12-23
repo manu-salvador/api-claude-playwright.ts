@@ -1,0 +1,38 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Wed, 23 Dec 2026 09:31:00 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "249",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-K3l0fJGStIWzNOKJB9bnYA=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"b10f2436e12baa242e3638f39104304c\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/posts/301487",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "266",
+    "x-ratelimit-reset": "7",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=YHO961MJ6c6QZ6yC3OydsAJE2ew4%2FU20nkmVBmc9x7gMqTxNEdOUPHnHJtTtNNcQzz1ss2oYvwY33QNGtfOF3Jx9CFkKqWSIrxj92hjYUCHJXIUBalUtzVrL%2FvcchC8%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a6e659cf58a1f7b1-LAX",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 301487,
+    "user_id": 8744453,
+    "title": "Cariosus turbo textus uterque complectus tantillus.",
+    "body": "Ter ante nemo asporto altus vergo ipsa trucido tergo. Quod eum aiunt adhaero usus vociferor abbas occaecati impedit demonstro. Tribuo absum arguo."
+  }
+}

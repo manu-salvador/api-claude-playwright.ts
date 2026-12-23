@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/users/8744486",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Josephine McClure",
+    "email": "user.1798018309730i4llex@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

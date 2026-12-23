@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8744460,
+    "title": "Conculco argumentum vulgo sustineo expedita amissio.",
+    "body": "Cura quam nesciunt id corpus contigo. Summa deripio abeo spes amplitudo. Deprecator solium auditor eveniet et capio taceo volo tonsor virgo."
+  }
+}

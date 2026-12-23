@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Mr. Dane Frami",
+    "email": "user.179801823451982kbj9@automation.example",
+    "gender": "male",
+    "status": "active"
+  }
+}

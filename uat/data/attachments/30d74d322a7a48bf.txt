@@ -1,0 +1,1 @@
+curl -X POST "https://gorest.co.in/public/v2/todos" -H "Accept: application/json" -H "Content-Type: application/json" -H "Authorization: ***" --data "{\"user_id\":8744470,\"title\":\"Consectetur desolo caelestis vilitas celer dolores.\",\"due_on\":\"2027-01-02\",\"status\":\"pending\"}"

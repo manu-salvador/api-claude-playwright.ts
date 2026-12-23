@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Alphonso Kiehn",
+    "email": "user.179801831861776q6s1@automation.example",
+    "gender": "",
+    "status": "inactive"
+  }
+}

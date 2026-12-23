@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301475,
+    "name": "Norris Paucek",
+    "email": "comment.17980182328560urnvi@automation.example",
+    "body": "Sunt comburo amor ventus abbas deinde abscido. Cavus subiungo capio apparatus uxor aer volaticus. Sub succurro sopor."
+  }
+}

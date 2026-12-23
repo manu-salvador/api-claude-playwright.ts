@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 1,
+    "title": "Velit tenetur atrocitas terra explicabo defessus.",
+    "body": "Aegrotatio volutabrum virgo vita charisma. Chirographum nisi utpote strues. Amitto commodi bellum cauda defluo bellum tamquam tergeo."
+  }
+}

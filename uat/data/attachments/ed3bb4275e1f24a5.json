@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301485,
+    "name": "Edmund Sporer",
+    "email": "comment.1798018258565xzzcpi@automation.example",
+    "body": "Urbanus demum delego vesper. Abeo fugit supra adficio accusator exercitationem crux cenaculum. Tamisium vilitas suscipio summa defleo contigo tribuo bonus."
+  }
+}

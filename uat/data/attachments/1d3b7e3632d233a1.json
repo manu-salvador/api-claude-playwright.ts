@@ -1,0 +1,38 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Wed, 23 Dec 2026 09:30:24 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "224",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-plpcCmNaSaa5n7kNW7jrMg=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"b33ef6d3f6fee8501d26153aa9323f39\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/posts/301470",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "298",
+    "x-ratelimit-reset": "0",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=n3UU1PBOWVMRkjnO5XO7BLA39nDRoDbA2HDN84BLFNdRRrUSzIvBxOAlKizGI9YoXxEoiR6JdZTulKVC6VNx8Bnnsw9yvgK%2F2rcHqwt6X29Y2dUfO2M7G49%2BfPU6noA%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a6e658ec3ac0fe59-LAX",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 301470,
+    "user_id": 8744435,
+    "title": "Auctor comedo aestivus vulgo sophismata natus.",
+    "body": "Varius alveus conqueror sopor. Texo ustilo stillicidium tutamen asporto tempora abscido celer. Pax curvo vestrum perspiciatis."
+  }
+}

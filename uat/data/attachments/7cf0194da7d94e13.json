@@ -1,0 +1,14 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/comments/202825",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "post_id": 1,
+    "name": "Denise Runolfsdottir",
+    "email": "comment.1798018239146iz8a2g@automation.example",
+    "body": "Maiores aeternus itaque id. Ulterius comminor recusandae admoneo crapula velum labore tametsi cursus cura. Claudeo cur crepusculum."
+  }
+}

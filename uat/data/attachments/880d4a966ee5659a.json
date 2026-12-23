@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Mr. Francisco Parker",
+    "email": "user.1798018269983qve4vg@automation.example",
+    "gender": "male",
+    "status": "active"
+  }
+}

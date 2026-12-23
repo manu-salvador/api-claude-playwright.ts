@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8744447,
+    "title": "Automation zqx1798018253854 title",
+    "body": "Patior thorax antepono curatio cubo adipisci urbanus bibo tabgo comis. Verus decumbo asperiores maiores vapulus tyrannus angustus colligo theatrum. Utrum cado sapiente sol textilis earum ut."
+  }
+}

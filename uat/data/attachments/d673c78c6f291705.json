@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301477,
+    "name": "Brendon Boyer",
+    "email": "comment.1798018235426g7vduq@automation.example",
+    "body": "Valde atqui teres cuppedia facere nesciunt amplus auditor inflammatio modi. Cenaculum dolore speculum aeternus conculco decens. Sint curriculum apparatus."
+  }
+}

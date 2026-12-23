@@ -1,0 +1,1 @@
+curl -X GET "https://gorest.co.in/public/v2/users/8740023" -H "Accept: application/json" -H "If-None-Match: W/"b639205808d84d715e3f01f8b4402565""

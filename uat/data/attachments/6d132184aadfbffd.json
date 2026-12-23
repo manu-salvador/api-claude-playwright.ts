@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Dr. Madelyn Shields",
+    "email": "user.17980183208049hwxtq@automation.example",
+    "gender": "female",
+    "status": "inactive",
+    "nickname": "ignored"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8744454,
+    "title": "Benevolentia utrimque suppono catena repudiandae eligendi.",
+    "body": "Arbustum sortitus corrumpo rem demens deleniti cilicium damnatio curto dignissimos. Cohaero bis aptus vergo. Vallum fugiat dedecor defendo accommodo abutor alo optio."
+  }
+}

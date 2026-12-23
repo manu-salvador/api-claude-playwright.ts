@@ -1,0 +1,14 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/users/8740023",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "name": "Mr. Ian Wilderman",
+    "email": "user.1798018312888l06xkn@automation.example",
+    "gender": "male",
+    "status": "active"
+  }
+}

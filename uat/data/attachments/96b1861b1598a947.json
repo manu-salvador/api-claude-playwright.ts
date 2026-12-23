@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/comments/202910",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301479,
+    "name": "Ross Stanton",
+    "email": "comment.1798018242737ali5mf@automation.example",
+    "body": "Ullus corrigo damno cornu tero avaritia adversus cultellus custodia cattus. Accedo thema apud ventito corrumpo acquiro corona. Pecus adversus corona."
+  }
+}

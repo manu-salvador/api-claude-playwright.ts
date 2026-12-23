@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Edith Blick",
+    "email": "USER.1798018308017F5O3QO@AUTOMATION.EXAMPLE",
+    "gender": "female",
+    "status": "active"
+  }
+}

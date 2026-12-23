@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8744438,
+    "title": "Curriculum super patrocinor aureus dolore vinitor.",
+    "body": "Aurum comis nihil sursum casus adsum pauci terebro. Strenuus quos rem. Crur solus deprecator deprimo debilito."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8744453,
+    "title": "Cariosus turbo textus uterque complectus tantillus.",
+    "body": "Ter ante nemo asporto altus vergo ipsa trucido tergo. Quod eum aiunt adhaero usus vociferor abbas occaecati impedit demonstro. Tribuo absum arguo."
+  }
+}

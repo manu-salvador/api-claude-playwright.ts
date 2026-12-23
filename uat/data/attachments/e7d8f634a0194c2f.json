@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301469,
+    "name": "Oral Weissnat",
+    "email": "comment.1798018224067ghnjo6@automation.example",
+    "body": "Una studio esse. Audax pecco candidus tenax. Arto officiis vulgo tum arguo abundans viriliter acies."
+  }
+}

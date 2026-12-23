@@ -1,0 +1,1 @@
+curl -X POST "https://gorest.co.in/public/v2/comments" -H "Accept: application/json" -H "Content-Type: application/json" -H "Authorization: ***" --data "{\"post_id\":301472,\"name\":\"Eileen Ebert\",\"body\":\"Arbor repudiandae subito iure adfectus vobis absens. Tamdiu spero earum virga. Vespillo contigo adfero acervus tamen tempus tantum asper vesco.\"}"

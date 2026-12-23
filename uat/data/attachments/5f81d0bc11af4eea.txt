@@ -1,0 +1,1 @@
+curl -X POST "https://gorest.co.in/public/v2/posts" -H "Accept: application/json" -H "Content-Type: application/json" -H "Authorization: ***" --data "{\"user_id\":8744444,\"title\":\"Aqua creator creta confido terror tutis.\",\"body\":\"Aqua neque vestigium. Asperiores creta fuga aegrus adduco aufero. Denique vomer cursus studio.\"}"

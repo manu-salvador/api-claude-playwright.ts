@@ -1,0 +1,13 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/posts/301384",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "user_id": 1,
+    "title": "Benevolentia curriculum amet aeger bellum aggero.",
+    "body": "Talus utor alienus verto consequuntur cedo voluptate est totidem. Aranea deludo contego admiratio appositus vulticulus quae appono. Est decretum sopor universe depulso."
+  }
+}

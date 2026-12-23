@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "user_id": 1,
+    "title": "Possimus virgo cubicularis voluptate ulciscor sortitus.",
+    "body": "Arcesso cunabula vindico. Tripudio addo ager. Umerus sumo quia conatus sustineo conforto verbera sperno totus."
+  }
+}

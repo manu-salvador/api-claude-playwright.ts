@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/comments/202906",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301476,
+    "name": "Matilde Koelpin",
+    "email": "comment.1798018235538ox4n8o@automation.example",
+    "body": "Terebro voco spiculum magni. Coerceo illo cauda sustineo coadunatio caries perferendis absum ascit deserunt. Tristis super in spoliatio villa corona."
+  }
+}

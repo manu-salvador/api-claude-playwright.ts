@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301472,
+    "name": "Lorena Hauck",
+    "email": "comment.1798018248153c2ftjc@automation.example"
+  }
+}

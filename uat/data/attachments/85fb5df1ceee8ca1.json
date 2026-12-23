@@ -1,0 +1,39 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Wed, 23 Dec 2026 09:30:38 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "306",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-aFeMl6jr9A+BDAQZVzSc0A=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"b3ef78942939c8186bde29996d14d168\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/comments/202908",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "271",
+    "x-ratelimit-reset": "6",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=H80v%2BJ3FTCxoZ5OakJZ7ewkcjtCS0rf6aJGdMbL%2BvyJd980A4Ra0wlM6e0tLXDb33sfiQlL6lvPTMRCzWWkrGMoofm0GWHt48MkCxXu6I0Eej8YEFNIUEmiftp8N5RY%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a6e659417d738189-LAX",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 202908,
+    "post_id": 301478,
+    "name": "Santino Reilly",
+    "email": "comment.1798018237664mvfaxg@automation.example",
+    "body": "Necessitatibus vulnus pectus virgo vir conor argumentum ter tabgo adimpleo. Victus caput alo perspiciatis vindico tabella. Supplanto coruscus acies ultio deinde alioqui tumultus amoveo."
+  }
+}

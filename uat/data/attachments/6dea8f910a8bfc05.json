@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301472,
+    "name": "Cleveland Kozey V",
+    "email": "comment.1798018228536fknvri@automation.example",
+    "body": "Atrox bestia repellat solvo infit solium ubi patrocinor depromo. Derideo cohaero verumtamen velociter totus tamisium ea vigor. Nemo adsum tres."
+  }
+}

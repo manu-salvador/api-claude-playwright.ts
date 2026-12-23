@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301471,
+    "email": "comment.1798018247620b18swg@automation.example",
+    "body": "Viscus ipsam triduana omnis inflammatio. Templum venia amita xiphias adeo spero temeritas. Velociter deprimo adipiscor aspicio."
+  }
+}

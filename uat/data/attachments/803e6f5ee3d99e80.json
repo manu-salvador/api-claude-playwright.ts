@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8744458,
+    "title": "Deripio corrupti desolo compono tricesimus succedo.",
+    "body": "Decerno collum abeo officiis tyrannus civitas defendo. Alioqui atrox curvo dapifer quod subnecto celo comis. Abstergo certe assentator carpo."
+  }
+}

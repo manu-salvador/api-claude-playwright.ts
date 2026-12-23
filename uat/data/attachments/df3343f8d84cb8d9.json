@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301471,
+    "name": "Mason Wisozk PhD",
+    "email": "comment.1798018227547mpdvou@automation.example",
+    "body": "Turba hic compello supellex deprimo certe commemoro cubitum. Vito virtus at commemoro. Nesciunt annus vaco."
+  }
+}

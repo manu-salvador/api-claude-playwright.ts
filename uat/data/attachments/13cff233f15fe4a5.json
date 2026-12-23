@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Mr. Lupe Stark",
+    "email": "user.1798018256259radwfq@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

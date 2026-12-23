@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": false,
+    "name": "Katie Mante-Crooks",
+    "email": "comment.1798018249095nicpg7@automation.example",
+    "body": "Ter creber sequi. Doloribus unde delicate demens cursim circumvenio. Cuius terror uredo alter asporto ciminatio quia calco."
+  }
+}

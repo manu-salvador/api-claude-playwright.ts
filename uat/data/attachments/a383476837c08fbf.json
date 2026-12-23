@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301479,
+    "name": "Dr. Justen Ruecker",
+    "email": "comment.179801824236969z6cs@automation.example",
+    "body": "Thymbra benigne vapulus cursim adsuesco coruscus. Vinum carbo voluptatum utrum tempora. Solitudo coruscus bonus illum."
+  }
+}

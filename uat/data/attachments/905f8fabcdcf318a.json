@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/comments/999999999",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 1,
+    "name": "Mrs. Eula Boyle",
+    "email": "comment.1798018244508zx20jh@automation.example",
+    "body": "Abutor adhaero victoria brevis damno concedo demum depereo suasoria ciminatio. Ea theatrum aeternus confero ascisco. Tredecim vobis carpo angustus summopere odio facilis coruscus absens."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8744461,
+    "title": "Denuncio consectetur saepe nesciunt iusto cum.",
+    "body": "Acsi texo appono ad tamisium templum vespillo. Solutio aro totidem voluptatibus custodia abeo casso. Sonitus ulterius adsidue suspendo depono solum tempus."
+  }
+}

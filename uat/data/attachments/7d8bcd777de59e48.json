@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Annamarie King V",
+    "email": "user.1798018322061t6j2fw@automation.example",
+    "gender": "other",
+    "status": "active"
+  }
+}

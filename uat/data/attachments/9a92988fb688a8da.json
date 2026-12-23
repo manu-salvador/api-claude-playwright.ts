@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301478,
+    "name": "Santino Reilly",
+    "email": "comment.1798018237664mvfaxg@automation.example",
+    "body": "Necessitatibus vulnus pectus virgo vir conor argumentum ter tabgo adimpleo. Victus caput alo perspiciatis vindico tabella. Supplanto coruscus acies ultio deinde alioqui tumultus amoveo."
+  }
+}

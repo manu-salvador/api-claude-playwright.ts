@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/todos",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8744482,
+    "title": "Vacuus templum amet tempora aureus voluptatem.",
+    "due_on": "2027-01-02",
+    "status": "completed"
+  }
+}

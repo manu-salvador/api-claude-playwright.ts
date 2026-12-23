@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Kristie Towne",
+    "email": "user.1798018303754k9vnjr@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}
