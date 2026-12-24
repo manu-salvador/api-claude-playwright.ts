@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301500,
+    "name": "Abdul Schinner",
+    "email": "comment.1798105634984pcr9o5@automation.example",
+    "body": "Summa tollo totam video. Vilicus conturbo eius alii consectetur. Atrocitas subseco adimpleo vulgaris terga ater."
+  }
+}

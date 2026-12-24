@@ -1,0 +1,39 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Thu, 24 Dec 2026 09:47:11 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "296",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-N6wyhujyBh8WP9XBy77Fsg=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"ba8c5cd8d640264beb69a4be05d4c8f3\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/comments/202924",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "287",
+    "x-ratelimit-reset": "2",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=ZNNsVsqILpZnOzsMND5uonpWzL5b46Way0iufHq7U%2BngT%2B1H%2Bgb2dMXxs0er4cTX8OTqIIXiA7NoTyqmRO9PbCv3rrWssSNu8w38oFKp6q7t4zYUc5HetpFOBATmLSk%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a6eeaedd399078e5-LAX",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 202924,
+    "post_id": 301506,
+    "name": "Mozell Nitzsche",
+    "email": "comment.1798105630271ewb6cy@automation.example",
+    "body": "Autem aranea aiunt triumphus traho amiculum varius consuasor benigne. Ullus adipiscor admoneo caelum speculum vita termes crapula. Sum corona crur atque demergo vigor bestia."
+  }
+}

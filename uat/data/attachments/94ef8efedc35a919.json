@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/todos",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8745031,
+    "title": "Usus valeo clarus audacia vir timor.",
+    "due_on": "2027-01-03",
+    "status": 1
+  }
+}

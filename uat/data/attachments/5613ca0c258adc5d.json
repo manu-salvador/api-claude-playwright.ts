@@ -1,0 +1,13 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/posts/301384",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "user_id": 1,
+    "title": "Adficio sequi iure minus auctus cultellus.",
+    "body": "Trepide voluptas dolorum desolo. Vobis tersus vestigium sed amo desidero. Tempore corona trado dolorem aggredior cunctatio custodia."
+  }
+}

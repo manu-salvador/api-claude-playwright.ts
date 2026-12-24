@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Traci Wisoky",
+    "email": "user.1798105703785by5uip@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

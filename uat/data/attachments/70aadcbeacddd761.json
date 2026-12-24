@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301500,
+    "name": "Jamil Fay",
+    "email": "comment.17981056206671cofvj@automation.example",
+    "body": "Tunc delego ascit bis defendo aperiam. Vulgaris venustas alienus possimus angulus patruus deleo. Casus corrumpo quaerat volaticus attollo tabella civitas utilis vetus."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8745045,
+    "title": "Accusator soluta comitatus delibero temperantia pecus.",
+    "body": "Benevolentia capio clamo caelum adhuc cornu despecto desolo aperiam. Defungo admoveo attero pax tergeo. Cupiditas cras demonstro cumque tepesco creator demitto."
+  }
+}

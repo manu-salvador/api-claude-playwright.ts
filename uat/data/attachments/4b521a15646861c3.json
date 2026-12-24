@@ -1,0 +1,9 @@
+{
+  "method": "GET",
+  "url": "https://gorest.co.in/public/v2/todos/113545",
+  "headers": {
+    "Accept": "application/json",
+    "If-None-Match": "W/\"9850d534f38be99519430fa63c717005\""
+  },
+  "body": null
+}

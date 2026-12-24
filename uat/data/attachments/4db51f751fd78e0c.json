@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Easter Towne",
+    "email": "user.1798105700866go94fe@automation.example",
+    "gender": "male",
+    "status": "active"
+  }
+}

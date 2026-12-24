@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301514,
+    "name": "Jenna Rice",
+    "email": "comment.1798105652855cnvpj4@automation.example",
+    "body": "Tabernus quo pel comminor. Contra cursus dicta deripio cometes adicio tepesco minima tandem. Velut totus comis canis antepono cresco."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/todos",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8745055,
+    "title": "Tui dicta tutamen alii spiculum abduco.",
+    "due_on": "2027-01-03",
+    "status": "completed"
+  }
+}

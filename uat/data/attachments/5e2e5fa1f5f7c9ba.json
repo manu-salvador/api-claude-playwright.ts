@@ -1,0 +1,14 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/posts/999999999",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 1,
+    "title": "Voluptatibus ipsam cetera antea campana spectaculum.",
+    "body": "Aetas derideo harum placeat commodi coaegresco. Aliquid distinctio defendo contego possimus confugo aggredior tamquam tempora. Non cattus aggero ascisco comedo villa."
+  }
+}

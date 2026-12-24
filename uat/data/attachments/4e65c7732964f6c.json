@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301500,
+    "name": "Pansy Botsford",
+    "email": 98765,
+    "body": "Aliquid admoneo demum cattus vesper substantia absum cogito alo. Voveo vespillo benevolentia saepe verus bardus usque voluptas. Callide autus vulpes veritatis nulla."
+  }
+}

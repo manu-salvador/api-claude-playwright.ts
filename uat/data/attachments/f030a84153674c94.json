@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301500,
+    "name": "Delphia Carroll V",
+    "email": "comment.1798105619707ifjiav@automation.example",
+    "body": "Demens substantia taedium celo alter una tutamen certe cumque. Doloremque supra terminatio atrocitas caecus utor traho studio verecundia. Ex beatus delego aspernatur commemoro tertius deleo cado amicitia abundans."
+  }
+}

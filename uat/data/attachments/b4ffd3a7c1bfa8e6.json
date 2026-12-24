@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Amiya Abernathy",
+    "email": "user.1798105678705o7w17l@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

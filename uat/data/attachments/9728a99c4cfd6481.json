@@ -1,0 +1,14 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/posts/301523",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8745053,
+    "title": "Molestias sui contabesco tyrannus deprecator trans.",
+    "body": "Creator votum creptio vis. Doloribus cubicularis temporibus coadunatio ceno vulgaris dolorum appositus vehemens correptius. Tumultus adsidue illo cognomen cotidie pectus titulus varietas."
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Thu, 24 Dec 2026 09:47:04 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "258",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-q7igzo0ADWng2KTT0nhQNQ=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"ba285641e4f1fd776b016c7f9f0a3c5f\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/comments/202920",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "296",
+    "x-ratelimit-reset": "1",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=U8gJfVqSgF50CWr8Qtgp367P2x6goNwHGgkhkI67J2r4ttmYmBHC9RVisVuzBRW%2BVwU4e3qmW7%2F0125gqv30d7JEf1eP2EEMaqSmdfBTYXMfHmceBqaO8Y1A%2B0WxPPY%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a6eeaeb63f4ef23a-LAX",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 202920,
+    "post_id": 301502,
+    "name": "Sydnie Jones DDS",
+    "email": "comment.1798105624019gwvcw9@automation.example",
+    "body": "Pecus celer vado amplus amoveo. Depopulo adversus cedo. Angulus sumptus vicissitudo tertius ubi perspiciatis suppono arcesso accommodo."
+  }
+}

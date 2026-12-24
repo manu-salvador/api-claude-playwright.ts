@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Jaylon Oberbrunner",
+    "email": "user.1798105715705f9wvip@automation.example",
+    "status": "inactive"
+  }
+}

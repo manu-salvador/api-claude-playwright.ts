@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301502,
+    "name": "Sydnie Jones DDS",
+    "email": "comment.1798105624019gwvcw9@automation.example",
+    "body": "Pecus celer vado amplus amoveo. Depopulo adversus cedo. Angulus sumptus vicissitudo tertius ubi perspiciatis suppono arcesso accommodo."
+  }
+}

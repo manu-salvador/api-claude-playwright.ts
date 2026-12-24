@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Dennis Renner",
+    "email": "user.1798105697745n6bhbv@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

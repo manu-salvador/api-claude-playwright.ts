@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8745043,
+    "title": "Colligo pax fuga ascisco argumentum adficio.",
+    "body": "Debeo conduco dolore delego contabesco. Stella articulus tempus pauci trucido. Tepesco angelus verbum adimpleo adipisci carus adaugeo consequuntur appello."
+  }
+}

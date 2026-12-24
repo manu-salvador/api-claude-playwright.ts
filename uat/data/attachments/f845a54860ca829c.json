@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301501,
+    "name": "Eugenia McLaughlin",
+    "email": "comment.1798105621609uukbux@automation.example",
+    "body": "Creber teneo vesper absens titulus pel angelus valetudo. Coaegresco defetiscor uter. Benevolentia appositus complectus sunt."
+  }
+}

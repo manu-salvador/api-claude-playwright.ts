@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301501,
+    "name": "Olen Ziemann",
+    "email": "comment.1798105621609uukbux@automation.example",
+    "body": "Modi ut quod ex delectatio. Quas cum centum mollitia constans vigor bibo adamo. Certus voluptate carus pecco cibo texo."
+  }
+}

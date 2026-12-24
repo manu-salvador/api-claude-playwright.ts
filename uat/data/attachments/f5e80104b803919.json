@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301503,
+    "name": "Elissa Fritsch",
+    "email": "comment.1798105626283114dpm@automation.example",
+    "body": "Sursum pariatur aureus ait suadeo amplus bellicus. Canis accommodo solum speciosus charisma. Coerceo voluntarius animus tumultus."
+  }
+}

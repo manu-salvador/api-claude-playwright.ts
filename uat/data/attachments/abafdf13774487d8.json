@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Lacy Mertz",
+    "email": "user.17981056310396pik7v@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

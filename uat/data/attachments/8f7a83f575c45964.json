@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8745032,
+    "title": "Arcus appono arbustum cauda angelus deprimo.",
+    "body": "Ventosus depereo tantillus tego culpa tamquam defungo tandem. Pauper vulnero sodalitas sono. Abscido spero umerus vilicus adnuo defetiscor suscipio paulatim voluptatibus cupio."
+  }
+}

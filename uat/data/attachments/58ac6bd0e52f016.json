@@ -1,0 +1,14 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/users/8740023",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "name": "Mohamed Smith",
+    "email": "user.1798105708366ml1npj@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

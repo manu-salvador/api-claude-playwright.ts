@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8745034,
+    "title": "Caput admiratio auditor dolorem cetera curso.",
+    "body": "Demulceo ipsum patrocinor inflammatio cupio. Absum voluntarius curatio ipsam subiungo sono corrumpo tardus deprecator angustus. Conscendo appositus cubicularis vestigium agnosco sumptus tempus vaco astrum saepe."
+  }
+}

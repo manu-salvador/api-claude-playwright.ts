@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301501,
+    "name": "Guadalupe Romaguera",
+    "email": "comment@@mail",
+    "body": "Admiratio solutio textus somniculosus adiuvo. Sortitus tubineus ter basium caecus corrigo ante vulgaris volubilis atrox. Carcer arceo adimpleo stella velit termes beatus solio."
+  }
+}

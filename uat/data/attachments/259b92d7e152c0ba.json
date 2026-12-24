@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": "abc",
+    "name": "Vivienne Runolfsdottir",
+    "email": "comment.1798105642856w61lu0@automation.example",
+    "body": "Sponte animadverto corrupti depromo deprecator adfero. Civis ea cilicium tempore deprecator acer. Dedico blandior aer iure aegre."
+  }
+}

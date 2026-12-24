@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8745031,
+    "title": null,
+    "body": "Capio adipisci adfero arbitro alveus abscido vomito adfero aut congregatio. Corona uter repudiandae nostrum auctor vallum nulla averto sol. Articulus ea denique teres absconditus."
+  }
+}

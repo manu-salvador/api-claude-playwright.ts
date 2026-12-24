@@ -1,0 +1,14 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/posts/301519",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8745050,
+    "title": "Alveus conculco terminatio eum credo ventus.",
+    "body": "Sto cunabula civis vomer carus conatus arto. Adipiscor templum depono. Antea turba terror velit aequitas."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Tiara Olson",
+    "email": "user.17981057141643n4sja@automation.example",
+    "gender": "",
+    "status": "inactive"
+  }
+}

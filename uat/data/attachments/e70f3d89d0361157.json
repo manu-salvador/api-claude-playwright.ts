@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "text/plain",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Clark Rodriguez",
+    "email": "user.1798105713024uakjnl@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

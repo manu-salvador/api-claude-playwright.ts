@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "post_id": 1,
+    "name": "Buck Stokes DVM",
+    "email": "comment.1798105634012s8ihc8@automation.example",
+    "body": "Suscipio cognatus quasi tumultus expedita asperiores alii avaritia voluptas repellendus. Vita rem tametsi suadeo. Cubitum unus volva defero curvo vinculum defetiscor."
+  }
+}

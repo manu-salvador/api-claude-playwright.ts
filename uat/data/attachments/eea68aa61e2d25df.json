@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301499,
+    "name": "Tyler Koelpin-Renner",
+    "email": "comment.1798105618016upxcdk@automation.example",
+    "body": "Valens calculus quod demonstro conspergo tepidus beatus demoror. Copia tabula sui peccatus bos ustulo pecus. Copia utpote acer certe tergum adversus."
+  }
+}

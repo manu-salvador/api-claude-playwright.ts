@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301505,
+    "name": "Broderick Stracke",
+    "email": "comment.1798105628957lp5s4g@automation.example",
+    "body": "Necessitatibus aequus vulgo tardus nostrum corrigo numquam depono chirographum atrocitas. Laboriosam caute theca possimus culpa unus praesentium cohors utrum. Aetas cogito curriculum voluntarius."
+  }
+}

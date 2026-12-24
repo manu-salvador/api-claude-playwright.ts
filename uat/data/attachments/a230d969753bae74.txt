@@ -1,0 +1,1 @@
+curl -X PUT "https://gorest.co.in/public/v2/posts/301519" -H "Accept: application/json" -H "Content-Type: application/json" -H "Authorization: ***" --data "{\"user_id\":8745050,\"title\":\"Alveus conculco terminatio eum credo ventus.\",\"body\":\"Sto cunabula civis vomer carus conatus arto. Adipiscor templum depono. Antea turba terror velit aequitas.\"}"

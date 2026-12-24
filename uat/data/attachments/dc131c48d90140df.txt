@@ -1,0 +1,1 @@
+curl -X POST "https://gorest.co.in/public/v2/posts" -H "Accept: application/json" -H "Content-Type: application/json" -H "Authorization: ***" --data "{\"title\":\"Testimonium subseco terra capio sortitus casso.\",\"body\":\"Caste audax terreo ullus voro theca bis. Repellat addo cariosus dapifer cervus. Alveus cometes vindico vespillo vos sopor.\"}"

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": false,
+    "name": "Guadalupe Glover",
+    "email": "comment.17981056432260ijii8@automation.example",
+    "body": "Ulterius consuasor defetiscor. Amissio tergiversatio terminatio sophismata. Clibanus cinis campana tempore stella auxilium aspicio."
+  }
+}

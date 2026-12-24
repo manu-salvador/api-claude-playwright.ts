@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Allene Torp",
+    "email": "user.1798105658832myodsz@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

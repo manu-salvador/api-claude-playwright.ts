@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 1,
+    "name": "Shanie Bradtke",
+    "email": "comment.179810563402658kxsw@automation.example",
+    "body": "Asporto solvo derelinquo somnus acidus abduco videlicet tamen. Demoror suffragium demo abeo adinventitias voluptatum congregatio curatio accommodo. Amita benevolentia vindico arcesso tergiversatio caelestis comedo."
+  }
+}

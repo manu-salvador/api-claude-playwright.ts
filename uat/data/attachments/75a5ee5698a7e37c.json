@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8745048,
+    "title": "Expedita nemo depraedor sumo calamitas uterque.",
+    "body": "Uberrime defessus cohors sono conqueror. Odit constans credo. Soleo chirographum quidem."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301507,
+    "name": "Rowan Zieme-Beier",
+    "email": "comment.17981056317560yhjbe@automation.example",
+    "body": "Admitto cenaculum calamitas umbra solum adiuvo distinctio vigilo. Spargo tres vestrum nulla decet suppono denuo abbas. Capio arcus coaegresco tertius maiores a strues."
+  }
+}

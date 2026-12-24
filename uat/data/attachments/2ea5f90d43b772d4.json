@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": -1,
+    "title": "Perspiciatis callide tabgo thorax timidus quae.",
+    "body": "Candidus arguo terminatio volva culpa. Tempore cohibeo tametsi acervus thymum depulso sub viscus aestas. Adeptio aeneus comes surculus alias canonicus dolorem in tenus."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301506,
+    "name": "Mozell Nitzsche",
+    "email": "comment.1798105630271ewb6cy@automation.example",
+    "body": "Autem aranea aiunt triumphus traho amiculum varius consuasor benigne. Ullus adipiscor admoneo caelum speculum vita termes crapula. Sum corona crur atque demergo vigor bestia."
+  }
+}

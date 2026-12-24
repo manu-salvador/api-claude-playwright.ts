@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": true,
+    "title": "Adeo centum quis comedo torrens sequi.",
+    "body": "Animus acidus civitas. Tabella ancilla sonitus tripudio crepusculum animadverto eum audax peccatus dolor. Titulus somnus denuo dignissimos copia ullus."
+  }
+}

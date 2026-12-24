@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Jaylin Kulas",
+    "email": "user.17981056501314gxmko@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

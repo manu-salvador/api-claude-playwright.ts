@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301500,
+    "name": "",
+    "email": "comment.1798105640746gliwbv@automation.example",
+    "body": "Concedo commemoro minus spiculum adaugeo. Suffoco cariosus barba tepidus suspendo comprehendo. Sophismata averto tepesco super acidus viridis ab totus demens."
+  }
+}

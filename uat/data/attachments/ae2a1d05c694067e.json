@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/todos",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8745058,
+    "title": "Turpis cupio tubineus cur villa curso.",
+    "due_on": "2027-01-03",
+    "status": "pending"
+  }
+}

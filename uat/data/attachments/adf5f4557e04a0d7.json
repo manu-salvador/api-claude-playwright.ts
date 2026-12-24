@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301501,
+    "name": "Randolph Connelly",
+    "email": "",
+    "body": "Custodia damnatio sunt defendo. Amor viduo comes abeo acervus pariatur attero totus. Doloremque utor audeo terga degusto capitulus patria."
+  }
+}

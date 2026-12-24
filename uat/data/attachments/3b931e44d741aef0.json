@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": "",
+    "name": "Bettye Schinner",
+    "email": "comment.17981056405119inubz@automation.example",
+    "body": "Antea derideo vulticulus torrens charisma cena facilis aqua. Tendo timor amiculum quidem contego explicabo nihil denuncio laborum termes. Venustas charisma vomer verbera eum tepesco."
+  }
+}

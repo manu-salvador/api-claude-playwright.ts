@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301509,
+    "name": "Christie Buckridge",
+    "email": "comment.1798105637893j3645r@automation.example",
+    "body": "Turbo sopor recusandae statim thorax acsi somnus. Censura acsi voro tribuo crustulum sophismata quasi. Tui amita aut taedium illo caterva curo."
+  }
+}

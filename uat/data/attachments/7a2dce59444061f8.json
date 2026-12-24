@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Lauryn Bednar",
+    "email": "user.179810571664173pyyt@automation.example",
+    "gender": "female",
+    "status": "active",
+    "nickname": "ignored"
+  }
+}

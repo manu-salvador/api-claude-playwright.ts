@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Mr. Abdiel Stark-Zemlak",
+    "email": "comment.1798105642103422qsq@automation.example",
+    "body": "Eaque peior aestus advenio. Damnatio adipisci maxime viridis temeritas audentia debitis delinquo debitis. Virgo amaritudo volva aegrotatio amaritudo creber vindico aduro vetus venio."
+  }
+}

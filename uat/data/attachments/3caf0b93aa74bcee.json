@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "title": "Testimonium subseco terra capio sortitus casso.",
+    "body": "Caste audax terreo ullus voro theca bis. Repellat addo cariosus dapifer cervus. Alveus cometes vindico vespillo vos sopor."
+  }
+}

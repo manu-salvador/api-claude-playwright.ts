@@ -1,0 +1,1 @@
+curl -X POST "https://gorest.co.in/public/v2/comments" -H "Accept: application/json" -H "Content-Type: application/json" -H "Authorization: ***" --data "{\"post_id\":301501,\"name\":\"Reuben Bernhard\",\"body\":\"Vicissitudo dolorum utrum abduco ter. Aliquid aperiam conduco ex ullus conicio. Balbus toties vociferor tondeo vulariter.\"}"

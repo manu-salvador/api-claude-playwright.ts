@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8745049,
+    "title": "Compello depromo cohaero sponte cohors voveo.",
+    "body": "Aduro cedo cohaero quam aestivus umerus vilitas cui denuncio nihil. Perspiciatis cibo calco admoveo vado distinctio auditor cupressus. Tamquam sophismata comitatus curis curvo adeo amet."
+  }
+}
