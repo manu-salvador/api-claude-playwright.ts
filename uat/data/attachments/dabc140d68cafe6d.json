@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301533,
+    "name": "Cale Blanda",
+    "email": "comment.1798192224948dtm5r5@automation.example",
+    "body": "Ut decerno sum amor demum triduana cito corroboro vos congregatio. Advenio quibusdam maiores audax depono nam curatio pectus. Umquam vito demulceo viduo."
+  }
+}

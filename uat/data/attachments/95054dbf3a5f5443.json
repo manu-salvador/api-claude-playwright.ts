@@ -1,0 +1,38 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Fri, 25 Dec 2026 09:50:53 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "288",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-hlCs9DvaAHsSOhKjFHoIuw=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"fedb3a5b2dafa1278acc0fda69dddc69\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/posts/301546",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "278",
+    "x-ratelimit-reset": "4",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=bJ5o5cvOU211Rflat6tVUoqR8YAVmGGNya8z%2BM1fcNO3u%2BdC0ZDP9Py6JKoxj7EpD9TC5ea0cKWVKV52LDV5jiAiPS%2FbthpY%2FED2cT0yblPyXWsPEz4HePllTCxE4F0%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a6f6f1ab4a92bd97-LAX",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 301546,
+    "user_id": 8745404,
+    "title": "Ipsam appello totidem vesper suffoco pax.",
+    "body": "Delibero vinculum paens amissio iusto vociferor tutis ullus. Vicissitudo utroque solus cunae copia vitae collum adversus umquam. Tantum error conicio spes adamo capitulus adsidue decet accommodo."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/comments/202940",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301534,
+    "name": "Helen Wilkinson DVM",
+    "email": "comment.1798192226442uifes0@automation.example",
+    "body": "Atrox accusamus communis voco catena utique quisquam tristis cruentus. Qui velociter vespillo. Adnuo tergiversatio deduco textor provident temptatio comedo canto."
+  }
+}

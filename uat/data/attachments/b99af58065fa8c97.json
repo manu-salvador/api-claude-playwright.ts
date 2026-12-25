@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301537,
+    "name": "Maiya Terry",
+    "email": "comment.17981922339695mbjze@automation.example",
+    "body": "Possimus deprimo utrimque ipsum. Solio capto cuius tactus. Congregatio coepi administratio coma."
+  }
+}

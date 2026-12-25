@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/todos/113691",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8745419,
+    "title": "Textor deporto uredo suadeo aspicio defungo.",
+    "due_on": "2027-01-04",
+    "status": "completed"
+  }
+}

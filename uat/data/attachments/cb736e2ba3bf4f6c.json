@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Mallie Okuneva-Durgan V",
+    "email": "user.17981923033735plvmu@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301531,
+    "name": "Ali Kemmer",
+    "email": "comment.1798192221604eae9hz@automation.example",
+    "body": "Ultra beatae subseco tego cornu similique ademptio apparatus thymum. Coniecto casso super advoco. Balbus adopto celebrer desparatus."
+  }
+}

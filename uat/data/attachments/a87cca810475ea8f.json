@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301527,
+    "name": "Dashawn Monahan",
+    "email": "comment.1798192213049sfrjk9@automation.example",
+    "body": "Capillus conspergo velit vespillo tutis. Timor defessus arcus desolo. Vorax cresco villa sperno adulatio timor argumentum."
+  }
+}

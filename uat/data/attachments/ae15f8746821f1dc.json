@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301530,
+    "email": "comment.1798192239542gvc650@automation.example",
+    "body": "Tener voluptatem bos decretum artificiose caterva inflammatio adipiscor aranea expedita. Defaeco talus tendo repudiandae callide sint vinum demergo. Calcar denuncio credo paulatim illo delicate tamdiu conicio soleo."
+  }
+}

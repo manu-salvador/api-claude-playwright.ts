@@ -1,0 +1,178 @@
+{
+  "status": 200,
+  "headers": {
+    "date": "Fri, 25 Dec 2026 09:51:32 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-XCjhtOAte4weVqohFbZDtA=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"81becb60cf74c312c2345ee9621fd18d\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-links-current": "https://gorest.co.in/public/v2/users?page=1",
+    "x-links-next": "https://gorest.co.in/public/v2/users?page=2",
+    "x-links-previous": "",
+    "x-pagination-limit": "20",
+    "x-pagination-page": "1",
+    "x-pagination-pages": "74",
+    "x-pagination-total": "1478",
+    "x-permitted-cross-domain-policies": "none",
+    "x-xss-protection": "0",
+    "cf-cache-status": "DYNAMIC",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=O0gApPAI1Y3xXuz3ZqXiezyIQmDLeiER8eI00gJ8xMFAflpiuKaMwLWXsUGtjnH0o1V2RhgP7Ltvxj47MpfocCgmDNSa9MbDZvQ7DPfCzKt7VN7ICdu1qTxlNlcT0Js%3D\"}]}",
+    "content-encoding": "br",
+    "server": "cloudflare",
+    "cf-ray": "a6f6f2a4ee5390ee-LAX",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": [
+    {
+      "id": 8740018,
+      "name": "Dhruv Mehta",
+      "email": "dhruv_mehta_33836@das.example",
+      "gender": "male",
+      "status": "active"
+    },
+    {
+      "id": 8740017,
+      "name": "Vihaan Mehta",
+      "email": "vihaan_mehta_40142@verma.example",
+      "gender": "male",
+      "status": "inactive"
+    },
+    {
+      "id": 8740015,
+      "name": "Dhruv Chopra",
+      "email": "dhruv_chopra_79701@joshi.example",
+      "gender": "male",
+      "status": "active"
+    },
+    {
+      "id": 8740014,
+      "name": "Aarav Pillai",
+      "email": "aarav_pillai_40814@mishra.example",
+      "gender": "male",
+      "status": "active"
+    },
+    {
+      "id": 8740013,
+      "name": "Ayaan Banerjee",
+      "email": "ayaan_banerjee_99195@singh.example",
+      "gender": "male",
+      "status": "inactive"
+    },
+    {
+      "id": 8740012,
+      "name": "Gopal Chopra",
+      "email": "gopal_chopra_58668@chopra.example",
+      "gender": "male",
+      "status": "active"
+    },
+    {
+      "id": 8740011,
+      "name": "Ayaan Reddy",
+      "email": "ayaan_reddy_1500@mehta.example",
+      "gender": "male",
+      "status": "inactive"
+    },
+    {
+      "id": 8740010,
+      "name": "Reyansh Agarwal",
+      "email": "reyansh_agarwal_63060@mehta.example",
+      "gender": "male",
+      "status": "active"
+    },
+    {
+      "id": 8740007,
+      "name": "Rohan Das",
+      "email": "rohan_das_55168@desai.example",
+      "gender": "male",
+      "status": "active"
+    },
+    {
+      "id": 8740006,
+      "name": "Arjun Iyer",
+      "email": "arjun_iyer_68179@agarwal.example",
+      "gender": "male",
+      "status": "active"
+    },
+    {
+      "id": 8738078,
+      "name": "Mohan Kulkarni",
+      "email": "mohan_kulkarni_52440@kumar.example",
+      "gender": "male",
+      "status": "active"
+    },
+    {
+      "id": 8738074,
+      "name": "Anand Nair",
+      "email": "anand_nair_92901@reddy.example",
+      "gender": "male",
+      "status": "inactive"
+    },
+    {
+      "id": 8738069,
+      "name": "Kabir Joshi",
+      "email": "kabir_joshi_6535@chopra.example",
+      "gender": "male",
+      "status": "active"
+    },
+    {
+      "id": 8738067,
+      "name": "Anand Desai",
+      "email": "anand_desai_73683@naidu.example",
+      "gender": "male",
+      "status": "inactive"
+    },
+    {
+      "id": 8735040,
+      "name": "Vivaan Bose",
+      "email": "vivaan_bose_35744@mishra.example",
+      "gender": "male",
+      "status": "inactive"
+    },
+    {
+      "id": 8735036,
+      "name": "Vihaan Kulkarni",
+      "email": "vihaan_kulkarni_65040@kapoor.example",
+      "gender": "male",
+      "status": "active"
+    },
+    {
+      "id": 8735033,
+      "name": "Rahul Desai",
+      "email": "rahul_desai_65338@desai.example",
+      "gender": "male",
+      "status": "active"
+    },
+    {
+      "id": 8735029,
+      "name": "Suresh Menon",
+      "email": "suresh_menon_93201@kumar.example",
+      "gender": "male",
+      "status": "active"
+    },
+    {
+      "id": 8717567,
+      "name": "Gopal Verma",
+      "email": "gopal_verma_36937@patel.example",
+      "gender": "male",
+      "status": "active"
+    },
+    {
+      "id": 8717566,
+      "name": "Ishaan Sharma",
+      "email": "ishaan_sharma_37543@patel.example",
+      "gender": "male",
+      "status": "inactive"
+    }
+  ]
+}

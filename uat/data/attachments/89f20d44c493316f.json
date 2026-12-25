@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8745430,
+    "title": "Vestrum comparo talio ocer adopto thermae.",
+    "body": "Vehemens ventus dedico tersus sodalitas. Numquam aqua vulgus spes. Ipsum adinventitias sumo acer numquam aer dens vehemens deporto."
+  }
+}

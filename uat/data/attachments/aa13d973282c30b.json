@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8745385,
+    "title": "Deorsum earum arcesso approbo abduco cimentarius.",
+    "body": "Creptio terminatio aggero. Conitor acquiro tollo. Sol antea amo vacuus cribro soleo."
+  }
+}

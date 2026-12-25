@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Marie McCullough Sr.",
+    "email": "user.1798192252321gzf6na@automation.example",
+    "gender": "male",
+    "status": "active"
+  }
+}

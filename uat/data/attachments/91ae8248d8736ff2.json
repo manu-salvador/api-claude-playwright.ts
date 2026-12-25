@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301530,
+    "name": "",
+    "email": "comment.17981922382241a70gv@automation.example",
+    "body": "Abutor unde peior ipsum tricesimus absque agnitio texo adiuvo utpote. Vulnus at supellex curis defero. Sublime sapiente maiores."
+  }
+}

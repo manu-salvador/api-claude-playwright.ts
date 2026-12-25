@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Nettie Smitham",
+    "email": "user.1798192315319zlbb9z@automation.example",
+    "gender": "other",
+    "status": "active"
+  }
+}

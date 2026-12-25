@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301528,
+    "name": "Dr. Mozell Olson",
+    "email": "comment.1798192213925z44xyk@automation.example",
+    "body": "Decipio aveho suspendo ago somnus decretum cornu. Deprimo comprehendo commemoro volaticus vere audax vomica balbus defaeco. Et collum cultura triduana thesaurus pecus thorax urbanus baiulus officia."
+  }
+}

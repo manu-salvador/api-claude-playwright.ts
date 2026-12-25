@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8745392,
+    "title": "Beneficium ad bardus accedo damno advoco.",
+    "body": "Qui beneficium compono cur. Id aegre optio tripudio pecco adopto utor ascisco. Caries valeo coerceo copiose adversus acsi suspendo cattus ipsum."
+  }
+}

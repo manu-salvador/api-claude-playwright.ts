@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": "abc",
+    "title": "Adsuesco cernuus comitatus adamo amet suppono.",
+    "body": "Ara statua ventito veritas auditor statim. Deputo angelus ventosus usus adiuvo cogo totam cernuus explicabo pariatur. Colligo alioqui harum placeat."
+  }
+}

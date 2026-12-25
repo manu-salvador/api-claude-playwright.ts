@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Cyrus Marvin",
+    "email": "user.1798192255463l9eb7l@automation.example",
+    "gender": "male",
+    "status": "inactive"
+  }
+}

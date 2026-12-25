@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/todos",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8745411,
+    "title": "Textus comparo valens tepesco decor civis.",
+    "due_on": "2027-01-04",
+    "status": "completed"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301529,
+    "name": "Winnifred Mraz",
+    "email": "comment.179819223250921hbp8@automation.example",
+    "body": "Benigne aegre crustulum copia baiulus aperio conventus votum error. Cometes validus administratio pecus assumenda adficio undique adsidue. Audax tribuo amo desolo caute sint cervus custodia vito sortitus."
+  }
+}

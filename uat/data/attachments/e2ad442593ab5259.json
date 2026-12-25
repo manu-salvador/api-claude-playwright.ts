@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8745396,
+    "title": "Vindico officiis subiungo catena sumptus vorago.",
+    "body": "Pauper avarus cenaculum commemoro vulgo. Exercitationem coma tertius volva comitatus minus delinquo tabgo aveho. Cultellus virga statim somniculosus sunt carmen veritatis creo sub."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/comments/202945",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301538,
+    "name": "Arden Borer",
+    "email": "comment.17981922348684i2tbd@automation.example",
+    "body": "Dignissimos totidem vos. Ultra asporto voluptate statua suasoria attero. Damno vinco amet astrum fuga tondeo tredecim absconditus."
+  }
+}

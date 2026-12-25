@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8745388,
+    "title": "Victoria videlicet terror pectus assentator vereor.",
+    "body": "Vindico utrimque alii subito. Appositus spes enim coruscus. Crepusculum vero quod tamquam cito aperiam."
+  }
+}

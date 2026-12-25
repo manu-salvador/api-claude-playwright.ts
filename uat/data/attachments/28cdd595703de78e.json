@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301535,
+    "name": "Clotilde Doyle",
+    "email": "comment.17981922275095jmdf0@automation.example",
+    "body": "Vinculum auctor uterque derelinquo tenax usque vorago tolero. Tabella terror tersus. Timor color audeo rerum aestivus est voco aspernatur."
+  }
+}

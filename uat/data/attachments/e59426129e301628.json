@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8745395,
+    "title": "Stella ager tergeo altus ducimus acer.",
+    "body": "Ipsa coruscus denego timor. Comedo tamisium capto. Illum viduo suffragium testimonium asperiores tergiversatio ventosus."
+  }
+}

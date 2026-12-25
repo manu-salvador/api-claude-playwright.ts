@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Marian Vandervort",
+    "email": "user.17981922537589ac3tc@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8745387,
+    "title": null,
+    "body": "Agnosco terror vinum abduco adimpleo cultellus video. Praesentium degero sed crux tersus blandior odit sit vilis stillicidium. Veritas terror thesis officia."
+  }
+}

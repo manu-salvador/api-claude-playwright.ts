@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": false,
+    "name": "Peyton Stehr II",
+    "email": "comment.1798192240632pxclo0@automation.example",
+    "body": "Amicitia triumphus aestas clementia solitudo. Corrupti cui crudelis tabgo demonstro calculus cimentarius caecus textus animus. Magni absconditus curatio sollicito."
+  }
+}

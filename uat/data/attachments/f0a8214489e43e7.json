@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "user_id": 1,
+    "title": "Totidem apparatus carcer amicitia asper vix.",
+    "body": "Calculus communis ago capto consuasor. Bellum ipsam deleo aptus varietas suscipit commodi aranea. Vestrum arceo compello chirographum sol sophismata."
+  }
+}

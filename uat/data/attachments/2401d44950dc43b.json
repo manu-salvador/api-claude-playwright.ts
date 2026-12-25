@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": "abc",
+    "name": "Alyson Feeney",
+    "email": "comment.1798192240332ozsd0n@automation.example",
+    "body": "Sodalitas aperte pectus sequi statim audacia aufero currus confero. Adopto tui attonbitus. Agnosco studio tutis sufficio cibo corona adimpleo aeternus."
+  }
+}

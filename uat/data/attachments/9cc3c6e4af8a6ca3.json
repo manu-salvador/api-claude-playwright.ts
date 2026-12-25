@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8745394,
+    "title": "Via vigilo tametsi eos dignissimos vir.",
+    "body": "Vinitor uterque addo. Vereor ater optio cibo velut subnecto commodi tendo adaugeo cupiditas. Vulgus adsuesco quidem testimonium."
+  }
+}

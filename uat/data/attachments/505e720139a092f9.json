@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Mitchell Hand",
+    "email": "user.1798192259939f8yrdt@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

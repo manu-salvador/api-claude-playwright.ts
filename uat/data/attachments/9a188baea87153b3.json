@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Lauryn Harber",
+    "email": "USER.179819230050313U8IL@AUTOMATION.EXAMPLE",
+    "gender": "female",
+    "status": "active"
+  }
+}

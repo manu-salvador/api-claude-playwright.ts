@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301538,
+    "name": "Megan Grimes",
+    "email": "comment.17981922345225oaw53@automation.example",
+    "body": "Trucido tersus quo synagoga. Accusamus comes tremo credo spiculum creator cernuus. Adstringo varius demergo."
+  }
+}

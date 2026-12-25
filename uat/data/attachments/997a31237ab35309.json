@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8745390,
+    "title": "Vir bis amicitia acer sumo conicio.",
+    "body": "Cui quasi utilis tabula blanditiis velum. Tonsor tempore pauci absconditus deficio causa advenio. Articulus architecto tripudio sponte."
+  }
+}

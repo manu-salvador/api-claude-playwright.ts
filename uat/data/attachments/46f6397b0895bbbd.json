@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 999999999,
+    "name": "Miss Bryana Mraz V",
+    "email": "comment.17981922406972sbfj0@automation.example",
+    "body": "Coruscus argumentum adeptio. Vindico terebro nobis subiungo subvenio. Vester aggero desidero teneo."
+  }
+}

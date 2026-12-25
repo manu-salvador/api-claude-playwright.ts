@@ -1,0 +1,1 @@
+curl -X GET "https://gorest.co.in/public/v2/users?name=Zqx1798192294236" -H "Accept: application/json" -H "Authorization: ***"

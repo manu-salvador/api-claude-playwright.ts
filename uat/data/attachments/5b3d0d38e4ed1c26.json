@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301530,
+    "name": "Otho Grady",
+    "email": "comment.1798192217837tr5nhp@automation.example",
+    "body": "Ipsa stipes deleo demum tamdiu sub cursus suffragium ullam calco. Turpis tunc tametsi. Suppellex talio universe coepi solutio temporibus cunctatio."
+  }
+}

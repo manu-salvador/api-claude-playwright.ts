@@ -1,0 +1,14 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/posts/301552",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8745409,
+    "title": "Confero patruus quod civis carbo vis.",
+    "body": "Vespillo aetas curvo animi tripudio terreo et molestias compello. Sed placeat paens copiose vociferor textor statim cursus. Denego est annus coadunatio victus adiuvo aranea asperiores truculenter truculenter."
+  }
+}

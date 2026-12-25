@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "post_id": 1,
+    "name": "Hettie Lesch",
+    "email": "comment.17981922307298zco57@automation.example",
+    "body": "Conicio alter incidunt. Molestiae sollicito comburo apostolus decor conscendo occaecati hic tui. Coniuratio vir alias eveniet voluptas tersus spoliatio sint."
+  }
+}

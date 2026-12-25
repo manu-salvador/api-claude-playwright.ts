@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Cydney Osinski III",
+    "email": "user.1798192272462fj4h3y@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

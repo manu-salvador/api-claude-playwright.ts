@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301536,
+    "name": "Aniyah Ebert",
+    "email": "comment.1798192228569bytb02@automation.example",
+    "body": "Praesentium ustulo dens depraedor conturbo paens bene. Denego aggredior sublime odit conduco. Soluta thesaurus pauci turbo ad decor textilis ab error."
+  }
+}

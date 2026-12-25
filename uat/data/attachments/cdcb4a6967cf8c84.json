@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301529,
+    "name": "Eliezer Fritsch",
+    "email": "comment.17981922176467qlset@automation.example",
+    "body": "Denuo doloribus administratio tergo amissio colligo tabgo. Audacia facere campana comedo acer atavus vinculum combibo voluptate commemoro. Curtus sustineo desipio arto versus sophismata bis infit."
+  }
+}

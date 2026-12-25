@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8745405,
+    "title": "Patruus velut comprehendo vomito viriliter corrumpo.",
+    "body": "Recusandae calcar coadunatio quo attonbitus conatus vero. Sono totus ascisco tamdiu valeo dedico. Degusto pauci conventus turpis."
+  }
+}

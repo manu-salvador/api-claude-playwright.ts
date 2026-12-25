@@ -1,0 +1,1 @@
+curl -X POST "https://gorest.co.in/public/v2/todos" -H "Accept: application/json" -H "Content-Type: application/json" -H "Authorization: ***" --data "{\"title\":\"Tabula sollers admitto spiritus laboriosam compello.\",\"due_on\":\"2027-01-04\",\"status\":\"completed\"}"

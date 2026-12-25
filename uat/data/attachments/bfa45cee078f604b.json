@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301530,
+    "name": "Macy Volkman",
+    "email": "comment@@mail",
+    "body": "Ater sopor benigne absorbeo cinis consectetur contego. Taedium alveus cursus benigne usitas subiungo cedo viriliter amo. Deficio nemo commemoro."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301529,
+    "name": "Delphia Casper",
+    "email": 98765,
+    "body": "Ipsam maiores tamen tredecim clamo amita. Ea credo victoria earum tamen tibi. Theologus tero usitas armarium statua ducimus theatrum aro theologus timor."
+  }
+}

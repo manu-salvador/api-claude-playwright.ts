@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301530,
+    "name": "Lou Trantow",
+    "email": "comment.1798192218212dao9io@automation.example",
+    "body": "Depopulo compello terebro totam sumptus terra. Inventore suscipio esse acies amo paulatim. Dignissimos balbus blandior nihil caute velociter super derelinquo."
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "status": 200,
+  "headers": {
+    "date": "Fri, 25 Dec 2026 09:51:30 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-niiSeL45lkV14+FFGC3ePA=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"66dfaf7efcdccf66f6901a51e2fe6f5f\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-links-current": "https://gorest.co.in/public/v2/todos?page=1",
+    "x-links-next": "https://gorest.co.in/public/v2/todos?page=2",
+    "x-links-previous": "",
+    "x-pagination-limit": "5",
+    "x-pagination-page": "1",
+    "x-pagination-pages": "295",
+    "x-pagination-total": "1473",
+    "x-permitted-cross-domain-policies": "none",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=96YZ2tD1wFeSOswHuCTw5lZ8iREsjOCU3EdzJsurhMLwq91GxpeX23dkiaNzTxc5AzL9gZtNzdpX0Y91xZiMGQHz2VLMMp3gfz2KfEwZvQyHoP0Zeb5U7ABMWz%2Fw7Y8%3D\"}]}",
+    "content-encoding": "br",
+    "server": "cloudflare",
+    "cf-ray": "a6f6f29608adbd97-LAX",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": [
+    {
+      "id": 113545,
+      "user_id": 8740021,
+      "title": "Bos bestia adulatio arcus cultellus curtus.",
+      "due_on": "2026-12-25T00:00:00.000+05:30",
+      "status": "pending"
+    },
+    {
+      "id": 113544,
+      "user_id": 8740020,
+      "title": "Artificiose arbitro arma adeo ancilla cohaero.",
+      "due_on": "2027-01-14T00:00:00.000+05:30",
+      "status": "completed"
+    },
+    {
+      "id": 113542,
+      "user_id": 8740017,
+      "title": "Acervus caecus absum comparo alter articulus commodo.",
+      "due_on": "2026-12-26T00:00:00.000+05:30",
+      "status": "pending"
+    },
+    {
+      "id": 113541,
+      "user_id": 8740016,
+      "title": "Cursim balbus curvus cedo cruentus arguo clibanus absum.",
+      "due_on": "2026-12-19T00:00:00.000+05:30",
+      "status": "completed"
+    },
+    {
+      "id": 113540,
+      "user_id": 8740015,
+      "title": "Curo clibanus cohors antiquus correptius.",
+      "due_on": "2027-01-06T00:00:00.000+05:30",
+      "status": "pending"
+    }
+  ]
+}

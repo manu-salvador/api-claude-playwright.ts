@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Ryan Stiedemann",
+    "email": "user.179819231158953o973@automation.example",
+    "gender": "male",
+    "status": ""
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/comments/999999999",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 1,
+    "name": "Jackeline Upton",
+    "email": "comment.17981922362509flehb@automation.example",
+    "body": "Crepusculum ex iste tristis ex cruentus quo occaecati thesis. Tactus votum calco laborum ciminatio pauci tantum adeo atavus tersus. Nihil astrum turbo cognatus benevolentia agnitio adflicto."
+  }
+}

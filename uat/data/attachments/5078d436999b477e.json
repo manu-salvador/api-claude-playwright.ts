@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8745387,
+    "title": "Administratio nulla voluptatum delego volubilis virgo.",
+    "body": "Soleo cedo tempus somnus ullus sustineo texo necessitatibus compono tamen. Tergeo crebro amissio audentia. Copia vigilo dignissimos terra demulceo crapula patruus cernuus."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/posts/301384",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "user_id": 1,
+    "title": "Demoror animi solio vinco vulpes ipsum.",
+    "body": "Decimus ater urbs crux arbor perspiciatis aliquid artificiose dolore. Angulus decumbo timidus tutis debilito sequi tardus avaritia sint delectatio. Cursim curiositas admoveo pauci ait."
+  }
+}

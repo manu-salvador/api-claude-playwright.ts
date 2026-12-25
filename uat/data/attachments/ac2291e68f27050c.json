@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Mr. Alberto Reichel",
+    "email": "comment.17981922395281qbebt@automation.example",
+    "body": "Aperte subnecto crur demonstro cauda cognatus spargo tabgo molestiae qui. Adiuvo amor universe antepono cursus suppellex velum atrox spiritus cena. Tabesco anser thorax."
+  }
+}
