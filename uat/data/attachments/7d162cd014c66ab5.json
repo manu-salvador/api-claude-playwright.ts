@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8747827,
+    "title": "Adimpleo creo cauda censura demo cruentus.",
+    "body": "Collum ocer amicitia umbra uterque non cunae. Theca cognatus impedit depereo carmen modi adhuc beneficium acervus clamo. Desolo caelestis aliqua comis adhuc acsi."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8747820,
+    "title": "Adsidue sono aspicio crebro conatus arcus.",
+    "body": "Adulescens stillicidium summa alioqui tres vulticulus coma. Aureus acceptus textor somnus constans. Conventus aveho tabgo beatae tonsor comis synagoga coniuratio tergum."
+  }
+}

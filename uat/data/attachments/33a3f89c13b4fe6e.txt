@@ -1,0 +1,1 @@
+curl -X POST "https://gorest.co.in/public/v2/posts" -H "Accept: application/json" -H "Content-Type: application/json" -H "Authorization: ***" --data "{\"user_id\":8747833,\"title\":\"Subiungo absconditus coepi tandem at caput.\",\"body\":\"Creo subiungo crepusculum. Adversus viriliter valeo. Crinis adhuc cohors vulgaris adaugeo vinculum.\"}"

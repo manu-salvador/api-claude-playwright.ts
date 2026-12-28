@@ -1,0 +1,39 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Mon, 28 Dec 2026 10:47:55 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "265",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-cxE/mCwLU9hrkRsIC+cdIg=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"cf507544f82791bd87df14303929f5b0\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/comments/202982",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "297",
+    "x-ratelimit-reset": "0",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=gzrBuSsy3rhYkoHtQCYcsD9BsQjWocqKuADZd2Yg0hkEsXdqUdY87jyxpo0tQgM9s9WJCZgyfvwoRLb%2Fbsi1Gsg1%2FL1aw4gZ1dIMTbeUVrN1NXPULz1ejFwkXSjjsUw%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a70ffd55fda1c3b9-IAD",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 202982,
+    "post_id": 301613,
+    "name": "Jovan Stroman",
+    "email": "comment.1798454874544kgkp9y@automation.example",
+    "body": "Creta peccatus curriculum caritas. Spoliatio tribuo defero temptatio traho comburo accendo valeo amo. Cunctatio defetiscor comedo minima trucido."
+  }
+}

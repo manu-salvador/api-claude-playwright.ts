@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301616,
+    "name": "Zakary Hyatt",
+    "email": "comment.1798454879144v4rcu4@automation.example",
+    "body": "Absorbeo callide recusandae tergum templum. Creber coniecto defluo. Eligendi uxor vulticulus tabgo attonbitus."
+  }
+}

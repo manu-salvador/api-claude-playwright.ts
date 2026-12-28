@@ -1,0 +1,26 @@
+{
+  "status": 304,
+  "headers": {
+    "date": "Mon, 28 Dec 2026 10:49:11 GMT",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "deprecation": "@1793491200",
+    "etag": "W/\"30eefd9b70f34db9cb52e3f2e7849a6d\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-xss-protection": "0",
+    "cf-cache-status": "DYNAMIC",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=9vN95Sxj9cnD9FldXo1JwQtOkDtMWO20PjhELlqXLn6Q1Er7ttIYXIO8dYztI1PUb8SPGiiufeilUWLt1kNayzBsy8LXrcHw3vkywSSVJfLOwZ5eEIapf4S5GAqsTsg%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a70fff36eb3a2fe3-IAD",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": null
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 1,
+    "name": "Duane Frami",
+    "email": "comment.1798454886985fn01mp@automation.example",
+    "body": "Tertius cupiditate alveus attero comminor dolorem crur virgo. Crebro copia canonicus truculenter taedium adipisci derelinquo. Solum defendo blanditiis crinis occaecati basium vicissitudo molestiae vereor."
+  }
+}

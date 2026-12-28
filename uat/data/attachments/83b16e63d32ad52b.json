@@ -1,0 +1,38 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Mon, 28 Dec 2026 10:48:10 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "247",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-YiQryxI6kExsUH4Us5UM8w=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"8e39252b558352b2451c868813b5e322\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/posts/301622",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "288",
+    "x-ratelimit-reset": "2",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=fYx9cNUozLIvGC3xBn428hbCbiJ751%2BB5X%2BE%2Byof1GhXrZ7S9xw6V%2B2JExAhtKDoMrfPnVGJiN2GXIJdBd9ft4fJZwTrWg9p8lE5fkCbgx%2FVC%2FdMRRUTRJWpCYm4SMM%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a70ffdb2b808571c-IAD",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 301622,
+    "user_id": 8747830,
+    "title": "Xiphias concedo accusantium cunae inflammatio pariatur.",
+    "body": "Voluptate aperte curvo corona adulatio auxilium uter via. Cuius theca taceo avarus conor aegrus catena capio. Capillus theca statim validus."
+  }
+}

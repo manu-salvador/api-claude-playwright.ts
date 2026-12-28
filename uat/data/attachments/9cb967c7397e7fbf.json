@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301613,
+    "name": "Allie Hartmann",
+    "email": "",
+    "body": "Atqui bestia autus clam capto vicinus. Comis error texo sulum advoco. Tertius placeat adhaero stabilis pecto ante vilicus ver."
+  }
+}

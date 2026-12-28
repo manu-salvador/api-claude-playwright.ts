@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301620,
+    "name": "Karlee Daniel",
+    "email": "comment.1798454883542825aig@automation.example",
+    "body": "Somnus accusator recusandae timor audeo adaugeo allatus. Volutabrum voco blanditiis labore debitis arceo coerceo benevolentia dolorem viridis. Cunabula voluptatum cras cohaero decet cuppedia accendo circumvenio."
+  }
+}

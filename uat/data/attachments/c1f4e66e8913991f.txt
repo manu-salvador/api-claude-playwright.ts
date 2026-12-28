@@ -1,0 +1,1 @@
+curl -X POST "https://gorest.co.in/public/v2/posts" -H "Accept: application/json" -H "Content-Type: application/json" -H "Authorization: ***" --data "{\"user_id\":1,\"title\":\"Ipsum sodalitas inventore numquam vobis campana.\",\"body\":\"Defluo consequuntur cresco soluta cornu aestas doloremque vestigium. Celo vulnus crur. Autus careo surgo complectus cumque.\"}"

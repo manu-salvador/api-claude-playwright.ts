@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301613,
+    "name": "Marvin Lindgren II",
+    "email": "comment.1798454873816igbmg5@automation.example",
+    "body": "Voluptate vesper rem. Corroboro sortitus comitatus pectus aliquam a voco candidus calco. Catena solium turpis eligendi ventus."
+  }
+}

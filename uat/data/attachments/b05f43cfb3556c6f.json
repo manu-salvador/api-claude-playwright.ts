@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8747842,
+    "title": "Complectus terga vindico vulnus thymbra volo.",
+    "body": "Desidero necessitatibus eius. Super censura adicio triumphus aggero. Debitis demitto neque."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301621,
+    "name": "Rylee Aufderhar",
+    "email": "comment.17984548888247oug61@automation.example",
+    "body": "Suspendo pecco itaque vilis casso trepide tutamen. Alioqui alveus tui degero defaeco curvo asporto tabesco. Acsi terror subnecto coniecto."
+  }
+}

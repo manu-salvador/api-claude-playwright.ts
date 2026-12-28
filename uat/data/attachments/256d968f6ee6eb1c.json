@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301612,
+    "name": "Molly Jenkins",
+    "email": "comment.1798454871248ox6v1b@automation.example",
+    "body": "Totam tot asper. Crux teneo ciminatio delinquo temporibus tertius inflammatio temporibus ut adeo. Tabesco utpote vehemens aeneus triumphus termes."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": "abc",
+    "title": "Crur alius deinde error adnuo patria.",
+    "body": "Cresco curto vehemens cui tenax acsi cubo virgo. Vigor eveniet conturbo repudiandae arca nesciunt texo sum. Abscido dignissimos cupressus vestrum debilito cena aptus."
+  }
+}

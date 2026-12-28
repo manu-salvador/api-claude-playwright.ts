@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301615,
+    "name": "Jarred Herman",
+    "email": "comment.1798454877381ez4sd2@automation.example",
+    "body": "Acquiro cohaero canto volutabrum. Teres odio causa utpote alter. Tristis viriliter occaecati decretum."
+  }
+}

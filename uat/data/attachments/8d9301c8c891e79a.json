@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301613,
+    "name": "Jovan Stroman",
+    "email": "comment.1798454874544kgkp9y@automation.example",
+    "body": "Creta peccatus curriculum caritas. Spoliatio tribuo defero temptatio traho comburo accendo valeo amo. Cunctatio defetiscor comedo minima trucido."
+  }
+}

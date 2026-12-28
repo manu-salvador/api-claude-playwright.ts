@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": "",
+    "title": "Apto cariosus subvenio deserunt conforto defungo.",
+    "body": "Theca thymum aestivus. Crux ara ambulo careo trado denique cattus iusto ipsa. Nemo conforto decretum ad ullam stips suffoco."
+  }
+}

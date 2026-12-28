@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8747824,
+    "title": "Decretum censura pariatur delibero defungo verbum.",
+    "body": "Dicta corroboro amaritudo. Clementia aegre celo cupiditate vaco cibus itaque. Ver saepe comes assumenda similique succedo iusto denuo clamo surgo."
+  }
+}

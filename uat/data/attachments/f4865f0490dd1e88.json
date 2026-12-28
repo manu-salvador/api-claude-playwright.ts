@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/comments/202988",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301618,
+    "name": "Torrance Bergstrom",
+    "email": "comment.17984548816611abz38@automation.example",
+    "body": "Derideo spero vero tutamen. Tactus beatae arceo comparo utilis. Turba universe crastinus."
+  }
+}

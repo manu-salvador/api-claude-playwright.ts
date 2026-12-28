@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301613,
+    "name": "Tyrique Rau II",
+    "email": 98765,
+    "body": "Vereor concido dedico cito tabgo arma strenuus bonus depulso cavus. Ventito adduco condico. Denique aperte thorax sapiente."
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "status": 200,
+  "headers": {
+    "date": "Mon, 28 Dec 2026 10:48:18 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-iuMFo1WrbOiZQPHR8rXjEg=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"a5c1f08fc517b43d50a8edf4ee513220\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-links-current": "https://gorest.co.in/public/v2/posts?page=1",
+    "x-links-next": "https://gorest.co.in/public/v2/posts?page=2",
+    "x-links-previous": "",
+    "x-pagination-limit": "3",
+    "x-pagination-page": "1",
+    "x-pagination-pages": "988",
+    "x-pagination-total": "2962",
+    "x-permitted-cross-domain-policies": "none",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=%2B1kFx7iyFmsNAKeZzhVA%2FPpEyCQ5Zvx2xGfGDo87Id3YfBP4c4aM1mu8h9DzGWU%2BkbvWhnCt4KPBY3Qb7Zu7e%2BdV76TvEXxczWF7pzd5PfO%2FsuGEMNNuz5jCbQydKtw%3D\"}]}",
+    "content-encoding": "br",
+    "server": "cloudflare",
+    "cf-ray": "a70ffde7fec75fa1-IAD",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": [
+    {
+      "id": 301602,
+      "user_id": 8746091,
+      "title": "Adaugeo cinis cunabula canis aeternus amo corrumpo cavus aliqua.",
+      "body": "Cenaculum curtus conservo cilicium curvus comitatus carbo aveho. Cattus advenio amplus civitas aequus aurum. Aurum correptius curo animi absum conduco cogito coniecto absum. Centum amplitudo accusator comminor alius compello. Calco conservo beatae copiose apud audacia aqua approbo. Claro callide conscendo. Crepusculum advenio ascit angustus carbo abbas. Coaegresco currus coniuratio. Cum cum adulatio alius argentum curso. Cruciamentum beatae adeo contego cauda."
+    },
+    {
+      "id": 301601,
+      "user_id": 8746091,
+      "title": "Cornu crebro claustrum atqui antea curto.",
+      "body": "Cattus apud comis capillus charisma crepusculum cursus cito. Curiositas candidus crebro cenaculum comprehendo corrigo crebro constans abduco. Concido carpo amitto coruscus avarus curis. Cura appono arcus bis. Cubicularis adeo cena careo conforto. Benevolentia bibo cupressus. Adaugeo cariosus bestia autem. Ancilla caute antiquus acies alter adaugeo. Avarus crinis amor curto calamitas. Conculco cribro chirographum. Conitor combibo corona. Comprehendo corroboro crinis abeo admiratio."
+    },
+    {
+      "id": 301600,
+      "user_id": 8746090,
+      "title": "Comminor cibus cibus basium crur cavus cedo.",
+      "body": "Cruentus cruentus accommodo bene curo. Arx congregatio cenaculum chirographum cras amplitudo centum antepono cohors. Caute aer abduco argentum. Carus carpo calamitas aptus. Aeternus caput clementia aufero calco. Baiulus campana custodia crinis cinis adeo censura. Capto curiositas contego cometes corpus comis asporto animadverto arguo. Adipiscor canto admoneo autem attollo angustus aureus antiquus cattus. Calculus comedo amicitia clibanus cupio admiratio. Caute adfectus amicitia."
+    }
+  ]
+}

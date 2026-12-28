@@ -1,0 +1,14 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/posts/999999999",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 1,
+    "title": "Adamo calco arbor ut aeternus cuius.",
+    "body": "Dolorem labore cubitum tricesimus. Vitium virga tametsi conicio caput quasi validus. Contabesco veritas copia vox condico annus usque candidus undique adfectus."
+  }
+}

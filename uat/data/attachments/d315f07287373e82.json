@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "text/plain",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Earnestine Hills",
+    "email": "user.1798454956355c53oob@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

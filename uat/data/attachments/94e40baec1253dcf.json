@@ -1,0 +1,14 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/posts/301632",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8747841,
+    "title": "Celo abscido ars surculus doloribus cui.",
+    "body": "Adstringo depereo alias validus crur sono vinco aggero sum venustas. Unus verecundia ex dolor abscido creptio terminatio. Temporibus volaticus baiulus annus beatae amicitia."
+  }
+}

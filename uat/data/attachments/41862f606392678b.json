@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 1,
+    "title": "Ipsum sodalitas inventore numquam vobis campana.",
+    "body": "Defluo consequuntur cresco soluta cornu aestas doloremque vestigium. Celo vulnus crur. Autus careo surgo complectus cumque."
+  }
+}

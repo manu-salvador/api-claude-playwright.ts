@@ -1,0 +1,14 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/users/8746090",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "name": "Mr. Stanley Herman",
+    "email": "user.1798454952336it44r1@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

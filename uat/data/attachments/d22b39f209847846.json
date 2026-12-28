@@ -1,0 +1,14 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/posts/301637",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8747845,
+    "title": "Suus tam vinco conturbo argumentum ustulo.",
+    "body": "Sublime calcar tactus viscus amoveo. Accusator claustrum tabgo aranea. Auxilium quae debeo consequatur adhaero libero tenus."
+  }
+}

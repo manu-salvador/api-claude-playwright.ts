@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/todos",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8747822,
+    "title": "Damno argentum conventus delego curso crustulum.",
+    "due_on": "2027-01-07",
+    "status": "pending"
+  }
+}

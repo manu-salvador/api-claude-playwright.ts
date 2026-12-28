@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8747867,
+    "title": "Venustas cultellus spes accusamus tibi currus.",
+    "body": "Copiose venio alias voro neque administratio officia conitor consequatur. Nulla curriculum avaritia. Reprehenderit dens nemo vicinus spargo charisma veritatis somniculosus."
+  }
+}

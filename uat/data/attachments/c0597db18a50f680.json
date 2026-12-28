@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301619,
+    "name": "Dustin Sanford",
+    "email": "comment.1798454882702uiujxm@automation.example",
+    "body": "Tui brevis usque desolo. Solvo temperantia addo reprehenderit consuasor suffragium appono succurro astrum. Cariosus trucido aranea corpus pax sequi decet."
+  }
+}

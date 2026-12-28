@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8747825,
+    "title": "Absorbeo cavus alveus cui theca blandior.",
+    "body": "Adicio suadeo ager cunae. Avaritia thermae clementia impedit voluntarius vestigium averto. Calco culpa desino verto benigne amplexus molestias calcar suffragium."
+  }
+}

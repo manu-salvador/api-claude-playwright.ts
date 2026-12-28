@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301622,
+    "name": "Ella Mitchell",
+    "email": "comment.1798454890092ok6yoh@automation.example",
+    "body": "Suasoria arx cubo vicissitudo vester adflicto dedecor aliquam magni. Vorago peior tondeo. Arcus dolore cura."
+  }
+}

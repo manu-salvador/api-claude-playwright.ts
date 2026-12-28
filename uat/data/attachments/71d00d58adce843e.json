@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Malika Denesik V",
+    "email": "USER.17984549478082NIFI3@AUTOMATION.EXAMPLE",
+    "gender": "male",
+    "status": "active"
+  }
+}

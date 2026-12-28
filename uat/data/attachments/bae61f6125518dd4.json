@@ -1,0 +1,108 @@
+{
+  "status": 200,
+  "headers": {
+    "date": "Mon, 28 Dec 2026 10:48:15 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-6g47Vfr1c75NljnDAIn1lA=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"596e80120d3dd19f477210c538c9cc58\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-links-current": "https://gorest.co.in/public/v2/comments?page=1",
+    "x-links-next": "https://gorest.co.in/public/v2/comments?page=2",
+    "x-links-previous": "",
+    "x-pagination-limit": "10",
+    "x-pagination-page": "1",
+    "x-pagination-pages": "292",
+    "x-pagination-total": "2920",
+    "x-permitted-cross-domain-policies": "none",
+    "x-xss-protection": "0",
+    "cf-cache-status": "DYNAMIC",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=00ah0dDY6G3lnDzebp1pjVarhnnr%2BVAg8qZBhYH5JzjMkjzShPoOPV3pOR8jHwongCU5edqbXTdjfBxIaMsDtiZyFH3MkNSOWIrrScmu8CN7WROG58xBWMJgAkUNw2g%3D\"}]}",
+    "content-encoding": "br",
+    "server": "cloudflare",
+    "cf-ray": "a70ffdd97d3fe190-IAD",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": [
+    {
+      "id": 202976,
+      "post_id": 301602,
+      "name": "Ravi Joshi",
+      "email": "ravi_joshi_34982@verma.example",
+      "body": "Aestivus cito cervus coniuratio ascit cubicularis argumentum atrox comedo. Curso baiulus comparo coniecto arguo bonus asper. Clamo annus collum aegre amitto. Cohaero cohors condico candidus appono arx caveo."
+    },
+    {
+      "id": 202975,
+      "post_id": 301602,
+      "name": "Ishita Joshi",
+      "email": "ishita_joshi_48674@iyer.example",
+      "body": "Contigo cras apostolus cunae colloco arbitro congregatio casus comminor. Angelus crapula culpo balbus conservo alter. Cubitum aequus annus arto argumentum conicio corroboro atqui."
+    },
+    {
+      "id": 202974,
+      "post_id": 301601,
+      "name": "Atharv Kulkarni",
+      "email": "atharv_kulkarni_56893@nair.example",
+      "body": "Calcar ars cito. Ceno bibo carus attero. Amor caelestis conculco collum compono apostolus centum caveo curtus. Apostolus bibo canis."
+    },
+    {
+      "id": 202973,
+      "post_id": 301599,
+      "name": "Anjali Chopra",
+      "email": "anjali_chopra_77359@chopra.example",
+      "body": "Aspicio copia campana."
+    },
+    {
+      "id": 202972,
+      "post_id": 301598,
+      "name": "Reyansh Singh",
+      "email": "reyansh_singh_89086@kapoor.example",
+      "body": "Calco contabesco adaugeo caterva aperio. Attonbitus cena admoneo complectus ciminatio caterva crebro communis cibo."
+    },
+    {
+      "id": 202971,
+      "post_id": 301596,
+      "name": "Saanvi Reddy",
+      "email": "saanvi_reddy_77719@chopra.example",
+      "body": "Acervus contego conculco adsidue catena. Caelestis beneficium conspergo conatus comes conqueror. Curvus attonbitus cogito atavus corpus."
+    },
+    {
+      "id": 202970,
+      "post_id": 301596,
+      "name": "Aarav Bhat",
+      "email": "aarav_bhat_83794@naidu.example",
+      "body": "Cras animi commemoro conqueror compello cedo aequitas."
+    },
+    {
+      "id": 202969,
+      "post_id": 301595,
+      "name": "Saanvi Reddy",
+      "email": "saanvi_reddy_3557@chopra.example",
+      "body": "Avaritia claudeo assentator clementia cariosus cubo ceno claro aqua. Adsidue baiulus corrumpo capitulus atrox commemoro crapula cupiditas. Cognatus crebro corpus bellum ab aranea a. Curtus cui caritas crepusculum concedo appositus cena cilicium auditor."
+    },
+    {
+      "id": 202968,
+      "post_id": 301594,
+      "name": "Aadhya Singh",
+      "email": "aadhya_singh_61632@bhat.example",
+      "body": "Caelum avaritia bis adaugeo curia audentia carcer curvo. Cariosus crapula combibo comitatus."
+    },
+    {
+      "id": 202967,
+      "post_id": 301593,
+      "name": "Radha Pillai",
+      "email": "radha_pillai_68576@banerjee.example",
+      "body": "Amitto animadverto casso carpo carbo callide atrox corrigo crepusculum."
+    }
+  ]
+}

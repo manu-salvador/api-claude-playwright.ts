@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "title": "Assumenda triduana sopor alienus varius a.",
+    "body": "Numquam tactus ceno vinum una. Complectus suffoco alo assumenda totus sumptus vitium tamdiu atqui deprimo. Universe tristis amplus colligo aro tener."
+  }
+}

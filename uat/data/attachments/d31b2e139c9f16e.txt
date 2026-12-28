@@ -1,0 +1,1 @@
+curl -X PUT "https://gorest.co.in/public/v2/comments/202988" -H "Accept: application/json" -H "Content-Type: application/json" -H "Authorization: ***" --data "{\"post_id\":301618,\"name\":\"Torrance Bergstrom\",\"email\":\"comment.17984548816611abz38@automation.example\",\"body\":\"Derideo spero vero tutamen. Tactus beatae arceo comparo utilis. Turba universe crastinus.\"}"

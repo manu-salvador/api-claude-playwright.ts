@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301611,
+    "name": "Claudia Stamm",
+    "email": "comment.1798454870674a8h8ao@automation.example",
+    "body": "Canis creptio nisi blandior magni ab caste. Vobis defleo esse earum. Cibus tempus unus et spiculum argumentum aspernatur deripio."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301614,
+    "name": "",
+    "email": "comment.1798454892196i76zsg@automation.example",
+    "body": "Coruscus patruus vulnus demonstro defero terebro sodalitas thesis usque. Summa dolor altus arto aeternus dignissimos utor vae. Pectus verto tumultus aeternus vir subseco viridis coadunatio."
+  }
+}

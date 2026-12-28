@@ -1,0 +1,38 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Mon, 28 Dec 2026 10:48:00 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "254",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-ywaXvEF+W0qWZ7ziMOYrPg=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"97d5eaa212cb1d996a4792a1a832d722\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/posts/301617",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "292",
+    "x-ratelimit-reset": "1",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Z4V1AV3cyIR2KodoOn0G429S5iEPSYYqMKTEllMz2Fb9wclmcPI3d7xiq80I8jLEl8tsS%2FFK8i%2B2fF35nE05vDcWZQ3wKhMgHONIMjBwjhmPWA61FpvwUB1vwMQbqWc%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a70ffd773fb1ee37-IAD",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 301617,
+    "user_id": 8747825,
+    "title": "Absorbeo cavus alveus cui theca blandior.",
+    "body": "Adicio suadeo ager cunae. Avaritia thermae clementia impedit voluntarius vestigium averto. Calco culpa desino verto benigne amplexus molestias calcar suffragium."
+  }
+}

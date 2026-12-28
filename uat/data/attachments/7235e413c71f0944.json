@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8747831,
+    "title": "Automation zqx1798454898250 title",
+    "body": "Sumptus iure coruscus caput ustulo caput. Aestus crinis tenus claustrum adduco solium ultra trado delego. Decerno inventore censura."
+  }
+}

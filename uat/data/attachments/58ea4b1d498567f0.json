@@ -1,0 +1,38 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Mon, 28 Dec 2026 10:48:18 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "217",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-Y8VRQsjqYgdy4bLOzMvynQ=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"765ca6beec528cddf6d4f59115315edc\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/posts/301623",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "284",
+    "x-ratelimit-reset": "3",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=ozSTlokpPuKDYZf4kz34vkOQSD8SdZSo4ImSYr%2B7W2%2BNqsvTAwiQ4wqS%2BTiFXZe%2BFsg%2FzXh8jYV6%2BmzRKd2fPP8kfs8LaCB00Q0KulVBuFadwXgh%2BkTVUDg14WGOlCE%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a70ffdebf82bc3b9-IAD",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 301623,
+    "user_id": 8747831,
+    "title": "Automation zqx1798454898250 title",
+    "body": "Sumptus iure coruscus caput ustulo caput. Aestus crinis tenus claustrum adduco solium ultra trado delego. Decerno inventore censura."
+  }
+}

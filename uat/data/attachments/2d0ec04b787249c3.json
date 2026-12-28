@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/users/8747865",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Gregory Barton",
+    "email": "user.17984549452354q0ofd@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

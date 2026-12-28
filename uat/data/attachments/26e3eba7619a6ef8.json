@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8747826,
+    "title": "Bonus quam correptius sollicito celo desipio.",
+    "body": "Tabella ubi talus deporto. Pariatur votum accusator desidero cupressus. Ademptio carcer aggredior baiulus ea."
+  }
+}

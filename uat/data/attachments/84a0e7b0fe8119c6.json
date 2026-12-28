@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Ms. Armani Haag",
+    "email": "user.1798454960336gwadq0@automation.example",
+    "gender": "MALE_X",
+    "status": "active"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Ferne Bergnaum",
+    "email": "comment.1798454893288rnoyxh@automation.example",
+    "body": "Cognomen cunabula conventus trucido blandior. Fuga vitae adnuo aqua vilis cornu vitium abstergo corrupti delectus. Tricesimus denuncio universe curto fuga."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/comments/202992",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301621,
+    "name": "Ima Glover",
+    "email": "comment.1798454889463son2tt@automation.example",
+    "body": "Compello spero conatus. Venia odit error. Charisma delectus agnitio nisi denego corrupti tero."
+  }
+}

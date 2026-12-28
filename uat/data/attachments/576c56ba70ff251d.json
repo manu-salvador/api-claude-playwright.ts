@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Arno Goodwin",
+    "email": "user.1798454960528g0d7vc@automation.example",
+    "gender": "male",
+    "status": true
+  }
+}

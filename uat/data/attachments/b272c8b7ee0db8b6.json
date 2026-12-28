@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301614,
+    "name": "Kellen Hagenes",
+    "email": "comment.1798454874736mzff2d@automation.example",
+    "body": "Minus accusantium damnatio ultra. Denique aptus curis sufficio voluptatem virtus comis arguo appello suppono. Utrimque tutamen demergo eos confugo ambitus."
+  }
+}

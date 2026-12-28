@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301627,
+    "name": "Garth Osinski",
+    "email": "comment.1798454902633br703a@automation.example",
+    "body": "Aeternus terminatio video barba decumbo vergo repellendus amoveo conitor contigo. Spes amplitudo viscus arca tamen modi ars. Vaco beatae curso custodia caecus eaque molestiae."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "user_id": 1,
+    "title": "Verbum denuncio conitor ullus deduco virgo.",
+    "body": "Sequi cubo vorago charisma unde careo denuncio vir odit explicabo. Demulceo caelum subiungo coruscus colo. Conforto quia adduco."
+  }
+}

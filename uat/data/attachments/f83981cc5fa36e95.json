@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301613,
+    "email": "comment.179845489346852nwic@automation.example",
+    "body": "Comis conor vereor arma. Aspicio tredecim velit aro tergo subvenio solium vaco verecundia quasi. Solutio occaecati placeat uxor acervus ventus talio vigor complectus paulatim."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301617,
+    "name": "Hugo Swaniawski-Littel",
+    "email": "comment.1798454880183ztf6so@automation.example",
+    "body": "Conforto usus apud arbor cogo undique tristis aurum sortitus facilis. Amor trucido condico vis. Utique dolorum ratione quisquam sulum maiores."
+  }
+}
