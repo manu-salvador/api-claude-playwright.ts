@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301662,
+    "name": "Rosina Ritchie",
+    "email": "comment.179853982469139c0rf@automation.example"
+  }
+}

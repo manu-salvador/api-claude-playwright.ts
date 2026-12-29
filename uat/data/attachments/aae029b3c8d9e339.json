@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/todos/113765",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8748379,
+    "title": "Torqueo adiuvo vestigium voluntarius arguo venia.",
+    "due_on": "2027-01-08",
+    "status": "pending"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301663,
+    "name": "",
+    "email": "comment.1798539823237etxjj8@automation.example",
+    "body": "Vomito calco confugo charisma eaque appositus trans fugiat impedit auctus. Curia stillicidium bellum chirographum terreo. Cupiditas demens verbera varietas depromo clamo aegre dolor sortitus."
+  }
+}

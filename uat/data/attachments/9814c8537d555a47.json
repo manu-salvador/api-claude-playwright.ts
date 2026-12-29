@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301662,
+    "name": "Kevon Vandervort",
+    "email": "comment.1798539800684udpzp3@automation.example",
+    "body": "Defleo spero cursus copia est terebro dens arx. Agnitio patrocinor pecco acies tergiversatio aiunt reprehenderit. Tergo caecus voveo ante calco capto necessitatibus."
+  }
+}

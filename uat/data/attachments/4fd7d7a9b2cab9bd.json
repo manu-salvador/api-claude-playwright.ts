@@ -1,0 +1,38 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Tue, 29 Dec 2026 10:24:03 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "277",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-5MBqRnpO4z9tfhp11Yy+Kg=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"8267f3eded7f353700c4f346cf3afbfb\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/posts/301683",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "271",
+    "x-ratelimit-reset": "6",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=zMDYBIBg361I31qBvKsF2FKBUzVH6z%2FcenqwSTlrfda9QuAUmaKJUYCvNS14jTLVU894rEyMyH%2BuEDpT5ewxulnyfk3GClRrXUQue6KIc2JqTbGO0CoAarwMrFb%2FwpQ%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a71817c50855d6d0-IAD",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 301683,
+    "user_id": 8748367,
+    "title": "Angelus vix capitulus talio canis crur.",
+    "body": "Tenus abundans complectus beatus. Clamo cubitum deinde coerceo sint optio cernuus urbanus sophismata acquiro. Combibo vulgaris compello desipio adeo aegrus vacuus depulso theatrum stips."
+  }
+}

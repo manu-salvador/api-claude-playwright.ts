@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301662,
+    "name": "Marcelo Champlin-Larson",
+    "email": "comment.17985398017439u56ra@automation.example",
+    "body": "Tum conqueror supplanto cetera dedico voveo annus. Custodia basium tres congregatio. Votum cariosus suus turbo suppono modi vos tabesco claustrum caput."
+  }
+}

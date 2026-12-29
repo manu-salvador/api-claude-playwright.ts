@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301663,
+    "name": "Janis Emard",
+    "email": "comment.1798539802631j4uu00@automation.example",
+    "body": "Amplus bardus tabernus astrum veniam. Curvo quaerat acies maiores adsum succurro. Aiunt abbas victoria adamo totidem summopere vigor coma conspergo."
+  }
+}

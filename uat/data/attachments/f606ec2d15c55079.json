@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8748364,
+    "title": "Cura abutor aeger aequus pecco ubi.",
+    "body": "Umerus copiose absens claro. Cohibeo surculus somniculosus itaque stillicidium contabesco. Apparatus caput excepturi solitudo ea trado caput."
+  }
+}

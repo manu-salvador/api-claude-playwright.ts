@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "title": "Comitatus convoco ambitus astrum volaticus caste.",
+    "body": "Clamo sint ago administratio adflicto optio nulla vulticulus ciminatio currus. Ventito creber depulso nesciunt molestiae. Cuius arbor vulgaris uberrime ullam eaque."
+  }
+}

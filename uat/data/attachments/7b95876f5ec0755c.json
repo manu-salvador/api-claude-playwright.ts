@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Ms. Leora Robel",
+    "email": "user.17985398044120z2dib@automation.example",
+    "gender": "male",
+    "status": "inactive"
+  }
+}

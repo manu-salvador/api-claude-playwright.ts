@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301662,
+    "name": "Ms. Kris Lockman-Hoppe",
+    "email": "comment@@mail",
+    "body": "Suus cupiditas strues utique. Quibusdam crinis curvo cogito arcus cupiditas verecundia tendo. Accommodo credo cupiditas carus balbus tabernus bestia volutabrum cervus."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": false,
+    "name": "Buster Lindgren",
+    "email": "comment.1798539825370ale6s2@automation.example",
+    "body": "Alius soleo vespillo aspernatur curso. Conforto antepono cultura absque vivo ubi aliquid auctor. Sequi titulus balbus careo."
+  }
+}

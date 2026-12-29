@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Elbert Wehner",
+    "email": "user.1798539837492l0f8c2@automation.example",
+    "gender": "male",
+    "status": "inactive"
+  }
+}

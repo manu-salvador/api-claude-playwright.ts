@@ -1,0 +1,1 @@
+curl -X POST "https://gorest.co.in/public/v2/comments" -H "Accept: application/json" -H "Content-Type: application/json" -H "Authorization: ***" --data "{\"post_id\":301662,\"name\":\"Otis Marquardt\",\"email\":98765,\"body\":\"Colo sto eius capillus communis calco pauper. Dolorem mollitia casus sunt cunae hic. Tenuis conscendo avaritia.\"}"

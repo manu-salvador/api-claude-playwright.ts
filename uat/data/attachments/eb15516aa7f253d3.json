@@ -1,0 +1,13 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/posts/301654",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "user_id": 1,
+    "title": "Voco asperiores umquam aufero cumque apparatus.",
+    "body": "Capillus possimus comminor depereo. Vox avarus creber capio conqueror auditor inflammatio vorax. A ubi viriliter maiores acer."
+  }
+}

@@ -1,0 +1,1 @@
+curl -X POST "https://gorest.co.in/public/v2/posts" -H "Accept: application/json" -H "Content-Type: application/json" -H "Authorization: ***" --data "{\"user_id\":8748353,\"title\":\"Torqueo varietas paens territo creator cresco.\",\"body\":\"Molestiae defleo depono crudelis sursum. Tabesco benigne animus pel barba turba. Infit ulciscor curvo ventosus ut una bis curriculum.\"}"

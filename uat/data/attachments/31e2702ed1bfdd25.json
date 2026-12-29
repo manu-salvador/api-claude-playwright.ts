@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301664,
+    "name": "Melody Boyle",
+    "email": "comment.179853980595511i5mh@automation.example",
+    "body": "Certe stella vaco casso tenax tum acceptus tabula benevolentia summopere. Thymbra laborum cura consequuntur decens. Textilis summisse caterva sequi occaecati pel traho addo."
+  }
+}

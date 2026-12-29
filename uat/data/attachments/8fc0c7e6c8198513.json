@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/users/8748394",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Casimir DuBuque-Turcotte",
+    "email": "user.179853988967142egsg@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

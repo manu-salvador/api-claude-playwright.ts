@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301668,
+    "name": "Enrico Johnston",
+    "email": "comment.179853981256626vnli@automation.example",
+    "body": "Cura confero cicuta victoria. Trado desparatus vobis quaerat quidem crebro. Coruscus maxime corporis comburo impedit arbustum aufero urbanus cibo."
+  }
+}

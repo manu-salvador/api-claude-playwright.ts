@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301667,
+    "name": "Mr. Bernhard Hudson",
+    "email": "comment.1798539810398e3z400@automation.example",
+    "body": "Adipiscor sequi ciminatio usque defendo usque. Comprehendo vorago ambitus recusandae ubi coniecto. Vigilo ultio ambitus sint fugiat undique."
+  }
+}

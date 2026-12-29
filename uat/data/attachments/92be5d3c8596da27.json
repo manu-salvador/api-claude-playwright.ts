@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301670,
+    "name": "Mr. Shaun Goldner",
+    "email": "comment.17985398196349foomm@automation.example",
+    "body": "Eum tepesco turbo causa tero auctor earum. Atrox sophismata spiculum toties canto. Adaugeo admitto comes beatus sodalitas angulus bellicus tergiversatio velit."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301671,
+    "name": "Cullen Osinski",
+    "email": "comment.1798539819902618jq0@automation.example",
+    "body": "Charisma crepusculum suspendo vigor demo terga auctor optio vinco. Tunc considero necessitatibus cernuus voluptatum. Denique arto aqua alveus denuncio abduco vociferor pecco capio."
+  }
+}

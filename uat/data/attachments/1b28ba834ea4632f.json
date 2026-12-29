@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8748363,
+    "title": "Torrens alioqui angulus sono nisi aptus.",
+    "body": "Aspicio utroque trans magnam dedico vinum defungo. Ver calamitas adnuo inflammatio currus eum deleo. Confero caute taedium assentator temperantia amaritudo strenuus arca."
+  }
+}

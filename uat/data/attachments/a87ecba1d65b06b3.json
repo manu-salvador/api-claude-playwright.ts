@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/comments/999999999",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 1,
+    "name": "Dr. Arlo Boyle",
+    "email": "comment.1798539822010n5s70y@automation.example",
+    "body": "Volaticus absque turpis tergiversatio recusandae casso. Cito asporto tenetur amissio consectetur aeternus arto cupressus terreo paens. Uredo aestas solium talus solus ventus vix."
+  }
+}

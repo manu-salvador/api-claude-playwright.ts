@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Bud Tremblay",
+    "email": "user.1798539897920yd0m47@automation.example",
+    "gender": "",
+    "status": "inactive"
+  }
+}

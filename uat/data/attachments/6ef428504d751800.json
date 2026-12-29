@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Margarette Simonis",
+    "email": "user.1798539872768w85l0l@automation.example",
+    "gender": "male",
+    "status": "active"
+  }
+}

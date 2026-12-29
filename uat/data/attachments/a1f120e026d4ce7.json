@@ -1,0 +1,14 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/users/8746088",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "name": "Alvis Rosenbaum",
+    "email": "user.1798539892800spwy9v@automation.example",
+    "gender": "male",
+    "status": "inactive"
+  }
+}

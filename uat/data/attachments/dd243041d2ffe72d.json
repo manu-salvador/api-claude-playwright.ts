@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "post_id": 1,
+    "name": "Albin Larkin",
+    "email": "comment.1798539815484e6j42t@automation.example",
+    "body": "Dedico timidus sufficio quaerat. Subseco necessitatibus stella. Vigilo volubilis brevis."
+  }
+}

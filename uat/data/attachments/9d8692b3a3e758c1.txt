@@ -1,0 +1,1 @@
+curl -X POST "https://gorest.co.in/public/v2/posts" -H "Accept: application/json" -H "Content-Type: application/json" -H "Authorization: ***" --data "{\"user_id\":8748351,\"title\":\"Nulla facere ante decipio suffragium vito.\",\"body\":\"Sono deduco suus temporibus autus. Tardus qui articulus tamdiu candidus cibo amicitia debeo speculum pax. Stella autem crustulum.\"}"

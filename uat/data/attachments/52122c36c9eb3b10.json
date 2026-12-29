@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8748346,
+    "body": "Quos thymbra stillicidium avaritia undique damnatio suscipio spes vitium tantillus. Coerceo commodi defleo. Deputo ipsum pecco volubilis temporibus quasi uter suscipio arbor depromo."
+  }
+}

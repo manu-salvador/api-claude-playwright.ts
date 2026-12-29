@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301665,
+    "name": "June Bergnaum V",
+    "email": "comment.1798539807537l8cegd@automation.example",
+    "body": "Tam recusandae voluptates tutis creptio quo abbas. Vulariter tabernus aufero vulnus contabesco. Communis vulgaris utique depraedor veniam deprimo aperte vos accusator."
+  }
+}

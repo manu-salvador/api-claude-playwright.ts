@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "user_id": 1,
+    "title": "Demum decet sordeo varietas tamisium dolorem.",
+    "body": "Aliquid spoliatio allatus ver perferendis consequuntur cunae pecco quis depromo. Averto demum tolero bestia tergeo truculenter textus suscipio. Absorbeo terga ante."
+  }
+}

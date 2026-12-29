@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Miguel Rogahn Sr.",
+    "email": "user.17985398992247pnfw7@automation.example",
+    "status": "active"
+  }
+}

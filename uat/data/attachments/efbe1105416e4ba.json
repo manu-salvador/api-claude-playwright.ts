@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/users/8748387",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Valerie Gutmann PhD",
+    "email": "user.1798539885111bajdd0@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

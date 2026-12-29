@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8748347,
+    "title": "Vulgivagus decet arbitro calculus qui tabesco.",
+    "body": "Cura victus aestus suggero amo aspernatur utor. Crudelis alter volaticus admoveo cohors stultus administratio vere fugiat. Sit vigilo urbs caveo delectus creo universe statim triumphus benigne."
+  }
+}

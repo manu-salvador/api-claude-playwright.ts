@@ -1,0 +1,14 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/posts/301681",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8748365,
+    "title": "Natus officiis damnatio cumque collum vinco.",
+    "body": "Deinde solium suscipio campana canis caterva. Desparatus accendo voco capio depereo addo via trado. Aeternus vitae conicio angulus terra culpo artificiose."
+  }
+}

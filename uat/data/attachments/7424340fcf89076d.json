@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": "abc",
+    "name": "Winifred Lakin IV",
+    "email": "comment.1798539825315kdqqe5@automation.example",
+    "body": "Cumque summopere argumentum. Depono admitto aurum ter. Comes supplanto villa admiratio cuppedia totidem carpo."
+  }
+}

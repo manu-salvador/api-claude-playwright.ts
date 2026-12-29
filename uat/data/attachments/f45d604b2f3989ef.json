@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301663,
+    "name": "Elena Smith",
+    "email": "comment.1798539826626t3rbs9@automation.example",
+    "body": null
+  }
+}

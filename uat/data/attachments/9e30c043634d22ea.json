@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/comments/203017",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301667,
+    "name": "Enoch Abernathy III",
+    "email": "comment.1798539811150trh09x@automation.example",
+    "body": "Aro territo nam eligendi delectatio adsum vero. Crur aliquid conatus vulnus conicio denuo varius tenetur adicio. Velut demum tamisium ascisco speciosus veniam."
+  }
+}

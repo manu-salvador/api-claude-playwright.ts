@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301661,
+    "name": "Mr. Jeremiah Powlowski",
+    "email": "comment.1798539798476o1tn64@automation.example",
+    "body": "Conservo depopulo comitatus adinventitias cresco. Vado ambitus corroboro deleniti veniam. Cunctatio teres aeternus magnam trepide."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 1,
+    "name": "Jules Schulist",
+    "email": "comment.1798539817655nvl4w8@automation.example",
+    "body": "Vicinus vergo solum corroboro arcesso decerno. Vulgo molestiae audentia aspernatur. Ver comitatus deludo baiulus."
+  }
+}

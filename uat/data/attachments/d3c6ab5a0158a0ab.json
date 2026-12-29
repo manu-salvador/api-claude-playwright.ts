@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Reginald Veum",
+    "email": "comment.179853982385255wakw@automation.example",
+    "body": "Umquam surculus assumenda laboriosam strues auctor viridis teres odio surculus. Textus stipes somnus tabernus uredo crapula colo timidus. Ocer architecto demonstro urbs solio venia vulariter aedificium cibo ullus."
+  }
+}

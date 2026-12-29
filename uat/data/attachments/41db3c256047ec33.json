@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "name": "Jimmy Emmerich",
+    "email": "user.1798539892385o5kpsv@automation.example",
+    "gender": "male",
+    "status": "inactive"
+  }
+}

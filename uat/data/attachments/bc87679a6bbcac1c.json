@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Fatima Hoppe",
+    "email": "user.17985397957569xv6dj@automation.example",
+    "gender": "male",
+    "status": "active"
+  }
+}

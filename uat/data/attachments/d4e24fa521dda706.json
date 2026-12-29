@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Judah Turner",
+    "email": "user.1798539830482mqgro5@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

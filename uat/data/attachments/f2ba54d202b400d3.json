@@ -1,0 +1,39 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Tue, 29 Dec 2026 10:23:30 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "318",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-YcaSU8lHQSbjoDVcYarwnQ=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"8ecfec9360a2043b8617368cb9dc6285\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/comments/203016",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "296",
+    "x-ratelimit-reset": "1",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=YaK6H72xYoGHFzD98mRlPtM%2F0pBFYoLvblCjIsWUNYuCe17MNUs3sxe4ojBON%2BLljvvYO9cMQ3TSKNILosbs%2BkU%2BytescuBA9T9YP1J7kCCwJYrqj7fG06eCsQLAxeg%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a71816f42efd0556-IAD",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 203016,
+    "post_id": 301666,
+    "name": "Justice Goodwin",
+    "email": "comment.1798539809944tzq6cd@automation.example",
+    "body": "Cui nesciunt amor aeneus tutamen dolorem dens deinde. Valeo adflicto cetera chirographum sumo articulus depono adeo. Tertius voluntarius delectatio vitium libero bellum accusamus amplexus demergo."
+  }
+}

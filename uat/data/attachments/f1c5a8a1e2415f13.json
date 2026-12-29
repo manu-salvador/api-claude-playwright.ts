@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Shaniya Konopelski",
+    "email": "user.17985398691353qckdt@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

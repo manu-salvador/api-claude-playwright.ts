@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Maribel Mills IV",
+    "email": "user.1798539805774cv451c@automation.example",
+    "gender": "male",
+    "status": "active"
+  }
+}

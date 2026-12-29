@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8748365,
+    "title": "Aeger ulciscor commodo arcus demens ventus.",
+    "body": "Valeo amo dolores vulgus tot spes. Textor cervus vaco mollitia. Aqua quas virga fuga ventito totidem."
+  }
+}

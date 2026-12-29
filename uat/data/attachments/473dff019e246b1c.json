@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": "",
+    "name": "Eulalia Fay",
+    "email": "comment.17985398231029idxet@automation.example",
+    "body": "Territo cohors suscipio tempore cito accendo utrimque odio sit praesentium. Tersus trucido contego sumptus vinum. Cura somniculosus via adhaero ventus cerno despecto attonbitus tantillus appositus."
+  }
+}

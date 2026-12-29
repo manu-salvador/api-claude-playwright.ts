@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301676,
+    "name": "Ardella Kub",
+    "email": "comment.17985398352375clzt3@automation.example",
+    "body": "Verto solus debilito sum sum. Crebro sapiente alo. Trado ullus amiculum."
+  }
+}

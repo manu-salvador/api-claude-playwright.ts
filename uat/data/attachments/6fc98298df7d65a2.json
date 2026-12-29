@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301662,
+    "name": "Kevin Runolfsson",
+    "email": "comment.1798539818244yhr01y@automation.example",
+    "body": "Crustulum strues varietas. Tantum attonbitus infit chirographum vilis. Careo sodalitas quae tergo modi adopto."
+  }
+}

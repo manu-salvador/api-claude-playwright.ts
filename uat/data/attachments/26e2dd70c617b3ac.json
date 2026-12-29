@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/todos",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8748371,
+    "title": "Validus arcesso textus iusto reprehenderit calamitas.",
+    "due_on": "2027-01-08",
+    "status": "pending"
+  }
+}

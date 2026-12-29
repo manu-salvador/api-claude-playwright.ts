@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Karina O'Kon",
+    "email": "user.17985398091500m65xl@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

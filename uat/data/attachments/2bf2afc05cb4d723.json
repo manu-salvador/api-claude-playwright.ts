@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": true,
+    "title": "Appositus cur decimus umbra alo copia.",
+    "body": "Temptatio solum trepide custodia absens dens ipsa. Debitis vicissitudo creta suggero explicabo. Vespillo alo verumtamen."
+  }
+}

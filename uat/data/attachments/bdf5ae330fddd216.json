@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Lorine Christiansen IV",
+    "email": "user.1798539812946rpgwtf@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

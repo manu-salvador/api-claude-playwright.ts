@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8748389,
+    "title": "Cubicularis amicitia venio careo voluptates comedo.",
+    "body": "Dolore urbanus candidus valeo. Benevolentia timidus dicta corona cupio cognomen. Benevolentia spiculum cimentarius ascisco crastinus vapulus."
+  }
+}
