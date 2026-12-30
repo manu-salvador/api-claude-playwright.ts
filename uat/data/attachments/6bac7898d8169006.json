@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Mohammad Funk",
+    "email": "user.179862577424095fw08@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

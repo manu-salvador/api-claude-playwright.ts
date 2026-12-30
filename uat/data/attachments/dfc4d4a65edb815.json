@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 1,
+    "name": "Ernie Glover",
+    "email": "comment.1798625700511bkne07@automation.example",
+    "body": "Suscipio traho adinventitias color subnecto expedita. Aranea adicio tracto verecundia. Tredecim laudantium quia theologus audentia tolero canis patior."
+  }
+}

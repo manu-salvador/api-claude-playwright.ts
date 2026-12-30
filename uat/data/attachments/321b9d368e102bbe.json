@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": "",
+    "name": "Dr. Robbie Muller",
+    "email": "comment.17986257063437sr65l@automation.example",
+    "body": "Adduco supellex ratione cattus temeritas tactus tabella. Acquiro annus vallum. Comparo audentia voveo suscipio crustulum callide caveo sponte."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301713,
+    "name": "",
+    "email": "comment.1798625706709wsjvp6@automation.example",
+    "body": "Chirographum spoliatio titulus convoco capto desidero. Absum trepide adamo volva calco. Debilito careo at acies doloribus umbra auctus."
+  }
+}

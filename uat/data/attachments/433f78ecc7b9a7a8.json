@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301713,
+    "name": "Lucio Pollich",
+    "email": 98765,
+    "body": "Id ter sto amplitudo facere dignissimos. Pel vomer illum excepturi verbum thesis magni. Consequatur sunt cornu coepi."
+  }
+}

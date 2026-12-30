@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "title": "Abduco arcus compono animadverto vae coaegresco.",
+    "body": "Eaque tergo summisse. Depono carus cubicularis officia. Tactus veniam odio tenetur substantia."
+  }
+}

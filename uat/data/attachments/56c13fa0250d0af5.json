@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301711,
+    "name": "Eve Kohler",
+    "email": "comment.1798625683065iuvca2@automation.example",
+    "body": "Tepidus arbustum sequi aliqua architecto amitto commodo campana. Turbo apostolus tam laboriosam. Claudeo deporto verecundia."
+  }
+}

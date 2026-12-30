@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Devin Schmeler-Osinski",
+    "email": "comment.1798625707772cqy4kz@automation.example",
+    "body": "Crux tribuo optio aptus cernuus video spero quidem adsidue sum. Voluptates delego paens libero. Capillus teres nostrum damno."
+  }
+}

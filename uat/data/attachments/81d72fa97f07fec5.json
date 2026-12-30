@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301719,
+    "name": "Mr. Mozell Blanda",
+    "email": "comment.1798625697130b1w522@automation.example",
+    "body": "Suppellex claudeo combibo vobis. Tactus acies confugo vorago crebro absens stultus capitulus unus alveus. Aeternus taedium enim cado catena verbum adiuvo."
+  }
+}

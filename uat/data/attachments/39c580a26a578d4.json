@@ -1,0 +1,38 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Wed, 30 Dec 2026 10:14:43 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "210",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-LXdBuHivpx5YHTXQ0zZVjw=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"8c161d40e58bc8b703a02bf1a31bcc16\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/posts/301712",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "297",
+    "x-ratelimit-reset": "0",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=jWL1YgEL8rvG8cUQXw7wzfCiWi7L8Re7409mDNPxE%2B6CKR5ox0uBNvzVobnqarpbeCmmSUx%2FzMV9u%2BeksvJI8%2F8%2BqBk8ONJpqs8kiPPy5eJJR%2BQNpABJvzQ1p9HtnIk%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a7204777a8132aeb-LAX",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 301712,
+    "user_id": 8749248,
+    "title": "Clarus agnitio carcer vae strenuus cum.",
+    "body": "Caelestis compono alter ullus alias cornu cilicium sumptus. Votum atrocitas laborum. Autus anser odit tres abbas sequi."
+  }
+}

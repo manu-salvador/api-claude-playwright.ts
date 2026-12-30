@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301718,
+    "name": "Cruz Brakus",
+    "email": "comment.1798625695981gt8d8j@automation.example",
+    "body": "Sed pauper uredo spectaculum asporto. Vero acervus pauper acsi sto. Sub possimus audentia."
+  }
+}

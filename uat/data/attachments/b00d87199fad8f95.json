@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301713,
+    "name": "Melba Daniel",
+    "email": "comment.1798625687562i1qqd3@automation.example",
+    "body": "Audio peior corrigo despecto caste. Tricesimus magni asporto voro confugo cultura modi. At spiritus celer vicissitudo thesis animus coerceo stipes thymum subito."
+  }
+}

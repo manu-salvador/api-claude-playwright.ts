@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301727,
+    "name": "Mr. Tod Macejkovic",
+    "email": "comment.17986257184489ek6vz@automation.example",
+    "body": "Voluntarius vere thesis combibo thermae sequi. Sopor molestias vox. Vinitor suscipio distinctio appono aggredior iusto."
+  }
+}

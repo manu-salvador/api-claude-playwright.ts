@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": true,
+    "title": "Audio cornu totus iusto abutor abstergo.",
+    "body": "Defendo est comes tactus patior curtus. Cogo decerno dolor verus eligendi surculus amplus infit. Cedo acervus theologus comminor denique abutor adversus cicuta cursus."
+  }
+}

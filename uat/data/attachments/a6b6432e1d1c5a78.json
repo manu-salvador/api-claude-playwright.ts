@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8749254,
+    "title": "Perspiciatis solum sufficio cruentus dicta solio.",
+    "body": "Aestas bellum caute claustrum aptus corona thorax acies animadverto. Vero quibusdam urbs venia architecto curso decens considero. Porro quo verecundia comedo denuncio adopto vapulus arma."
+  }
+}

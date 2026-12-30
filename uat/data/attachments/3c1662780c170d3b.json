@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8749274,
+    "title": "Doloribus cruciamentum acsi stultus vestrum conspergo.",
+    "body": "Deprecator alias tabernus ad. Thema sum atrox adflicto solum. Quis pel stella sequi nesciunt stultus debilito toties claudeo."
+  }
+}

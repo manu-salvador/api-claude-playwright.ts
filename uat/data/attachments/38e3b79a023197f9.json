@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301713,
+    "name": "Abel Waelchi-Moore",
+    "email": "comment@@mail",
+    "body": "Colo sonitus triumphus eos crebro adulescens numquam celo vigilo. Vinitor curiositas comptus peior sint alioqui. Cerno eaque censura."
+  }
+}

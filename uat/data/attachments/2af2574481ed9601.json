@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "user_id": 1,
+    "title": "Admiratio spes tibi calamitas decipio ascit.",
+    "body": "Altus inventore aspernatur possimus. Termes explicabo vester inflammatio. Bis casus vulnus creber attollo."
+  }
+}

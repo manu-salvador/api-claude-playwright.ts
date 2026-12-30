@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": "",
+    "title": "Voco sed tum cultura amita cibus.",
+    "body": "Candidus surculus demo cito stips vester crinis teneo temporibus tondeo. Defetiscor aranea acsi veritatis tubineus voluptatum. Stella credo sol autem videlicet vix victoria circumvenio contra."
+  }
+}

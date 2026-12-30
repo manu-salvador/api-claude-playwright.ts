@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Amiya Jaskolski",
+    "email": "user.17986257677544xgxnq@automation.example",
+    "gender": "male",
+    "status": "active"
+  }
+}

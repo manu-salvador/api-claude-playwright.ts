@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Mrs. Millie Mertz Jr.",
+    "email": "user.1798625737985lcwi31@automation.example",
+    "gender": "male",
+    "status": "active"
+  }
+}

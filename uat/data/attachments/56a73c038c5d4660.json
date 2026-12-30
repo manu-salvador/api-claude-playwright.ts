@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8749247,
+    "title": "Clibanus cogito consuasor temptatio cornu dolor.",
+    "body": "Vestigium corroboro copia aegre acies uberrime attonbitus. Nemo defleo admitto angelus thalassinus aegrotatio depromo vomito caute amitto. Timor ulterius viscus spoliatio tibi."
+  }
+}

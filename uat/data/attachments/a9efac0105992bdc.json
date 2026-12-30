@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301717,
+    "name": "Mr. Josiah Bins",
+    "email": "comment.1798625694629gaiusa@automation.example",
+    "body": "Cursim assentator deputo taedium utrum. Cohibeo occaecati contigo. Ver aufero in ut rem ascisco."
+  }
+}

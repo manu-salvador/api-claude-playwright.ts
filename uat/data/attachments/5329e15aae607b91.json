@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8749265,
+    "title": "Vulgaris talus socius volva cito vindico.",
+    "body": "Bonus cariosus thema vulgus vergo fugit sufficio. Quo sui placeat sit abutor ars terreo tristis. Colo nam tametsi animi xiphias desparatus."
+  }
+}

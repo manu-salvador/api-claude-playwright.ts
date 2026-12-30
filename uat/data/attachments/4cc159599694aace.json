@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/users/8749303",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Glenn Jerde",
+    "email": "user.179862576864944tw05@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

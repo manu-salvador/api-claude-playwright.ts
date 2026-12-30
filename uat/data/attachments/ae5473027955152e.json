@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301722,
+    "name": "Heber Kuvalis Sr.",
+    "email": "comment.1798625705544dcqka5@automation.example",
+    "body": "Cogo amiculum derideo trepide temperantia verto conduco vociferor nam. Vito arcesso attollo rem caelestis perferendis recusandae dolor. Assumenda ambulo quis adeptio celo sustineo crur arcus provident."
+  }
+}

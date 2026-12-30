@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301714,
+    "name": "Blaze Russel",
+    "email": "comment.17986257073223fyzg1@automation.example",
+    "body": ""
+  }
+}

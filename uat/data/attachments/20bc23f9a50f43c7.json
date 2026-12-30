@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8749255,
+    "title": "Ab ait terebro praesentium pauci urbs.",
+    "body": "Caries statim occaecati. Iste quaerat dolorem contigo celer. Thalassinus ver odit cognomen varietas triduana."
+  }
+}

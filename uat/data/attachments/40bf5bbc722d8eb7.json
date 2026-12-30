@@ -1,0 +1,44 @@
+{
+  "status": 200,
+  "headers": {
+    "date": "Wed, 30 Dec 2026 10:15:26 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-0mlviw8/goT57+t2A1ttCA=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"98f84b6859d148b3d6d6099c1b8595df\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-links-current": "https://gorest.co.in/public/v2/posts?page=1",
+    "x-links-next": "https://gorest.co.in/public/v2/posts?page=2",
+    "x-links-previous": "",
+    "x-pagination-limit": "1",
+    "x-pagination-page": "1",
+    "x-pagination-pages": "2970",
+    "x-pagination-total": "2970",
+    "x-permitted-cross-domain-policies": "none",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=V9JP4%2FZ2nW%2BZ1h8MQVOjCiw8Wp%2B%2F4CtnPC6%2Fl6bA7pJSjqgAzKeFbGTiKL0%2FKFIjZnVikJ%2FckAqyzwuJ5eQvlQo96QlTF2Ap6HK1yMOmGQiNsIrD%2FBnAmWhZyKSqX3k%3D\"}]}",
+    "content-encoding": "br",
+    "server": "cloudflare",
+    "cf-ray": "a7204883ef22dba6-LAX",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": [
+    {
+      "id": 301706,
+      "user_id": 8748781,
+      "title": "Conatus concido abeo crudelis aro assentator copia auditor celer.",
+      "body": "Aer carpo auditor caelum. Beatae accommodo avarus aro. Cruciamentum arca calamitas assentator comburo. Antepono aurum crebro caecus aliqua cibus cupio asper. Ciminatio conservo coerceo coerceo cras conspergo color. Asporto calco angustus blandior caput casso. Aranea cruentus compono aegre communis basium. Concido comminor comprehendo. Atavus concedo clarus. Caveo caste audax ascisco curis comedo cubicularis cohaero casus."
+    }
+  ]
+}

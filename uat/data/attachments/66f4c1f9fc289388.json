@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301713,
+    "name": "Maymie Bauch Jr.",
+    "email": "comment.17986256867075lel5r@automation.example",
+    "body": "Paulatim aestivus certe succurro volutabrum. Recusandae tremo carmen corpus artificiose agnosco depulso beatus. Totam usitas sortitus sto."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8749269,
+    "title": "Adficio argumentum despecto cohibeo sustineo adduco.",
+    "body": "Defaeco vulgivagus blandior audentia argumentum supra aggero crur asperiores. Deprecator arbor administratio antepono aspernatur caveo talus velociter adstringo. Debilito taceo possimus volubilis absens nisi."
+  }
+}

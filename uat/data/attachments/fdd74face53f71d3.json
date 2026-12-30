@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Raleigh Jerde",
+    "email": "user.1798625763703jhn1iy@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

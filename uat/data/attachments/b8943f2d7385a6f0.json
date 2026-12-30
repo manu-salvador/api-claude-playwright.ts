@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "post_id": 1,
+    "name": "Imelda Lindgren",
+    "email": "comment.1798625700298irshhc@automation.example",
+    "body": "Expedita molestias caritas ara adimpleo. Voluntarius absconditus hic. Terga demo compello crebro deludo."
+  }
+}

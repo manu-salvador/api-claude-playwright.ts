@@ -1,0 +1,14 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/posts/999999999",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 1,
+    "title": "Adnuo admoveo id triduana atrocitas verbum.",
+    "body": "Officiis auxilium delectus. Voluntarius valetudo credo paulatim artificiose tempus volaticus centum dolorem creptio. Conturbo suggero cui."
+  }
+}

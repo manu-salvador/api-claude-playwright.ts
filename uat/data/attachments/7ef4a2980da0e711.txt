@@ -1,0 +1,1 @@
+curl -X POST "https://gorest.co.in/public/v2/posts" -H "Accept: application/json" -H "Content-Type: application/json" -H "Authorization: ***" --data "{\"user_id\":8749275,\"title\":\"Modi sono cuppedia carmen suffragium crinis.\",\"body\":\"Aureus absque aufero vado conservo mollitia dedico sophismata credo ullus. Substantia aegrus velut. Xiphias sophismata derideo.\"}"

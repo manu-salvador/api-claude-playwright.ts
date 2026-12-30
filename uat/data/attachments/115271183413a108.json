@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8749261,
+    "title": "Automation zqx1798625713664 title",
+    "body": "Theca cribro curiositas vis studio. Quis ex culpo vis. Saepe amplus degenero desparatus concedo."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Loyce Little",
+    "email": "user.179862571784903u8ug@automation.example",
+    "gender": "male",
+    "status": "inactive"
+  }
+}

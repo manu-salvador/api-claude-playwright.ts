@@ -1,0 +1,14 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/users/8748774",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "name": "Johnnie Bechtelar",
+    "email": "user.1798625772154nn5ioo@automation.example",
+    "gender": "male",
+    "status": "inactive"
+  }
+}

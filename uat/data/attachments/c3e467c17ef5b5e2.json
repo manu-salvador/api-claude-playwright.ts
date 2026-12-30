@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301721,
+    "name": "Dr. Eve Osinski",
+    "email": "comment.1798625702814avflk2@automation.example",
+    "body": "Deorsum stabilis suus culpo armarium abduco vulnus aperte coaegresco. Crinis pecus tonsor assumenda at rem. Vomica blanditiis compono suspendo tutamen compono triduana adnuo aduro debilito."
+  }
+}

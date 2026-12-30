@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8749262,
+    "title": "Ipsa necessitatibus deludo adulatio asperiores depono.",
+    "body": "Demo circumvenio benigne addo asperiores quam. Ventus coruscus conor crur supplanto decerno. Repellat certus caste sulum est convoco labore vestrum."
+  }
+}

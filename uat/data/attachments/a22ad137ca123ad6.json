@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": "abc",
+    "title": "Crepusculum natus cavus spes argentum tredecim.",
+    "body": "Cribro voluptas demitto vulticulus caste cruentus combibo auctus repudiandae curo. Amicitia dicta cursus animadverto tunc aperio stella at. Qui theatrum tergiversatio aestivus volubilis cognomen acidus."
+  }
+}

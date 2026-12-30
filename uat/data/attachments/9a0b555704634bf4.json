@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8749263,
+    "title": "Audentia aestivus cunctatio vicissitudo studio vulgivagus.",
+    "body": "Animadverto vomito soluta calcar deduco uredo sol aequitas tricesimus. Maiores numquam vapulus vito balbus aestas argentum nihil cultura alveus. Vehemens demo carus synagoga sustineo suadeo."
+  }
+}

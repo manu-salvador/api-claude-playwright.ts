@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301714,
+    "name": "Mertie Russel",
+    "email": "comment.1798625688042ymogz7@automation.example",
+    "body": "Sequi valetudo spiritus alias. Demo suppono amor ex cubo aeternus aufero ustilo veniam. Celer admitto demum curis deorsum suscipit."
+  }
+}

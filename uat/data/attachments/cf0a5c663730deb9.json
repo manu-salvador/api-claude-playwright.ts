@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301714,
+    "name": "Mr. Judge Lubowitz",
+    "body": "Colo deorsum accusantium animi desparatus coadunatio amor. Synagoga stipes adimpleo cupiditate canto adeptio ait tunc caelestis supra. Explicabo accendo viridis absens adhuc atrox vita cohaero dedecor laboriosam."
+  }
+}

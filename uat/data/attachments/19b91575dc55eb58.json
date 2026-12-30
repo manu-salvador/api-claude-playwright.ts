@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": false,
+    "name": "Miss Lorene Kuphal III",
+    "email": "comment.17986257089407wozm9@automation.example",
+    "body": "Appositus celer amo tabesco quaerat rem tenus. Spiculum verecundia spes crebro soleo. Quidem quisquam ventosus."
+  }
+}

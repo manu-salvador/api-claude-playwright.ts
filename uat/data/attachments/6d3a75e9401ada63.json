@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301716,
+    "name": "Patti Wiegand",
+    "email": "comment.1798625692816rze9m3@automation.example",
+    "body": "Tabula tui quis acsi maiores vere. Blanditiis caelestis denego cuius eligendi spes. Cui cuppedia uterque desino decretum."
+  }
+}

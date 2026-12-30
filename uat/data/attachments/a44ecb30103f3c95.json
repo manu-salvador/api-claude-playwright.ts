@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/users/8749296",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Jefferey Barrows",
+    "email": "user.1798625764081utlk50@automation.example",
+    "gender": "male",
+    "status": "inactive"
+  }
+}

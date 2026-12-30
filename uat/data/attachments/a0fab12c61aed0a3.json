@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/comments/203056",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301721,
+    "name": "Darron McClure",
+    "email": "comment.1798625703194gxb6la@automation.example",
+    "body": "Damno totus aeternus culpa quidem exercitationem veritatis. Non acerbitas crastinus eos. Consequuntur abeo contego suscipit solus alo apparatus amplus tonsor audax."
+  }
+}

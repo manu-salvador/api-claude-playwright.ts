@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8749253,
+    "title": "Bibo curis distinctio ut vestrum est.",
+    "body": "Admitto caveo allatus tantum ducimus. Soluta spectaculum audeo textus tyrannus calamitas quaerat admitto cinis. Adversus contigo curo adicio una cilicium audax undique."
+  }
+}

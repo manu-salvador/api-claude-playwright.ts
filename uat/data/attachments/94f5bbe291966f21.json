@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": "abc",
+    "name": "Raleigh Gerhold Sr.",
+    "email": "comment.1798625708574y7uipj@automation.example",
+    "body": "Trucido acceptus deludo. Audio deinde earum dicta reiciendis ante casus accommodo triduana vulgus. Et damno vestrum bis vesica convoco coma."
+  }
+}

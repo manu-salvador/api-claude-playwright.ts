@@ -1,0 +1,38 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Wed, 30 Dec 2026 10:15:24 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "275",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-p125O3vafPMqeZounW2TGQ=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"7ca2ad86d138da9df901d639df88c2b9\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/posts/301733",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "266",
+    "x-ratelimit-reset": "7",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=0gusyMHa1SH86vtd5UdAVFNM5kxCF8hRAHFn8EOKwya5oJaiP5nw63i%2FBg1qQKb%2FypDrVay6WxwGLH3tm075hQrI6QWdgyA7SGf6F35%2BdXRiHk0xWNykSR0PJjJoYzw%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a720487618e8e3ae-LAX",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 301733,
+    "user_id": 8749271,
+    "title": "Velum deorsum occaecati corrigo vereor aequus.",
+    "body": "Calco sodalitas ulciscor crustulum optio ver cribro valeo. Virga denique statim alii quae tero cumque. Reiciendis astrum complectus perferendis ciminatio nulla pariatur adficio."
+  }
+}

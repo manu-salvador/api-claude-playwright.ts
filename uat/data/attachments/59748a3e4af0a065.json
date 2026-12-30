@@ -1,0 +1,38 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Wed, 30 Dec 2026 10:15:16 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "300",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-Zp12IKiEG0ALx2S9rwecwg=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"d3ef1c9886e2fd6be4731e20d95e49fc\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/posts/301726",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "287",
+    "x-ratelimit-reset": "2",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=JPUzfV2rOhH9XiduetPwUH5naVAAKQQk2iYy9765ySniCMD7xsh%2BH0vx8Yk%2BJagX%2BkGcMR2oh%2FMq%2F2TUQ5JaDKo5KRbWRIe%2FhPx8gvYsMGEbEupbj2THE%2BjPeDNZzYA%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a72048475c2fc523-LAX",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 301726,
+    "user_id": 8749263,
+    "title": "Audentia aestivus cunctatio vicissitudo studio vulgivagus.",
+    "body": "Animadverto vomito soluta calcar deduco uredo sol aequitas tricesimus. Maiores numquam vapulus vito balbus aestas argentum nihil cultura alveus. Vehemens demo carus synagoga sustineo suadeo."
+  }
+}

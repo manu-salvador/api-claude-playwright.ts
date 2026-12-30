@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8749251,
+    "title": "Depulso laboriosam spero paulatim ab voluptatem.",
+    "body": "Delectus cauda vobis ducimus defessus apostolus comitatus defendo terminatio. Thema corrupti adflicto recusandae alioqui. Trans coerceo iure deputo careo venio uredo."
+  }
+}

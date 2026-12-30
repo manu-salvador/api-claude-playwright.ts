@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Belinda D'Amore",
+    "email": "user.17986257424325h2mzm@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

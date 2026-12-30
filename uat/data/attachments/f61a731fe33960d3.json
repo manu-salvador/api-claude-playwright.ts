@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Emmitt Koepp",
+    "email": "user.1798625760774egb7gg@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

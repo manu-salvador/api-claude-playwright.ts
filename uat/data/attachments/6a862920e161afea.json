@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8749298,
+    "title": "Suus cado advoco ascit aveho vicissitudo.",
+    "body": "Demum asper tui comminor sono color. Balbus vinum adnuo benevolentia vilitas calco. Celo conatus nisi vinco earum dolore derelinquo."
+  }
+}

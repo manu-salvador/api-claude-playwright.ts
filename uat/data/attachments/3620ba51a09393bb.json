@@ -1,0 +1,13 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/posts/301706",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "user_id": 1,
+    "title": "Decerno laborum talis conitor usus caveo.",
+    "body": "Alii ab calculus fuga suus viduo trepide. Vix victoria somnus sed timidus recusandae convoco toties coepi caelestis. Repudiandae perspiciatis blanditiis."
+  }
+}

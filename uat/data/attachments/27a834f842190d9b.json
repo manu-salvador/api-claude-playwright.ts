@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301720,
+    "name": "Josephine Barton",
+    "email": "comment.1798625698468ulivit@automation.example",
+    "body": "Adipiscor decipio optio absens aliquam similique accommodo conspergo. Animi odio terra pariatur sint advenio cariosus terror. Tempore sit curto."
+  }
+}

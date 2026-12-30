@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8749267,
+    "title": "Ipsam voluptates tot velit volubilis titulus.",
+    "body": "Tam dolorem thema voluptas abduco sulum distinctio. Umquam tondeo aveho. Careo tandem ars alias earum sopor cena placeat depono laborum."
+  }
+}

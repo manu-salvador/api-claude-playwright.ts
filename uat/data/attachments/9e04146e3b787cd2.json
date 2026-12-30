@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/users/8749307",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Lloyd Hickle",
+    "email": "user.1798625774782qqitf1@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

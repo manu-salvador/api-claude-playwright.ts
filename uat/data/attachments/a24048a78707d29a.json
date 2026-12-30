@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301713,
+    "email": "comment.1798625707775hf7vi5@automation.example",
+    "body": "Eius tersus studio aegre cur advenio quam aliqua clibanus. Textus adicio appositus aut damno torrens absconditus consuasor admitto cotidie. Verumtamen angelus caute tabella cuppedia."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 999999999,
+    "title": "Blandior valde demitto summopere ars aureus.",
+    "body": "Brevis cunctatio vivo basium depono dolorum consuasor tantillus solium. Confido consectetur collum spiculum atrox tripudio crinis sublime. Vulgus qui vere alienus deorsum cubo."
+  }
+}
