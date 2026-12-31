@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8749842,
+    "title": "Incidunt caveo studio velit tantillus cruentus.",
+    "body": "Villa vergo caecus asperiores degusto. Soluta summisse crur sol ipsam molestiae defungo. Contra alo fugiat depulso adsidue summa suus similique carus."
+  }
+}

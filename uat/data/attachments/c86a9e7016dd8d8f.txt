@@ -1,0 +1,1 @@
+curl -X POST "https://gorest.co.in/public/v2/comments" -H "Accept: application/json" -H "Content-Type: application/json" -H "Authorization: ***" --data "{\"post_id\":\"abc\",\"name\":\"Kurt Haley\",\"email\":\"comment.1798711672816th9u1y@automation.example\",\"body\":\"Aliquid debeo damno. Stultus aestus talis. Averto tempore defluo.\"}"

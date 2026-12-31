@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301773,
+    "name": "Mr. Darnell Stark",
+    "email": "comment.1798711653424wfb9lh@automation.example",
+    "body": "Minima summa cotidie venia. Subiungo adversus ventosus coepi. Virtus sed torrens ex ars crastinus ubi voluptatum."
+  }
+}

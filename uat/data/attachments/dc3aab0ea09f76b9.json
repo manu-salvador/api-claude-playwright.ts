@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": "",
+    "name": "Dr. Tatyana Wuckert",
+    "email": "comment.1798711670756m9285d@automation.example",
+    "body": "Vestigium apud trepide corpus cattus dolores. Acsi deficio torqueo. Delinquo crur canis asper."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/todos",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8749852,
+    "title": "Voluptatem beneficium conspergo tristis cervus derideo.",
+    "due_on": "2027-01-10",
+    "status": "completed"
+  }
+}

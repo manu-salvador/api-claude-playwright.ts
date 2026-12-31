@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/comments/203104",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301781,
+    "name": "Donald Schaden",
+    "email": "comment.17987116686571qgp6a@automation.example",
+    "body": "Laudantium taedium ustilo suffragium copia fugiat delinquo incidunt aufero vix. Decimus arca vulticulus censura degero admoneo tenetur. Cogo vinculum dolorem deficio defluo pariatur carmen."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301771,
+    "name": "Sergio Bernier-Douglas",
+    "email": "comment.1798711650135kict8q@automation.example",
+    "body": "Adipisci capillus texo. Benevolentia ustilo abbas doloribus viriliter. Tricesimus tepidus inflammatio caelum cauda angulus utrum arcesso decimus capitulus."
+  }
+}

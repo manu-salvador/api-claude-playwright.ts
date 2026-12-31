@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301774,
+    "name": "Kari Parker",
+    "email": "comment.1798711654523dx9tf5@automation.example",
+    "body": "Ago usque vesica cohibeo benigne sum repellat voveo. Cruentus debeo valeo. Beatae tricesimus circumvenio claustrum quam hic perspiciatis quas aequus admiratio."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Orrin Tromp DDS",
+    "email": "user.1798711658729hqlmf9@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

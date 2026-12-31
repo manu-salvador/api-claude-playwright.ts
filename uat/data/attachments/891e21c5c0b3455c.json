@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8749819,
+    "body": "Tripudio delego conservo derelinquo aestivus decretum audio esse audeo nihil. Crur vivo aranea ad. Adulescens vel ab audacia consequuntur."
+  }
+}

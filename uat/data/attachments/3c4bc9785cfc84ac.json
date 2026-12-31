@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8749837,
+    "title": "Stultus repudiandae celebrer desparatus praesentium vestrum.",
+    "body": "Tubineus debilito claro similique apud viduo aliquam virgo. Aestas censura barba sit adulescens. Ars conturbo calamitas abscido thema defero praesentium solum."
+  }
+}

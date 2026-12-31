@@ -1,0 +1,14 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/users/8749586",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "name": "Leon Mueller",
+    "email": "user.1798711730432ll8otw@automation.example",
+    "gender": "male",
+    "status": "active"
+  }
+}

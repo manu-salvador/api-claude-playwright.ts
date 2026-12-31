@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Miss Dorothy Bode",
+    "email": "user.1798711726476nd79ix@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

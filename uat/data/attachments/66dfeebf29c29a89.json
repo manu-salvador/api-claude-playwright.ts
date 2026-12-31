@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/users/8749868",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Joy Stoltenberg V",
+    "email": "user.1798711727527x4y09l@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

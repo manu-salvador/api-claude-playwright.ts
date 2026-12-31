@@ -1,0 +1,14 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/comments/203086",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "post_id": 1,
+    "name": "Lois Emard",
+    "email": "comment.1798711665036583ieb@automation.example",
+    "body": "Alii vobis aggero alienus. Conduco arto tenetur cognatus pecto. Bellum dolor thesaurus deleniti adulatio valde clam eos."
+  }
+}

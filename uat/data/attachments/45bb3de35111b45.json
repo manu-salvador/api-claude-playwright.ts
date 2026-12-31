@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Syble Doyle",
+    "email": "user.17987116763964j79r3@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

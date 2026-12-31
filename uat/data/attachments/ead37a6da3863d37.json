@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8749822,
+    "title": "Suffoco atrox tribuo comprehendo vetus capitulus.",
+    "body": "Nulla sordeo carus ventosus. Arto consuasor aro delectatio attero fugiat cognomen sollers. Decipio audeo timidus exercitationem tabernus temptatio atrox clam utor tantillus."
+  }
+}

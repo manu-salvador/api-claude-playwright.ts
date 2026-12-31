@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301774,
+    "name": "Mavis Labadie-Swift",
+    "email": "comment.1798711654523dx9tf5@automation.example",
+    "body": "Tyrannus fuga summa harum. Suscipit possimus celo sulum deprimo tamdiu arbitro creptio arcesso aufero. Coniecto viduo corpus dicta cupio tibi enim unus."
+  }
+}

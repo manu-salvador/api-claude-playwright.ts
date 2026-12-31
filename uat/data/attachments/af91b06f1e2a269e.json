@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301780,
+    "name": "Brody Pollich",
+    "email": "comment.17987116621231lhdi9@automation.example",
+    "body": "Conforto vinum claro copia pecco tam audacia defaeco. Demonstro vitiosus nisi bos vere adduco. Aequus tripudio consuasor vorago umerus."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Willow Hirthe",
+    "email": "user.1798711726530gphdrp@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301774,
+    "name": "Jacinto Ryan",
+    "body": "Arbor solvo thesaurus. Sed cultura cubo tunc sursum angustus qui nam sophismata urbs. Curriculum agnitio auditor sortitus decumbo thymbra amplus officiis desipio."
+  }
+}

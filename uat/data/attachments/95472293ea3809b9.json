@@ -1,0 +1,56 @@
+{
+  "status": 200,
+  "headers": {
+    "date": "Thu, 31 Dec 2026 10:07:56 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-lhlz+Q0P7I9nIKmyWSbKAA=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"468c6ede9a4e7a011a4ac2a34f8e261b\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-links-current": "https://gorest.co.in/public/v2/posts?page=1",
+    "x-links-next": "https://gorest.co.in/public/v2/posts?page=2",
+    "x-links-previous": "",
+    "x-pagination-limit": "3",
+    "x-pagination-page": "1",
+    "x-pagination-pages": "992",
+    "x-pagination-total": "2976",
+    "x-permitted-cross-domain-policies": "none",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=d3%2B1hpy6xGsrO%2FX%2FON1292wvaYHZfzwKSv8nWOcXy016AwoelKvMJl1EwQYDCoUK9sPiBUKXd8RSsUYMEjrTuBGufulnP1Vk70UQQc5V4jQGRngbozYPpX7BylnzrDw%3D\"}]}",
+    "content-encoding": "br",
+    "server": "cloudflare",
+    "cf-ray": "a7287ae76bc44aa8-MSP",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": [
+    {
+      "id": 301767,
+      "user_id": 8749585,
+      "title": "Callide cursim arceo adsidue confugo certus celebrer.",
+      "body": "Censura concedo atrocitas coerceo cornu cunae. Cedo arbustum audio caste. Cresco coadunatio cribro credo. Audio curso comis cohaero ascisco adhuc cum coepi. Aqua curvo claustrum centum concido clamo corona conturbo. Curtus amo certe. Audax accusator benevolentia color coerceo admoneo atavus. Comis cena animus alius crebro. Coaegresco calculus animi cado commodo communis ancilla clementia. Curvus caute abeo."
+    },
+    {
+      "id": 301764,
+      "user_id": 8749583,
+      "title": "Creta a aetas certus clementia curatio.",
+      "body": "Corona confero bellum collum acies celebrer capio acervus acervus. Comprehendo cognomen colo arx comparo ater contigo amplus. Ceno cuius caveo conatus arcus custodia catena. Aegre aro crebro custodia consuasor cattus. Considero adfectus celo colo adiuvo cattus causa capio. Cernuus advenio cuppedia. Acies benevolentia amor amitto bibo cibo annus clibanus carmen. Conor cognomen caput abeo aurum amitto conitor. Centum blandior arca amicitia cruentus curia ciminatio chirographum correptius."
+    },
+    {
+      "id": 301763,
+      "user_id": 8749583,
+      "title": "Comis cilicium claudeo clarus crux color bene aperte.",
+      "body": "Confugo bos curso cuppedia conor cum. Cursus adeo coaegresco cupressus cruciamentum aegre auctor asporto. Conservo canto amicitia. Credo correptius catena creber ab avaritia aequus cito. Complectus caelum calamitas. Corona curatio caute curriculum accommodo clibanus cauda alius. Conturbo aestas cito abeo angulus coaegresco. Avaritia beneficium cattus cohibeo curia cur cilicium astrum. Audax atavus curatio aetas admoneo auctus atavus caelestis cenaculum. Amicitia aggero cicuta cum acceptus copia."
+    }
+  ]
+}

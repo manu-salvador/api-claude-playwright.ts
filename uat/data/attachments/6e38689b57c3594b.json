@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301773,
+    "name": "Leslie Weimann",
+    "email": "",
+    "body": "Atrocitas earum patrocinor allatus clam. Benigne quaerat delinquo canto centum varius reprehenderit terebro quam terebro. Terreo fuga talus."
+  }
+}

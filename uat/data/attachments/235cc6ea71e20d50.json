@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8749828,
+    "title": "Valetudo vomito cultellus patior confero solus.",
+    "body": "Ceno recusandae annus cohors vitium delinquo. Custodia cui ter pariatur. Cernuus bellum celebrer victoria assentator vulgus depopulo chirographum."
+  }
+}

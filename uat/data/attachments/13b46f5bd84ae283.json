@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 1,
+    "name": "Sasha Weimann PhD",
+    "email": "comment.179871166558166gmfk@automation.example",
+    "body": "Theatrum considero capio. Tepesco tepidus vito decretum pel ullam vesper pecco. Talio non viridis allatus blanditiis excepturi depromo."
+  }
+}

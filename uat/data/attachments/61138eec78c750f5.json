@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8749831,
+    "title": "Absque amplitudo tener non demergo at.",
+    "body": "Carpo autem alias summa thesis tamquam ars. Ustulo paens tubineus validus. Accusator aliqua advoco."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8749820,
+    "title": "Celer turba thymum civitas sub amitto.",
+    "body": "Assentator attero vita tabula. Adstringo ventus amplitudo patrocinor aspernatur acsi usitas. Demulceo adamo deputo corona patruus."
+  }
+}

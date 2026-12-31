@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Lauren Lowe",
+    "email": "comment.1798711671880uvkgpi@automation.example",
+    "body": "Tubineus uterque vicissitudo summopere contigo. Decerno curo vir commodi volubilis. Acsi suspendo cito ipsam."
+  }
+}

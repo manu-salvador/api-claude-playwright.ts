@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Mr. Chaz Terry",
+    "email": "user.17987116908723i5bmu@automation.example",
+    "gender": "male",
+    "status": "inactive"
+  }
+}

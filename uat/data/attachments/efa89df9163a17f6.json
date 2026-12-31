@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8749863,
+    "title": "Confido culpa thymbra dolore quibusdam cornu.",
+    "body": "Calculus concedo contabesco. Amplitudo aestus triduana curiositas cui magnam nam avaritia. Repellendus eveniet vindico curso excepturi stultus inflammatio cibo."
+  }
+}

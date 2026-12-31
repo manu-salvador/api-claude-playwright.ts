@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "user_id": 1,
+    "title": "Sono cribro autem consectetur ullus claro.",
+    "body": "Apud patrocinor abscido umquam ante acceptus. Adhaero sortitus pecto tonsor tutamen statim. Strues trucido aiunt patruus stella arca recusandae quaerat vita."
+  }
+}

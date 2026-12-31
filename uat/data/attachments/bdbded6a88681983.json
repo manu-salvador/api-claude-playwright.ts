@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Sheri Schroeder",
+    "email": "USER.1798711725810YYGU7P@AUTOMATION.EXAMPLE",
+    "gender": "male",
+    "status": "active"
+  }
+}

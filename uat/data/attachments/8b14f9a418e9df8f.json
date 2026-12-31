@@ -1,0 +1,9 @@
+{
+  "method": "GET",
+  "url": "https://gorest.co.in/public/v2/users/8749586",
+  "headers": {
+    "Accept": "application/json",
+    "If-None-Match": "W/\"d9da98f48f7c15d853e5e2121537ce1a\""
+  },
+  "body": null
+}

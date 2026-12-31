@@ -1,0 +1,108 @@
+{
+  "status": 200,
+  "headers": {
+    "date": "Thu, 31 Dec 2026 10:07:54 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-ZKJRQe8zXyZ0psZJY/HASA=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"441b648f778c7769934045eb1077a7d1\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-links-current": "https://gorest.co.in/public/v2/comments?page=1",
+    "x-links-next": "https://gorest.co.in/public/v2/comments?page=2",
+    "x-links-previous": "",
+    "x-pagination-limit": "10",
+    "x-pagination-page": "1",
+    "x-pagination-pages": "294",
+    "x-pagination-total": "2940",
+    "x-permitted-cross-domain-policies": "none",
+    "x-xss-protection": "0",
+    "cf-cache-status": "DYNAMIC",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=ab2aa4tmUORXguvbCixUtspOHhq55OGdq0MSi47B46SvJeMeWACwREmSAvyKdpZghHUQzwUVJf04TBgO2L7zddlOnizYdI7H9DWUhUWjUkOve3xkpt%2FlGmS13nKC6Jw%3D\"}]}",
+    "content-encoding": "br",
+    "server": "cloudflare",
+    "cf-ray": "a7287adc9981fb43-MSP",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": [
+    {
+      "id": 203086,
+      "post_id": 301767,
+      "name": "Rohan Banerjee",
+      "email": "rohan_banerjee_8048@mehta.example",
+      "body": "Curvo aetas acervus."
+    },
+    {
+      "id": 203081,
+      "post_id": 301764,
+      "name": "Ayaan Naidu",
+      "email": "ayaan_naidu_16078@menon.example",
+      "body": "Alter amitto carus annus. Adeo absum conduco. Autus barba commodo."
+    },
+    {
+      "id": 203080,
+      "post_id": 301763,
+      "name": "Shanti Pillai",
+      "email": "shanti_pillai_33989@agarwal.example",
+      "body": "Confugo adipiscor arbor ancilla. Adiuvo beatae catena. Alter atrox cimentarius."
+    },
+    {
+      "id": 203079,
+      "post_id": 301763,
+      "name": "Anjali Patel",
+      "email": "anjali_patel_28548@iyer.example",
+      "body": "Argumentum creator audio averto. Ara culpo baiulus. Caritas careo colo capillus contego auditor apostolus caste."
+    },
+    {
+      "id": 203078,
+      "post_id": 301761,
+      "name": "Suresh Menon",
+      "email": "suresh_menon_80591@reddy.example",
+      "body": "Appello chirographum conservo conturbo colloco arcesso. Amplus audax contego. Convoco arcesso curis clibanus bellum coruscus claustrum benigne condico. Ab antiquus corpus adeo arbustum amo cernuus audio beatae."
+    },
+    {
+      "id": 203077,
+      "post_id": 301760,
+      "name": "Arjun Singh",
+      "email": "arjun_singh_9817@kulkarni.example",
+      "body": "Communis caste aetas curtus calco coepi colloco coruscus. Aptus celebrer cresco cerno contigo caput."
+    },
+    {
+      "id": 203076,
+      "post_id": 301760,
+      "name": "Atharv Desai",
+      "email": "atharv_desai_9971@banerjee.example",
+      "body": "Carus comes caecus conor aveho arguo corrumpo arbitro ancilla. Artificiose condico comitatus adfectus commodo. Ascisco curia aut certus corrigo celer creo contigo."
+    },
+    {
+      "id": 203075,
+      "post_id": 301759,
+      "name": "Suresh Das",
+      "email": "suresh_das_47933@nair.example",
+      "body": "Civitas cunctatio autem caries coniuratio. Crebro crinis crebro currus clamo calculus basium. Aestivus cinis arcesso amplitudo cotidie contra custodia adhuc calculus."
+    },
+    {
+      "id": 203074,
+      "post_id": 301757,
+      "name": "Krishna Patel",
+      "email": "krishna_patel_95215@verma.example",
+      "body": "Cuius cum arceo contego adaugeo."
+    },
+    {
+      "id": 203073,
+      "post_id": 301757,
+      "name": "Radha Verma",
+      "email": "radha_verma_15916@desai.example",
+      "body": "Contabesco coadunatio currus. Cohors curis attollo aranea asper."
+    }
+  ]
+}

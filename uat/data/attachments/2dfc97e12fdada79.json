@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Zqx1798711720072 Automation",
+    "email": "user.17987117200729v2c0k@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

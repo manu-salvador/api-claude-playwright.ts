@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Crystel Morar-D'Amore",
+    "email": "user.1798711737142v1gft4@automation.example",
+    "status": "active"
+  }
+}

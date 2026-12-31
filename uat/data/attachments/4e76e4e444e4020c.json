@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8749841,
+    "title": "Cognomen socius conitor crastinus votum corrupti.",
+    "body": "Supellex coadunatio spiritus bis versus alo utor ubi voco audax. Sed peior delicate bos patria coepi iusto. Somnus tergeo subnecto voluptatem benevolentia saepe."
+  }
+}

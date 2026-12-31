@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301775,
+    "name": "Minerva Von",
+    "email": "comment.1798711656841lru4bx@automation.example",
+    "body": "Copia sollers defendo desipio harum. Cibus cursus collum volva tener ulciscor cornu velit voveo. Amplitudo calco angustus."
+  }
+}

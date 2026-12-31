@@ -1,0 +1,178 @@
+{
+  "status": 200,
+  "headers": {
+    "date": "Thu, 31 Dec 2026 10:08:18 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "transfer-encoding": "chunked",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-F5TibRJwchJ7N90+c5hmZg=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"a2aa3e42e3d865773321b722c442f121\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-links-current": "https://gorest.co.in/public/v2/todos?page=1",
+    "x-links-next": "https://gorest.co.in/public/v2/todos?page=2",
+    "x-links-previous": "",
+    "x-pagination-limit": "20",
+    "x-pagination-page": "1",
+    "x-pagination-pages": "39",
+    "x-pagination-total": "762",
+    "x-permitted-cross-domain-policies": "none",
+    "x-xss-protection": "0",
+    "cf-cache-status": "DYNAMIC",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=LfTX01dgQLZE%2Fz0mKvWi%2FBz6LtfU9aIhS%2BxyEScBJe5d5dwHHAjc69L9ryj6fokcPhk5lWYEBLY%2Ft8%2B2PSR62gqH9HMaXJV0wqdsndPvAwxM7X47f2aR2JZdQyH8o9k%3D\"}]}",
+    "content-encoding": "br",
+    "server": "cloudflare",
+    "cf-ray": "a7287b71cf2cfc89-MSP",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": [
+    {
+      "id": 113808,
+      "user_id": 8749583,
+      "title": "Cras clam amicitia brevis cui.",
+      "due_on": "2027-01-08T00:00:00.000+05:30",
+      "status": "pending"
+    },
+    {
+      "id": 113807,
+      "user_id": 8749582,
+      "title": "Crepusculum asper curis animadverto amissio comitatus angelus accommodo aveho.",
+      "due_on": "2027-01-25T00:00:00.000+05:30",
+      "status": "pending"
+    },
+    {
+      "id": 113806,
+      "user_id": 8749578,
+      "title": "Cattus celo charisma censura corona atrox avarus cognatus curia.",
+      "due_on": "2027-01-21T00:00:00.000+05:30",
+      "status": "pending"
+    },
+    {
+      "id": 113805,
+      "user_id": 8749576,
+      "title": "Curatio causa curriculum aqua comis cinis.",
+      "due_on": "2027-01-07T00:00:00.000+05:30",
+      "status": "pending"
+    },
+    {
+      "id": 113802,
+      "user_id": 8749570,
+      "title": "Canis cetera apud corrigo cernuus.",
+      "due_on": "2027-01-07T00:00:00.000+05:30",
+      "status": "pending"
+    },
+    {
+      "id": 113801,
+      "user_id": 8749569,
+      "title": "Conor cognomen colo amita amitto cur campana cursim.",
+      "due_on": "2027-01-11T00:00:00.000+05:30",
+      "status": "pending"
+    },
+    {
+      "id": 113774,
+      "user_id": 8748769,
+      "title": "Certus convoco a collum aro autem.",
+      "due_on": "2026-12-31T00:00:00.000+05:30",
+      "status": "pending"
+    },
+    {
+      "id": 113748,
+      "user_id": 8748031,
+      "title": "Conqueror canis crepusculum capio auctor astrum colo.",
+      "due_on": "2027-01-15T00:00:00.000+05:30",
+      "status": "pending"
+    },
+    {
+      "id": 113747,
+      "user_id": 8748030,
+      "title": "Corrigo comitatus cunctatio aegre abbas cognatus celer audeo contigo.",
+      "due_on": "2027-01-16T00:00:00.000+05:30",
+      "status": "pending"
+    },
+    {
+      "id": 113746,
+      "user_id": 8748029,
+      "title": "Acceptus cedo cognomen cunabula commemoro.",
+      "due_on": "2026-12-29T00:00:00.000+05:30",
+      "status": "pending"
+    },
+    {
+      "id": 113745,
+      "user_id": 8748026,
+      "title": "Cado credo bibo comprehendo bene circumvenio.",
+      "due_on": "2026-12-31T00:00:00.000+05:30",
+      "status": "pending"
+    },
+    {
+      "id": 113744,
+      "user_id": 8748023,
+      "title": "Auctor argumentum cado aurum cruentus calco caveo aestas bos.",
+      "due_on": "2027-01-11T00:00:00.000+05:30",
+      "status": "pending"
+    },
+    {
+      "id": 113469,
+      "user_id": 8738070,
+      "title": "Certe admoneo cohaero aestus conitor cetera beneficium capitulus.",
+      "due_on": "2027-01-12T00:00:00.000+05:30",
+      "status": "pending"
+    },
+    {
+      "id": 113437,
+      "user_id": 8735027,
+      "title": "Conservo causa crur credo ater audacia.",
+      "due_on": "2027-01-03T00:00:00.000+05:30",
+      "status": "pending"
+    },
+    {
+      "id": 113055,
+      "user_id": 8717566,
+      "title": "Clementia censura copiose caste cariosus.",
+      "due_on": "2026-12-03T00:00:00.000+05:30",
+      "status": "pending"
+    },
+    {
+      "id": 113053,
+      "user_id": 8717563,
+      "title": "Cenaculum aureus concedo crur cattus ascisco cultura bonus.",
+      "due_on": "2026-11-26T00:00:00.000+05:30",
+      "status": "pending"
+    },
+    {
+      "id": 113051,
+      "user_id": 8717557,
+      "title": "Civis beatus crux carmen caries audio adiuvo animus amplus.",
+      "due_on": "2026-12-10T00:00:00.000+05:30",
+      "status": "pending"
+    },
+    {
+      "id": 113050,
+      "user_id": 8717553,
+      "title": "Ara canto antea accusator audentia copia.",
+      "due_on": "2026-11-26T00:00:00.000+05:30",
+      "status": "pending"
+    },
+    {
+      "id": 113049,
+      "user_id": 8717551,
+      "title": "Ascisco colo cernuus arx aranea.",
+      "due_on": "2026-12-12T00:00:00.000+05:30",
+      "status": "pending"
+    },
+    {
+      "id": 113048,
+      "user_id": 8717548,
+      "title": "Aperte currus aliqua cresco aufero brevis canto currus antea.",
+      "due_on": "2026-12-03T00:00:00.000+05:30",
+      "status": "pending"
+    }
+  ]
+}

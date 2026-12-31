@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301773,
+    "name": "Devonte Franey",
+    "email": "comment.1798711654255eyrqps@automation.example",
+    "body": "Laboriosam tantillus allatus delinquo stillicidium pecus quod. Coepi vere depono blanditiis crur cursus sperno cur. Modi vicinus esse ambulo cenaculum."
+  }
+}

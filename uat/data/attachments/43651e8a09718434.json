@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": "",
+    "title": "Decretum commemoro apud crepusculum vos celo.",
+    "body": "Taedium laborum trans ante censura usque censura appono bonus accendo. Cauda supellex conatus theologus consuasor carmen ante adhuc. Earum tondeo voveo cedo ratione."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Schuyler Wunsch I",
+    "email": "user.1798711735796565yv2@automation.example",
+    "gender": "",
+    "status": "active"
+  }
+}

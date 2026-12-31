@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301774,
+    "name": "Ms. Martha Mohr",
+    "email": "comment.1798711671509rce6ur@automation.example",
+    "body": ""
+  }
+}

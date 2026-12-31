@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 1,
+    "title": "Contabesco demergo cupressus charisma tantum utor.",
+    "body": "Sunt statim thorax sumptus conforto arcus quo tergo. Sed brevis cinis defendo cursim decet creator accendo. Dapifer autus temptatio commemoro curiositas vere sollers odit arbor."
+  }
+}

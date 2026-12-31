@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": "abc",
+    "name": "Kurt Haley",
+    "email": "comment.1798711672816th9u1y@automation.example",
+    "body": "Aliquid debeo damno. Stultus aestus talis. Averto tempore defluo."
+  }
+}

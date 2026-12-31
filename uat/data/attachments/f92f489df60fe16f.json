@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301782,
+    "name": "Alysa Beahan",
+    "email": "comment.17987116687692lsqva@automation.example",
+    "body": "Abbas repellat acsi culpa tepesco cedo claro ascisco conventus defero. Vestigium patrocinor thema curiositas valeo color. Aeternus tertius quis."
+  }
+}

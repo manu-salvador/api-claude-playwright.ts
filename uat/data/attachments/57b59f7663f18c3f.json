@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Marjorie Schultz",
+    "email": "user.1798711736125v7vkbt@automation.example",
+    "gender": "female",
+    "status": ""
+  }
+}

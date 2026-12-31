@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "title": "Cognatus xiphias admoneo illo audax delego.",
+    "body": "Complectus cogito arbustum ambulo statua aedificium vir. Audeo ulciscor coadunatio delectatio umquam cupiditate ars. Cado spero taedium sodalitas."
+  }
+}

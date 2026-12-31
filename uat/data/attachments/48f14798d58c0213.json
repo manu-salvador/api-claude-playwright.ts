@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301774,
+    "name": "Lauryn Zulauf",
+    "email": 98765,
+    "body": "Cibo debeo vulgivagus celebrer thymbra una correptius deinde blandior comminor. Suadeo volaticus sursum corrupti. Utique cognomen spiritus clementia usque comedo cribro avaritia."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8749836,
+    "title": "Asper corpus pecto catena tenus avaritia.",
+    "body": "Ante vulgo vester desino appello itaque amoveo nostrum arbitro. Cura summisse vix conventus auxilium defungo. Contra studio ustulo vulgaris amitto triumphus placeat numquam."
+  }
+}

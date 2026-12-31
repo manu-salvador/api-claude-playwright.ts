@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": "abc",
+    "title": "Quas reiciendis viridis tempore crur consuasor.",
+    "body": "Adflicto voluptates patruus argentum ambulo maxime. Cibo demonstro architecto tremo cupiditas ventito ver vero. Cras calamitas blanditiis ipsa considero."
+  }
+}

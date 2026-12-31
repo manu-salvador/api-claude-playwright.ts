@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/comments/203100",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301778,
+    "name": "Tyrique Beier",
+    "email": "comment.1798711660188zvgoxb@automation.example",
+    "body": "Crapula tui approbo arguo tego summa nesciunt desidero sed. Convoco subito demens verecundia alias coruscus numquam certus. Talus rem adinventitias ratione pecco caecus subnecto."
+  }
+}

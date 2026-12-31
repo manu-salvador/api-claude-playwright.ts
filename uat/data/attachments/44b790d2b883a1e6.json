@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301779,
+    "name": "Rolando Witting",
+    "email": "comment.1798711662106e36tn7@automation.example",
+    "body": "Pariatur arbor aspicio villa cerno spero ulciscor venio. Adulatio adopto thesaurus colo turba curto amoveo vomito. Curia terga supra stabilis."
+  }
+}

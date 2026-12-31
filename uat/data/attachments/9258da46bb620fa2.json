@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Cara Zboncak-Howe",
+    "email": "user.1798711704730k9mx23@automation.example",
+    "gender": "male",
+    "status": "active"
+  }
+}

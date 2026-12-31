@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301777,
+    "name": "Sunny Schimmel",
+    "email": "comment.1798711659779dpy8wl@automation.example",
+    "body": "Tubineus dapifer abbas. Administratio summisse candidus spectaculum audio iste acquiro coniecto valetudo. Currus verto conscendo optio ante."
+  }
+}

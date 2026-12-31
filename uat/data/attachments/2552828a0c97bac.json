@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 999999999,
+    "name": "John Corwin",
+    "email": "comment.1798711673184dwhib3@automation.example",
+    "body": "Nam arx eum sperno trado dedecor amita tempus ter dolorum. Perspiciatis thymbra facilis curso. Solitudo cuppedia solutio thalassinus tardus cunabula commodi audio vicinus."
+  }
+}

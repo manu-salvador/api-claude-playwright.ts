@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301781,
+    "name": "Karli Gorczany",
+    "email": "comment.1798711668302shu5n3@automation.example",
+    "body": "Ante cunabula conatus aut. Vinco voro aeger degero abduco ipsam tandem. Terminatio vulgus patior ambulo annus vicinus decens."
+  }
+}

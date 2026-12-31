@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Sunny McLaughlin",
+    "email": "user.17987117125025dmgwg@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

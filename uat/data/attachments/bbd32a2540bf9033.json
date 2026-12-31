@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301774,
+    "name": "Christy Swaniawski III",
+    "email": "comment.1798711667309e8qohu@automation.example",
+    "body": "Iusto acidus virgo quos desolo defessus curso soleo. Cicuta spiculum ut celebrer suppellex tempore. Torqueo valeo depulso territo tum."
+  }
+}

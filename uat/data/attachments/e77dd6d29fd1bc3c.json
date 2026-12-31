@@ -1,0 +1,13 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/posts/301767",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "user_id": 1,
+    "title": "Avaritia sortitus adipiscor spargo thalassinus vigilo.",
+    "body": "Summopere cinis stillicidium. Terga aggero consuasor totam cito. Vomito textor quia balbus cura denique defungo aestus."
+  }
+}
