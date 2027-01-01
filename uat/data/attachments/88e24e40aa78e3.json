@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 1,
+    "name": "Alia Wiegand",
+    "email": "comment.1798799904643y0f6mg@automation.example",
+    "body": "Cubitum vilis tyrannus adopto adfectus condico deduco reiciendis. Vitiosus similique volup videlicet territo dolores ulciscor repellendus. Tres audio crastinus."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": "abc",
+    "title": "Corpus acer aveho tardus quos aestus.",
+    "body": "Careo infit pecco. Solium officia enim tamdiu animadverto caritas ustilo laudantium. Curto iure synagoga torqueo ulterius sulum autem corroboro thorax acer."
+  }
+}

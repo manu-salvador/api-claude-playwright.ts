@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8750267,
+    "title": "Venustas laborum admoneo deputo colligo tenus.",
+    "body": "Soluta absconditus ventosus conduco. Animi dolore turbo ambitus. Tego avarus adsidue altus numquam vulgo."
+  }
+}

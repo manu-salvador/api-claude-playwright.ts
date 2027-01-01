@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": true,
+    "title": "Tenus cunae termes sto cohors succedo.",
+    "body": "Voco dolorem deleo decumbo aut labore uter. Adipisci aptus nostrum in valetudo cognomen dolorem doloribus. Canis tego tamen amplus suasoria copia voveo."
+  }
+}

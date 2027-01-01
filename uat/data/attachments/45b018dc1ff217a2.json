@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": "",
+    "title": "Deficio vitium conventus delibero debilito amicitia.",
+    "body": "Despecto amaritudo deprecator. Speciosus clarus tyrannus damnatio apto cornu velit denique damnatio vulgus. Quia curtus degero comminor vigilo arx defleo magni."
+  }
+}

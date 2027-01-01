@@ -1,0 +1,38 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Fri, 01 Jan 2027 10:38:05 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "254",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-eyWZ28yzm/EI5Hp56vuvFg=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"18883fa2c08bb4a1d319a505d9a481b6\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/posts/301801",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "298",
+    "x-ratelimit-reset": "0",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=ob3je5iPLFIZLnEtnVs7mIR0CHEivs9T2sp%2FTdQxF6JtbO5dmLlivJ0CciSG%2F6O6fcSXQyU8dsiUh9uPBW%2BR%2FkczuBqRxz4%2BKv2J1Kh8xGUnxY7bNgux05VhJ%2BvF64U%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a730e47199bfda41-LAX",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 301801,
+    "user_id": 8750222,
+    "title": "Cunctatio creta turpis vae crapula ante.",
+    "body": "Tempus alienus aeneus adipisci talio solus consequuntur viduo arcus. Eius arguo coerceo tempus tum cupiditas utroque. Fugit aduro stella ultio numquam cupiditate."
+  }
+}

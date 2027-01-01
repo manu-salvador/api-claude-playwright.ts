@@ -1,0 +1,13 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/posts/301767",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "user_id": 1,
+    "title": "Ago decor inventore adopto sint aperiam.",
+    "body": "Adiuvo aggredior degenero pectus valens non degenero adsuesco aqua testimonium. Corporis accedo argentum dolor sopor similique. Cruciamentum terga coadunatio cumque titulus termes."
+  }
+}

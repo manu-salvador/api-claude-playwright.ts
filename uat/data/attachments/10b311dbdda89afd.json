@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Emmitt Treutel-Reichel",
+    "email": "user.17987999690411ceh7r@automation.example",
+    "gender": "male",
+    "status": "inactive"
+  }
+}

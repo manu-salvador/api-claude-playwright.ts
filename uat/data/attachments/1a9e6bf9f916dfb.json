@@ -1,0 +1,38 @@
+{
+  "status": 201,
+  "headers": {
+    "date": "Fri, 01 Jan 2027 10:38:43 GMT",
+    "content-type": "application/json; charset=utf-8",
+    "content-length": "277",
+    "connection": "keep-alive",
+    "cache-control": "max-age=0, private, must-revalidate",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-DMTbzJCdeqbXKnOxZG2Hcw=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    "deprecation": "@1793491200",
+    "etag": "W/\"bd870731863ed714cb92aea86bdffdba\"",
+    "feature-policy": "camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'",
+    "link": "<https://www.gorest.co.in/docs/v2>; rel=\"deprecation\"; type=\"text/html\"",
+    "location": "https://gorest.co.in/public/v2/posts/301818",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains",
+    "vary": "Origin",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "SAMEORIGIN",
+    "x-permitted-cross-domain-policies": "none",
+    "x-ratelimit-limit": "300",
+    "x-ratelimit-remaining": "280",
+    "x-ratelimit-reset": "4",
+    "x-xss-protection": "0",
+    "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "cf-cache-status": "DYNAMIC",
+    "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=LpztcPDzTRVrZ1jvv%2FNSOa78jJ4OXHfVj%2FI3LGjpwx0sc06aBC9Bxo8DbigBXRy12lC02fzpKx9yq5cv2Abp6l17vdVFQCm8jgjeP3l%2FdcQ7q%2F9LONMXN44%2BRsxj3Yk%3D\"}]}",
+    "server": "cloudflare",
+    "cf-ray": "a730e5610e2d4e41-LAX",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "id": 301818,
+    "user_id": 8750240,
+    "title": "Audentia concedo ter cumque facilis synagoga.",
+    "body": "Tibi demoror consuasor accedo. Tempore bos pecto comptus sophismata abundans cerno conscendo vinco suppellex. Contego deripio adhaero fugit ullam antiquus vitae textus caput sulum."
+  }
+}

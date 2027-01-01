@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/todos",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8750258,
+    "title": "Cur vesica vomer vesica apostolus deprimo.",
+    "due_on": "2027-01-11",
+    "status": "pending"
+  }
+}

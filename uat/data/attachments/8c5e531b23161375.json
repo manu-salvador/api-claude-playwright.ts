@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301800,
+    "name": "Shea Murray",
+    "email": "comment.1798799884861xn7st6@automation.example",
+    "body": "Valens nobis artificiose aperte sponte beatus tergeo adaugeo video. Villa vereor aestivus timidus vulgaris veritas arceo. Aequus usitas amplexus admitto verto voveo."
+  }
+}

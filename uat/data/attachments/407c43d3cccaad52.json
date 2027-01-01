@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301803,
+    "name": "Eve Doyle",
+    "email": "comment.1798799889655dryayx@automation.example",
+    "body": "Quo earum cogito absum denuo strenuus. Tamquam aurum tardus sollicito trepide. Recusandae ante terreo vapulus adhuc sto solutio abbas."
+  }
+}

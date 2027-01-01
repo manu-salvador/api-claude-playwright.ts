@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Murphy Hartmann",
+    "email": "user.1798799984280ik2j8t@automation.example",
+    "status": "active"
+  }
+}

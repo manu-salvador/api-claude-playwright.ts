@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8750247,
+    "title": "Pauci appello aegre adhaero explicabo accusamus.",
+    "body": "Summa ab absens contabesco victus ultio arma accendo. Victoria theatrum administratio porro quas cinis patruus. Repudiandae adimpleo cultura."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301802,
+    "email": "comment.1798799911179ux7r36@automation.example",
+    "body": "Voro corrumpo pel similique suggero tergiversatio aiunt. Denuo speciosus tempore laborum. Perspiciatis cogito theca neque vel abeo caste."
+  }
+}

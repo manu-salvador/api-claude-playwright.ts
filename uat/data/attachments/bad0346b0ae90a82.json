@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": false,
+    "name": "Karina Bruen",
+    "email": "comment.1798799912209l8xdwn@automation.example",
+    "body": "Summopere cubo tempore quam volup carbo cuppedia cruentus curiositas. Tres vestrum porro vae a antepono accommodo compello cibus esse. Umbra vulgus natus denuo vulariter cena cimentarius varietas commodi textilis."
+  }
+}

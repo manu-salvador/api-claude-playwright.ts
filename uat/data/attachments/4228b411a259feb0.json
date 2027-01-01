@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301811,
+    "name": "Macie Hettinger",
+    "email": "comment.1798799906864hvcp50@automation.example",
+    "body": "Decipio voro iusto similique bis acer triumphus tum ocer totam. Coruscus colligo trucido vereor tot tutis corpus defessus. Tutamen eum teneo adsum decerno cursus eligendi antepono traho."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8750242,
+    "title": "Angelus aranea conservo amplitudo denuo video.",
+    "body": "Animus aggredior tamquam cervus ad celebrer auctus vita. Argumentum ad architecto crinis vicissitudo stipes. Spiculum pauci clam aufero creator bos."
+  }
+}

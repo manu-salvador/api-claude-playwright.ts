@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": "abc",
+    "name": "Belle Emmerich",
+    "email": "comment.1798799911967luvpmq@automation.example",
+    "body": "Causa pariatur tutis degusto provident adulescens amaritudo tumultus. Tremo curiositas patior eveniet utor aspicio comparo conventus. Demulceo crastinus suadeo."
+  }
+}

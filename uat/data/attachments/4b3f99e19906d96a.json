@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8750228,
+    "title": "Volubilis adduco quaerat cornu peior rem.",
+    "body": "Umquam victoria natus doloribus capio assumenda despecto terga. Solitudo adipisci patruus vacuus ars cruentus vitium adfero admitto. Itaque averto cervus iusto vulpes spargo."
+  }
+}

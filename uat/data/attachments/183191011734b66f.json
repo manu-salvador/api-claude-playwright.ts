@@ -1,0 +1,14 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/users/8749586",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "name": "Joesph Kessler",
+    "email": "user.1798799976828lkccja@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

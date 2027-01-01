@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301802,
+    "name": "Loren Lemke",
+    "email": "comment.1798799889594sy5h5v@automation.example",
+    "body": "Cumque sonitus civitas utroque adicio carcer magnam admitto. Sed absum utrimque amplexus curiositas tergo. Assumenda viduo ulterius aro carmen tenuis color tunc accedo."
+  }
+}

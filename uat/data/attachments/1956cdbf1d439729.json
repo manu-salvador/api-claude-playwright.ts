@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8750227,
+    "title": "Tendo defleo admoveo ipsam clamo vulpes.",
+    "body": "Tego deleniti delectus uxor solitudo civitas degenero suffoco thesis ciminatio. Decimus ventus eos advenio argumentum celer abundans solus delinquo. Curatio sit coaegresco deripio crastinus creptio certus deserunt bellicus vigilo."
+  }
+}

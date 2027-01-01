@@ -1,0 +1,15 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/users/8750272",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Korbin Rutherford-Kerluke",
+    "email": "user.1798799973745r06ygm@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

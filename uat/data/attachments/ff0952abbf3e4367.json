@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301806,
+    "name": "Miss Kendall Welch",
+    "email": "comment.179879989668454opkf@automation.example",
+    "body": "Tubineus coepi demo voluptas crinis adulatio. Cogo sponte sollicito bos arcesso sollicito voveo aeternus. Aeger thermae ceno casus comprehendo tepidus aveho vulgus."
+  }
+}

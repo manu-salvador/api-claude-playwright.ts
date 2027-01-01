@@ -1,0 +1,1 @@
+curl -X PUT "https://gorest.co.in/public/v2/posts/301821" -H "Accept: application/json" -H "Content-Type: application/json" -H "Authorization: ***" --data "{\"user_id\":8750243,\"title\":\"Suscipit occaecati beatus clamo cedo vereor.\",\"body\":\"Tabula depulso utique. Fugit optio delicate. Caelestis aro turba ago.\"}"

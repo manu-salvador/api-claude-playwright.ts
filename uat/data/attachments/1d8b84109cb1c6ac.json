@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Miss Thelma Stroman",
+    "email": "user.1798799892125m8qnlq@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

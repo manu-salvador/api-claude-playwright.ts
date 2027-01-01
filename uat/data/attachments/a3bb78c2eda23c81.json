@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8750235,
+    "title": "Derelinquo curto veritas valens quos magnam.",
+    "body": "Tero crustulum nobis curis corporis vulgaris caute. Suus talus conitor vestigium caritas carbo tempora dolore appono. Voluptatem crinis ipsam toties vilitas sordeo ater studio perspiciatis."
+  }
+}

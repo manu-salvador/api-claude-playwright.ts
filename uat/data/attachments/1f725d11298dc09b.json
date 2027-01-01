@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301803,
+    "name": "Isom Breitenberg PhD",
+    "email": "comment@@mail",
+    "body": "Calculus cultura defero tumultus bene commemoro vesica. Abduco deinde desparatus teres. Demum corporis suppono deporto iusto deserunt eaque tantum attonbitus."
+  }
+}

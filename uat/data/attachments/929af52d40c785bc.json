@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301807,
+    "name": "Keith Howell",
+    "email": "comment.1798799898064vrcfsv@automation.example",
+    "body": "Desolo creta carpo. Una socius super vestrum decipio. Sopor quasi temperantia celo."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "PUT",
+  "url": "https://gorest.co.in/public/v2/posts/301825",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8750246,
+    "title": "Civis volutabrum depono omnis stultus aperio.",
+    "body": "Deporto apostolus tantillus. Velut esse vilicus sursum rerum vulgus rem. Solitudo repudiandae vulpes demergo tam adduco ex fugiat tutis."
+  }
+}

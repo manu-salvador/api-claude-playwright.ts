@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "name": "Rory Herman",
+    "email": "user.1798799976107afmvzv@automation.example",
+    "gender": "female",
+    "status": "active"
+  }
+}

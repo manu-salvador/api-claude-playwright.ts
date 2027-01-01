@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8750237,
+    "title": "Adeptio perspiciatis vis tactus doloremque delicate.",
+    "body": "Ventus aureus curia blanditiis amaritudo defero vestigium sui appello sapiente. Anser tredecim usque confugo. Utroque clam videlicet bos aestas copia."
+  }
+}

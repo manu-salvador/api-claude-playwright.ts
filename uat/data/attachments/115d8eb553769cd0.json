@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 999999999,
+    "title": "Culpa tergeo pecto ancilla commodi eligendi.",
+    "body": "Comis ex calcar subseco congregatio. Conscendo infit vestigium vilis crudelis xiphias degero vestigium sublime. Termes artificiose talis caute cattus."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301808,
+    "name": "Rhianna Sanford",
+    "email": "comment.17987998998086itcj5@automation.example",
+    "body": "Vaco tabernus tabgo ara. Vestigium vestigium aspicio sonitus balbus. Arma casso spero cras truculenter advenio animadverto."
+  }
+}

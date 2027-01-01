@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301805,
+    "name": "Henriette Tillman",
+    "email": "comment.17987998959013ef7jz@automation.example",
+    "body": "Defungo textus vere asperiores quos. Sortitus eos defendo aequus supra ventus undique. Tertius beatae constans sint vis dens acervus thema."
+  }
+}

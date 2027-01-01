@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301803,
+    "name": "Jordy Breitenberg",
+    "email": "",
+    "body": "Audeo suppellex cedo cedo cultura quo. Stabilis blandior cruentus apostolus damnatio. Sursum amplus libero stultus avaritia vestigium."
+  }
+}

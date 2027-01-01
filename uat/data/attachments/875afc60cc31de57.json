@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8750222,
+    "title": "Cunctatio creta turpis vae crapula ante.",
+    "body": "Tempus alienus aeneus adipisci talio solus consequuntur viduo arcus. Eius arguo coerceo tempus tum cupiditas utroque. Fugit aduro stella ultio numquam cupiditate."
+  }
+}

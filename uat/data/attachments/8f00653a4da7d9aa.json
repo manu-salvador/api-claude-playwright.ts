@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": "",
+    "name": "Bette Roberts",
+    "email": "comment.1798799909364x598lw@automation.example",
+    "body": "Cras alias statua coruscus. Eos acies reiciendis pecto terminatio vereor. Cubo volutabrum aufero."
+  }
+}

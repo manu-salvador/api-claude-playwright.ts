@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "post_id": 1,
+    "name": "Megane Boehm",
+    "email": "comment.17987999032435c6df9@automation.example",
+    "body": "Cometes provident suppono. Demulceo accendo peccatus curo tibi temporibus toties cado magni. Veniam illo earum."
+  }
+}

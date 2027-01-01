@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301802,
+    "name": "Mr. Byron Rolfson",
+    "email": "comment.17987999115579l33we@automation.example"
+  }
+}

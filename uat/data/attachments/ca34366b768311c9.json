@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Eudora Morissette",
+    "email": "user.1798799906137i9erb4@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}

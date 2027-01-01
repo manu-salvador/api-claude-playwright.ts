@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8750245,
+    "title": "Vulticulus uberrime conventus apostolus arceo dedico.",
+    "body": "Vinitor taceo sed inflammatio. Creptio numquam saepe ademptio acies acer dignissimos. Volaticus dolores sortitus commemoro animus atque acidus."
+  }
+}

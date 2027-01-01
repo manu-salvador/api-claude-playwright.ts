@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "user_id": 1,
+    "title": "Abeo via depraedor texo textus molestiae.",
+    "body": "Adnuo atque capillus acervus basium carbo animadverto clarus. Tristis complectus cursim adopto textor decens aetas in aperiam. Allatus cresco caelum vir capitulus aegrus."
+  }
+}

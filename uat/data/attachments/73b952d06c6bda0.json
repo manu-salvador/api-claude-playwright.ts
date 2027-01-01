@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Jett Morar",
+    "email": "user.179879998651852bx36@automation.example",
+    "gender": "MALE_X",
+    "status": "active"
+  }
+}

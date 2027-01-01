@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8750229,
+    "title": "Utrum valens denego tui barba admitto.",
+    "body": "Dignissimos dignissimos thymum. Vicinus compono sordeo denuo unde vilis deorsum speculum. Video aegrotatio usus omnis coepi catena."
+  }
+}

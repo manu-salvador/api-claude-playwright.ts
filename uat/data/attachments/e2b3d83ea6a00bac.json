@@ -1,0 +1,13 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "title": "Apud cauda stultus dapifer appono delego.",
+    "body": "Turpis vilis dignissimos aduro xiphias eaque aduro. Coruscus coniuratio vulgo soleo coniecto. Vulariter degenero peior commodi veritatis crux vae."
+  }
+}

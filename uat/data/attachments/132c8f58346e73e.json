@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Lisandro Kris-Simonis",
+    "email": "user.1798799918631o6bizn@automation.example",
+    "gender": "male",
+    "status": "active"
+  }
+}

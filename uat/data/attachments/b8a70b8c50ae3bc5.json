@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301801,
+    "name": "Noemy Metz",
+    "email": "comment.1798799885427ng9gdu@automation.example",
+    "body": "Vere canto demens inventore aeneus eligendi speculum baiulus verbum. Dolorem paulatim vomito deorsum comedo cognomen vae. A arca nesciunt cunae uredo adsum deorsum demoror argentum statim."
+  }
+}

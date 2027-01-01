@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8750234,
+    "title": "Automation zqx1798799916548 title",
+    "body": "Bos combibo deripio vulticulus. Pecus urbanus cunae amplus maxime acervus. Ago vapulus sumptus succurro vulgus supplanto tamisium."
+  }
+}

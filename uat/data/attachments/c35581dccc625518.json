@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/comments",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "post_id": 301809,
+    "name": "Mikayla Cremin",
+    "email": "comment.1798799901168b613z1@automation.example",
+    "body": "Corrigo vindico antepono vado quas canto decretum adopto defetiscor solutio. Bene incidunt aureus comitatus aspernatur absconditus crastinus alienus bibo. Cruciamentum canonicus hic ademptio textilis velociter."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/posts",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "user_id": 8750243,
+    "title": "Doloremque curia subito truculenter sulum tondeo.",
+    "body": "Beneficium debilito corrupti ara ambulo spes dapifer eos modi. Possimus adulatio vilicus tersus angelus ustulo despecto. Expedita acerbitas aliquid tepesco tero aspicio via quas eaque."
+  }
+}

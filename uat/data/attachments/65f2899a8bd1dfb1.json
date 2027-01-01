@@ -1,0 +1,15 @@
+{
+  "method": "POST",
+  "url": "https://gorest.co.in/public/v2/users",
+  "headers": {
+    "Accept": "application/json",
+    "Content-Type": "application/json",
+    "Authorization": "***"
+  },
+  "body": {
+    "name": "Dan Flatley-MacGyver",
+    "email": "user.1798799944369ul49q8@automation.example",
+    "gender": "female",
+    "status": "inactive"
+  }
+}
